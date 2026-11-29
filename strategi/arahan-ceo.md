@@ -71,3 +71,9 @@
 - Run Rabu 2 Dis: batch 2. Run Ahad 6 Dis: batch 3.
 - Ads Manager (Kamal): iklan seeding mula 1 Dis guna video SA + POT + batch 1; tiada ajakan beli sehingga 21 Dis.
 - Gaya video: chart sebenar + suara, tiada 3D (sehingga Asyraf ubah).
+
+## 2026-11-29 (pagi): Brief diterima, post IG terus, Threads kekal 3 sehari
+- Asyraf terima brief minggu 29 Nov hingga 6 Dis (strategi/brief.md).
+- Instagram: post TERUS pada slot 12:06 / 16:06 / 20:06 tanpa tunggu OK (sahkan semula arahan 24 Nov). Prompt scheduled task "Marketing Director: Penerbit Instagram" sudah dikemas kini: semakan kendiri wajib, tahan video yang ragu, langkau video CTA webinar tamat kecuali versi -seed, tiada post lewat malam.
+- Threads: KEKAL 3 post sehari selepas webinar (mengatasi sasaran 5 sehari 21 Nov). Isnin hingga Jumaat 09:00 (Gold Hari Ni), 12:30, 20:30; Sabtu dan Ahad 09:00, 12:30, 20:30. Format pendek + soalan sepatah, tiada CTA jualan. Prompt task "Content Creator: Batch Threads" sudah dikemas kini.
+- General Manager: sasaran laporan kini Threads 3/hari dan IG 3/hari.

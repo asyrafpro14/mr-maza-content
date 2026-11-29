@@ -42,7 +42,7 @@ Hierarki: `strategi/arahan-ceo.md` > `strategi/grand-finale-video.md` (pelan Dis
 17. Overtrading: "10 trade sehari bukan rajin. Itu tanda trade ikut emosi." (M, BARU 2)
 18. Legenda Livermore (SA, juara share) dan satu legenda baru dengan nombor + twist, contoh Larry Williams 1987 (fakta WAJIB disemak WebSearch dahulu).
 
-## Sudut Threads (3 hingga 5 sehari; lihat soalan untuk Asyraf di bawah)
+## Sudut Threads (3 sehari, disahkan Asyraf 29 Nov)
 - Satu salah faham indicator, pembetulan 3 baris, soalan sepatah ("RSI 14 atau 7? Komen nombor je.").
 - Versi teks Reel hari tu (selang 2 jam selepas Reel) supaya dua platform saling sokong.
 - Kisah legenda falsafah (Seykota, Douglas, Darvas) di slot 18:30, tutup dengan pengajaran satu ayat.
@@ -66,7 +66,7 @@ Hierarki: `strategi/arahan-ceo.md` > `strategi/grand-finale-video.md` (pelan Dis
 - Intro, logo atau ayat pembuka sebelum nilai pertama.
 - Janji untung, signal, entry/SL/TP spesifik, galakan lot/deposit besar, em dash. SRR/RSS, Kotak Hitam dan setup tandatangan: jangan sentuh tanpa OK Asyraf. Visual 3D: dilarang untuk video trading. Setiap video: "Pendidikan sahaja. Bukan nasihat kewangan."
 
-## Soalan terbuka untuk Asyraf
-1. Task IG masih tunggu OK setiap slot walaupun arahan 24 Nov kata post terus; ini punca Reel keluar lewat malam. Nak kemas kini prompt task IG supaya post terus pada slot, atau kekal OK?
-2. Threads selepas webinar: kekal 3 sehari (format pendek) atau kembali 5 sehari? Tanpa metrik Threads, kita belum boleh ukur.
-3. Sambung Threads @asyraf_maza di Windsor.ai supaya minggu depan ada angka.
+## Keputusan Asyraf (29 Nov)
+1. IG post terus pada slot tanpa tunggu OK (task IG dikemas kini).
+2. Threads kekal 3 sehari (task Batch Threads dikemas kini).
+3. Masih terbuka: sambung Threads @asyraf_maza di Windsor.ai untuk metrik.
