@@ -30,6 +30,7 @@ Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Lik
 - Standard baru untuk 2 hingga 3 video seminggu (pilih yang hook paling emosi): hook 5 saat guna klip AI realistik (ElevenLabs connector, `kling-2.5-turbo`, aspect_ratio 9:16, 5 s, ~2.1k kredit), watak rekaan lelaki Melayu ~30an (nyatakan ciri Melayu dengan jelas dalam prompt). Penutup boleh guna muka Asyraf (gambar rujukan di flow ElevenLabs) bila sudah tersedia.
 - Enjin: `V.bg={dir:"bg",fps:24,n:<bil frame>}` (frame `vN/bg/b0001.jpg` dari klip) dan `V.chapters=true` (bar bab 01 hingga 05). Contoh: `engine/indicator/v15ai.js`.
 - Klip dan mp3 dari ElevenLabs: sejak 2026-11-21 Network access environment Default membenarkan api.elevenlabs.io dan elevenlabsusercontent.com. Muat turun sendiri dengan curl dari full_res_url (creative_get_generations). Hanya jika masih 403, beri link generation dan minta Asyraf download (catat dalam log untuk Developer).
+- Status sebenar (Developer, 2026-12-01): proxy sesi cloud MASIH tolak api.elevenlabs.io, elevenlabsusercontent.com dan asyrafpro14.github.io (CONNECT 403) sejak 20 Nov. Jangan buang masa cuba curl berulang kali: terus guna connector, kemudian minta Asyraf attach mp3/aset.
 - Bajet: jangan guna model video > 3k kredit satu klip tanpa OK Asyraf. Semak kredit dahulu (suara batch ~7k).
 - Setiap video dengan klip AI: `ai_label: true` dalam queue; penerbit WAJIB tanda label "AI info" di Instagram.
 
