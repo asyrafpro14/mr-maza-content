@@ -77,3 +77,10 @@
 - Instagram: post TERUS pada slot 12:06 / 16:06 / 20:06 tanpa tunggu OK (sahkan semula arahan 24 Nov). Prompt scheduled task "Marketing Director: Penerbit Instagram" sudah dikemas kini: semakan kendiri wajib, tahan video yang ragu, langkau video CTA webinar tamat kecuali versi -seed, tiada post lewat malam.
 - Threads: KEKAL 3 post sehari selepas webinar (mengatasi sasaran 5 sehari 21 Nov). Isnin hingga Jumaat 09:00 (Gold Hari Ni), 12:30, 20:30; Sabtu dan Ahad 09:00, 12:30, 20:30. Format pendek + soalan sepatah, tiada CTA jualan. Prompt task "Content Creator: Batch Threads" sudah dikemas kini.
 - General Manager: sasaran laporan kini Threads 3/hari dan IG 3/hari.
+
+## 2026-12-01 (03:11): Campuran video, 3 edukasi + 2 cerita realiti trader
+- Asyraf: "Untuk next batch video ... kalau sehari ada 3-5 video, make sure 3 education 2 video based on story yang aq sent ni. Realiti kehidupan trader."
+- Video Editor (Rizal): mulai batch seterusnya, setiap hari keluaran = 3 video edukasi (teknikal/indicator) + 2 video cerita "realiti kehidupan trader". Gaya rujukan, struktur dan peraturan: `strategi/gaya-cerita-realiti.md` (Reel RiskLab @luqmanan_ "Gaji dah masuk", tiru gaya sahaja, jangan salin skrip/watak).
+- Video cerita guna watak AI rekaan lelaki Melayu (`ai_label: true`) atau muka Asyraf; pengajaran mesti risk/disiplin; peraturan pematuhan dan fasa seeding (tiada CTA jualan) kekal.
+- Marketing Director (IG): bila video cerita sedia, selang-selikan dengan edukasi; video cerita sesuai untuk slot malam (emosi).
+- Belum diputuskan: sama ada IG naik dari 3 ke 5 Reel sehari. Sehingga Asyraf sahkan, slot IG kekal 3 sehari.
