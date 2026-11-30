@@ -1,0 +1,12 @@
+// ===== prelude batch Grand Finale (v29 hingga v36): disalin ke atas setiap vN.js oleh mkpre.py =====
+function wave(n,f,seed,z=0.5){const c=[];for(let i=0;i<n;i++)c.push(f(i)+(rnd(i*7.31+seed)-0.5)*2*z);return ohlc(c,seed)}
+const I=s=>{const k=P.findIndex(p=>p.text.startsWith(s));if(k<0)throw new Error("frasa tiada: "+s);return k};
+function hiIdx(D,a,b){let k=a;for(let i=a;i<b;i++)if(D.h[i]>D.h[k])k=i;return k}
+function loIdx(D,a,b){let k=a;for(let i=a;i<b;i++)if(D.l[i]<D.l[k])k=i;return k}
+function tick(x,y,t0,t,s=1){if(t<t0)return"";const q=back((t-t0)/0.3)*s;return `<g transform="translate(${x} ${y}) scale(${q})"><circle r="44" fill="${GOLD}"/><path d="M-20 0 L-5 16 L22 -18" stroke="#0F1B33" stroke-width="10" fill="none" stroke-linecap="round"/></g>`}
+function xk(x,y,t0,t,s=1){if(t<t0)return"";const q=back((t-t0)/0.3)*s;return `<g transform="translate(${x} ${y}) scale(${q})"><circle r="44" fill="${RED}"/><path d="M-16 -16 L16 16 M16 -16 L-16 16" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g>`}
+function fade(t,t0,d=0.3){return t<t0?0:ease(Math.min(1,(t-t0)/d))}
+function card(x,y,w,h,col,q=1,fill="rgba(5,8,15,.85)"){return q<=0?"":`<g opacity="${q}" transform="translate(${x} ${y}) scale(${0.85+0.15*q})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="22" fill="${fill}" stroke="${col}" stroke-width="5"/></g>`}
+function bigC(x,o,c,hi,lo,Y,w,col,op=1){const top=Y(Math.max(o,c)),bot=Y(Math.min(o,c));return `<g opacity="${op}"><line x1="${x}" x2="${x}" y1="${Y(hi)}" y2="${Y(lo)}" stroke="${col}" stroke-width="10" stroke-linecap="round"/><rect x="${x-w/2}" y="${top}" width="${w}" height="${Math.max(6,bot-top)}" rx="10" fill="${col}"/></g>`}
+function poly(pts,col,w=7,q=1,glow=true,dash=""){const n=Math.max(2,Math.round(pts.length*q));if(q<=0)return"";return `<polyline points="${pts.slice(0,n).map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ")}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:""} ${glow?'filter="url(#gw)"':''}/>`}
+function tline(C,D,i1,v1,i2,v2,col,t0,t,w=6,ext=0,dur=0.5){if(t<t0)return"";const q=ease(Math.min(1,(t-t0)/dur));const s=(v2-v1)/(i2-i1),ie=i2+ext,x1=C.X(i1),y1=C.Y(v1),x2=C.X(ie),y2=C.Y(v1+s*(ie-i1));return `<line x1="${x1}" y1="${y1}" x2="${lerp(x1,x2,q)}" y2="${lerp(y1,y2,q)}" stroke="${col}" stroke-width="${w}" stroke-linecap="round" filter="url(#gw)"/>`}
