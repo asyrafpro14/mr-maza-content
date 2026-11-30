@@ -84,3 +84,7 @@
 - Video cerita guna watak AI rekaan lelaki Melayu (`ai_label: true`) atau muka Asyraf; pengajaran mesti risk/disiplin; peraturan pematuhan dan fasa seeding (tiada CTA jualan) kekal.
 - Marketing Director (IG): bila video cerita sedia, selang-selikan dengan edukasi; video cerita sesuai untuk slot malam (emosi).
 - Belum diputuskan: sama ada IG naik dari 3 ke 5 Reel sehari. Sehingga Asyraf sahkan, slot IG kekal 3 sehari.
+
+## 2026-12-01 (03:13): OK jana suara batch 1
+- Asyraf: "Ok jana suara" untuk 10 skrip BARU batch 1 (skrip/2026-11-29-batch.md).
+- Video Editor (Rizal): jana suara terus. Cuba API dahulu; jika masih 403, guna connector ElevenLabs creative_generate_speech (eleven_v4, voice 1uDSnuWUOvbosqTWAzfW, generations_count 1, SATU panggilan untuk semua 10 skrip), anggaran ~7k kredit (baki 50.2k). Muat turun mp3 dari full_res_url; jika muat turun disekat, beri link generation kepada Asyraf. Kemudian render dan masukkan ke giliran. Keutamaan tinggi: stok sedia tinggal 8.
