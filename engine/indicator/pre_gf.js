@@ -1,4 +1,4 @@
-// ===== prelude batch Grand Finale (v29 hingga v36): disalin ke atas setiap vN.js oleh mkpre.py =====
+// ===== prelude batch Grand Finale (v29 hingga v36): assemble.py sambung fail ini di atas vN.js yang bertanda @pre =====
 function wave(n,f,seed,z=0.5){const c=[];for(let i=0;i<n;i++)c.push(f(i)+(rnd(i*7.31+seed)-0.5)*2*z);return ohlc(c,seed)}
 const I=s=>{const k=P.findIndex(p=>p.text.startsWith(s));if(k<0)throw new Error("frasa tiada: "+s);return k};
 function hiIdx(D,a,b){let k=a;for(let i=a;i<b;i++)if(D.h[i]>D.h[k])k=i;return k}
