@@ -1,13 +1,50 @@
 # Kempen semasa (ditulis oleh Sales & Funnel Manager)
-Dikemas kini: 24 Nov 2026 malam (Zara, kit v2). Sebelum ini: 22 Nov. Kit penuh (skrip WhatsApp, blast, tawaran FTC, bantahan) dihantar terus kepada Asyraf, bukan dalam repo.
+Dikemas kini: Selasa 1 Dis 2026 malam (Zara). Kit penuh (WhatsApp, tawaran FTC, bantahan, kalkulator funnel) dihantar terus kepada Asyraf, bukan dalam repo.
 
-## Webinar Blueprint Top Trader
+## Webinar Grand Finale (DRAF, belum disahkan Asyraf)
+- Andaian: Sabtu 26 hingga Isnin 28 Dis 2026, 9:00 hingga 12:00 malam, Zoom, RM49, daftar www.tradelikemrmaza.com (link di bio). Silibus, isi tiket, rakaman dan kuota: tunggu Asyraf.
+- Pilihan B jika Dis tak jadi: 9 hingga 11 Jan 2027, "Reset 2027: Plan Trading Gold Dari Kosong".
+- Fasa ikut strategi/grand-finale-video.md: SEEDING 1 hingga 10 Dis dan BUZZ 11 hingga 20 Dis TANPA ajakan beli. Post di bawah hanya mula 21 Dis.
+- Selepas webinar: Asyraf terangkan FTC di hujung Hari 3; follow-up 29 Dis kepada yang balas "FTC" sahaja. Tiada blast desakan, tiada tarikh tutup kecuali Asyraf sahkan.
+
+## Jadual untuk Content Creator dan Video Editor
+- 19 Dis (H-7): Reel Buzz B20 "Bulan lepas Blueprint Top Trader. Bulan ni Grand Finale." Tiada harga/link.
+- 20 Dis (H-6): Threads lembut "Butiran Grand Finale esok. Follow dulu."
+- 21 Dis (H-5, daftar dibuka): Post 1 + Reel A.
+- 22 Dis (H-4): Post 2.
+- 23 Dis (H-3): Post 3 + Reel B.
+- 24 Dis (H-2): Post 4.
+- 25 Dis (H-1): Post 5.
+- 26 hingga 28 Dis: Story "malam ni 9:00" setiap hari.
+- 29 Dis (H+3): post terima kasih + "tulis trading plan kau hari ni", tanpa desakan.
+
+## 5 post promosi (ringkas; teks penuh dalam kit Asyraf)
+1. "Setahun trade gold. Kadang kena, kadang tak. Tapi kau tak tahu KENAPA." Tiada SOP. Soalan: ada SOP bertulis? ADA/BELUM.
+2. "Entry kemas. SL ada. Harga tetap lari arah lain." Masalah arah, 3 soalan sebelum buka chart. Soalan: berita dulu (1) atau chart (2)?
+3. "Harga sampai support. Kau buy. Kena sapu." Level cuma tempat, reaksi candle yang sahkan. Soalan: PERNAH/TAK.
+4. "Webinar ni bukan untuk semua orang." Bukan untuk pencari signal atau kaya cepat. Soalan: CARI SIGNAL / NAK FAHAM.
+5. "Esok malam 9:00. 3 malam terakhir 2026." Bawa buku nota, chart, satu soalan. Soalan: soalan apa nak aku jawab?
+
+## 2 Reel promosi (Video Editor, produksi Launching Rabu 16 Dis)
+- A (21 Dis, ~35 s): Hook "Kena SL lagi? Masalahnya bukan indicator kau." 3 SL berturut atas chart M30, cheat sheet 4 langkah (Arah H4, Lokasi zon, Pengesahan candle, Plan keluar sebelum masuk), CTA.
+- B (23 Dis, ~38 s): Hook "Ni bukan group signal." Pangkah 3 benda yang TAK ada (signal, janji untung, tambah lot), tunjuk 3 benda yang ADA atas chart, CTA.
+- Gaya chart sebenar (enjin indicator), tiada 3D, hook teks saat 0 hingga 1.
+
+## Wajib dalam setiap bahan
+- CTA (hanya dari 21 Dis): "Webinar Grand Finale 26 hingga 28 Dis, 9 malam, Zoom, RM49. Link di bio."
+- "Pendidikan sahaja. Bukan nasihat kewangan." dan "Trading forex dan emas berisiko tinggi dan boleh menyebabkan kerugian modal."
+- Tiada janji untung, angka profit, testimoni rekaan, signal, hook status kewangan penonton, atau "seat terhad" melainkan Asyraf sahkan kuota sebenar.
+
+---
+# Arkib: Webinar Blueprint Top Trader 26 hingga 28 Nov 2026 (tamat)
+
+### Webinar Blueprint Top Trader
 - Tarikh: Khamis 26 hingga Sabtu 28 Nov 2026, 9:00 hingga 12:00 malam, Zoom.
 - Pakej: General RM49, Diamond RM97, VIP RM129. Daftar: www.tradelikemrmaza.com (link di bio).
 - Silibus: Hari 1 fundamental dan sentimen (direction). Hari 2 OHLC storyline, SNR confirmation, setup continuation/stopper/retracement, opening candle. Hari 3 confluence, SOP lengkap, trading plan, top-down H4 > H1 > M30, Fibo expansion.
 - Selepas webinar: tawaran Fast Track Coaching (FTC) oleh Asyraf; follow-up 29 Nov hingga 1 Dis.
 
-## Jadual untuk Content Creator dan Video Editor
+### Jadual untuk Content Creator dan Video Editor
 - 23 Nov (H-3): Post 1 (Hari 1, direction).
 - 24 Nov (H-2): Post 2 (Hari 2, OHLC/SL disapu) + Reel promosi A.
 - 25 Nov (H-1): Post 3 (Hari 2, 3 jenis setup).
@@ -15,23 +52,23 @@ Dikemas kini: 24 Nov 2026 malam (Zara, kit v2). Sebelum ini: 22 Nov. Kit penuh (
 - 27 Nov (Hari 2): Reel promosi B.
 - 28 Nov (Hari 3): Post 5 (Hari 3, indicator cuma pengesahan).
 
-## 5 post promosi (ringkas; teks penuh dalam kit Asyraf)
+### 5 post promosi (ringkas; teks penuh dalam kit Asyraf)
 1. "Chart sama. Dua trader. Seorang buy, seorang sell." Direction dulu (fundamental + sentimen), soalan: berita dulu atau chart dulu?
 2. "Kau kena SL betul-betul sebelum harga jalan ke arah kau?" Level cuma tempat, candle (OHLC) yang cerita. Soalan: pernah kena sapu SL?
 3. "3 jenis setup bila harga sampai level": continuation, stopper, retracement. Soalan: yang mana selalu tipu kau, 1, 2 atau 3?
 4. "Kenapa trader rajin belajar tetap tak konsisten?" Satu SOP: top-down H4 > H1 > M30, confluence, plan keluar sebelum masuk. Soalan: ada trading plan bertulis?
 5. "Indicator bukan strategi. Indicator cuma pengesahan." Confluence + Fibo expansion untuk sasaran keluar, Hari 3. Soalan: indicator apa paling kau percaya?
 
-## 2 Reel promosi
+### 2 Reel promosi
 - A: Hook "Level betul. Arah salah. Itu sebab kau kena SL." Chart sentuh SNR dan kena SL, label OHLC, cheat sheet 3 jenis setup, CTA Hari 2.
 - B: Hook "Belajar 10 strategi, tetap tak konsisten? Kau kurang SATU benda." Skrin indicator bersepah jadi kosong, 3 kotak top-down, CTA Hari 3.
 
-## Wajib dalam setiap bahan
+### Wajib dalam setiap bahan
 - CTA: "Webinar Blueprint Top Trader 26 hingga 28 Nov, 9 malam, Zoom. Link di bio / tradelikemrmaza.com."
 - "Pendidikan sahaja. Bukan nasihat kewangan." dan "Trading forex dan emas berisiko tinggi dan boleh menyebabkan kerugian modal."
 - Tiada janji untung, angka profit, testimoni rekaan, signal, atau "seat terhad" melainkan Asyraf sahkan kuota sebenar.
 
-## Kit v2 (24 Nov): post dan Reel BARU untuk 25 hingga 29 Nov
+### Kit v2 (24 Nov): post dan Reel BARU untuk 25 hingga 29 Nov
 Tambahan kepada Post 1 hingga 5 dan Reel A/B di atas (jangan ganti yang sudah dijadual). Teks penuh dalam kit Asyraf.
 - 25 Nov (H-1): P1 "Kau boleh analisa chart 3 jam. Tapi kalau tak jawab soalan ni dulu, semua terbalik." Direction dulu (Hari 1). Soalan: semak kalendar berita dulu? YA/TAK.
 - 25 Nov (H-1): Reel C, hook "Gold naik seminggu, kau asyik sell. Sebab kau skip langkah pertama." Cheat sheet 3 soalan sebelum buka chart (berita, risk-on/off, struktur H4). CTA Hari 1.
