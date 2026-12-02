@@ -1,0 +1,38 @@
+// Ilustrasi grafik (bukan AI, bukan foto) untuk babak cerita bila gambar/klip AI tak dapat dimuat turun.
+// guna: node ilustrasi.js v59   -> v59/img/b1.jpg .. b6.jpg (1080x1920), ikut senarai babak dalam ilustrasi-cfg.json
+// Komponen: phone (chart dalam telefon), clock, score (W/L), desk (meja pejabat), plan (kertas SL dulu), moon (malam), label.
+const {chromium}=require("playwright");const fs=require("fs"),path=require("path");
+const NAVY="#0F1B33",GOLD="#E7CE7C",RED="#E0465A",INK="#F4F1E8",MUTE="#9AA6BF",CY="#7FD3FF";
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+function candles(x,y,w,h,n,trend,seed,hi=-1){let v=50,c=[];for(let i=0;i<n;i++){const t=trend[Math.min(trend.length-1,Math.floor(i/n*trend.length))];v+=t+(rnd(i*3.1+seed)-0.5)*6;c.push(v)}
+  const mn=Math.min(...c)-8,mx=Math.max(...c)+8,Y=q=>y+h-(q-mn)/(mx-mn)*h,cw=w/n;let g="";
+  for(let i=0;i<n;i++){const o=i?c[i-1]:c[0]-2,cl=c[i],col=cl>=o?GOLD:RED,X=x+(i+.5)*cw;g+=`<line x1="${X}" x2="${X}" y1="${Y(Math.max(o,cl)+3+rnd(i)*3)}" y2="${Y(Math.min(o,cl)-3-rnd(i+9)*3)}" stroke="${col}" stroke-width="3"/><rect x="${X-cw*.32}" y="${Y(Math.max(o,cl))}" width="${cw*.64}" height="${Math.max(3,Math.abs(Y(o)-Y(cl)))}" fill="${col}" rx="2" ${i===hi?'stroke="#fff" stroke-width="4"':''}/>`}
+  return {g,Y,last:c[n-1],X:i=>x+(i+.5)*cw}}
+function phone(cx,cy,s,o){const w=470*s,h=900*s,x=cx-w/2,y=cy-h/2;const C=candles(x+30*s,y+200*s,w-60*s,h-380*s,o.n||22,o.trend||[1],o.seed||1);
+  let g=`<g><rect x="${x-10}" y="${y-10}" width="${w+20}" height="${h+20}" rx="${70*s}" fill="#1b2438"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${60*s}" fill="#070b14" stroke="#2c3854" stroke-width="4"/>`;
+  g+=`<rect x="${cx-60*s}" y="${y+22*s}" width="${120*s}" height="${26*s}" rx="${13*s}" fill="#1b2438"/>`;
+  g+=`<text x="${x+40*s}" y="${y+120*s}" fill="${MUTE}" font-family="Pop" font-weight="700" font-size="${34*s}">XAUUSD</text>`;
+  if(o.pl)g+=`<rect x="${x+w-250*s}" y="${y+78*s}" width="${210*s}" height="${66*s}" rx="${16*s}" fill="${o.pl[1]}"/><text x="${x+w-145*s}" y="${y+124*s}" fill="${o.pl[1]===GOLD?NAVY:"#fff"}" font-family="Anton" font-size="${44*s}" text-anchor="middle">${o.pl[0]}</text>`;
+  g+=C.g;if(o.sl)g+=`<line x1="${x+20*s}" x2="${x+w-20*s}" y1="${C.Y(o.sl[0])}" y2="${C.Y(o.sl[0])}" stroke="${RED}" stroke-width="5" stroke-dasharray="12 8"/><text x="${x+w-30*s}" y="${C.Y(o.sl[0])-12}" fill="${RED}" font-family="Anton" font-size="${36*s}" text-anchor="end">${o.sl[1]||"SL"}</text>`;
+  if(o.btn)g+=`<rect x="${x+40*s}" y="${y+h-150*s}" width="${w-80*s}" height="${96*s}" rx="${24*s}" fill="${o.btn[1]}"/><text x="${cx}" y="${y+h-87*s}" fill="${o.btn[1]===GOLD?NAVY:"#fff"}" font-family="Anton" font-size="${50*s}" text-anchor="middle">${o.btn[0]}</text>`;
+  if(o.alert)g+=`<g><rect x="${x+20*s}" y="${y+150*s}" width="${w-40*s}" height="${120*s}" rx="${24*s}" fill="rgba(244,241,232,.95)"/><circle cx="${x+80*s}" cy="${y+210*s}" r="${30*s}" fill="${GOLD}"/><text x="${x+130*s}" y="${y+205*s}" fill="${NAVY}" font-family="Anton" font-size="${38*s}">ALERT</text><text x="${x+130*s}" y="${y+248*s}" fill="#5A6785" font-family="Pop" font-weight="700" font-size="${26*s}">${o.alert}</text></g>`;
+  return g+`</g>`}
+function clock(cx,cy,r,hh,mm,col=INK){const a=(mm/60)*360,b=((hh%12)+mm/60)/12*360;let g=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="rgba(5,8,15,.75)" stroke="${col}" stroke-width="10"/>`;
+  for(let i=0;i<12;i++){const t=i/12*Math.PI*2;g+=`<line x1="${cx+Math.sin(t)*r*.8}" y1="${cy-Math.cos(t)*r*.8}" x2="${cx+Math.sin(t)*r*.92}" y2="${cy-Math.cos(t)*r*.92}" stroke="${col}" stroke-width="6"/>`}
+  g+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(b*Math.PI/180)*r*.5}" y2="${cy-Math.cos(b*Math.PI/180)*r*.5}" stroke="${col}" stroke-width="12" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a*Math.PI/180)*r*.75}" y2="${cy-Math.cos(a*Math.PI/180)*r*.75}" stroke="${GOLD}" stroke-width="8" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="14" fill="${GOLD}"/>`;return g}
+function score(x,y,res){let g="";res.forEach((r,i)=>{const X=x+(i%5)*170,Y=y+Math.floor(i/5)*180,w=r==="W";g+=`<rect x="${X}" y="${Y}" width="140" height="150" rx="24" fill="${w?"rgba(231,206,124,.18)":"rgba(224,70,90,.85)"}" stroke="${w?GOLD:RED}" stroke-width="5"/><text x="${X+70}" y="${Y+105}" fill="${w?GOLD:"#fff"}" font-family="Anton" font-size="80" text-anchor="middle">${w?"W":"L"}</text>`});return g}
+function bar(x,y,w,vals,cols){let g="";const mx=Math.max(...vals.map(Math.abs));vals.forEach((v,i)=>{const bw=w/vals.length,h=Math.abs(v)/mx*300,X=x+i*bw;g+=`<rect x="${X+8}" y="${v>=0?y-h:y}" width="${bw-16}" height="${h}" rx="8" fill="${cols?cols[i]:(v>=0?GOLD:RED)}"/>`});return g+`<line x1="${x}" x2="${x+w}" y1="${y}" y2="${y}" stroke="${MUTE}" stroke-width="4"/>`}
+function desk(){return `<rect x="0" y="1180" width="1080" height="740" fill="#1a2234"/><rect x="0" y="1170" width="1080" height="24" fill="#2b3550"/>`+`<rect x="140" y="760" width="560" height="380" rx="18" fill="#0b1020" stroke="#2c3854" stroke-width="10"/><rect x="380" y="1140" width="80" height="40" fill="#2c3854"/><rect x="300" y="1170" width="240" height="14" rx="7" fill="#2c3854"/>`+
+  `<g opacity=".8">`+[0,1,2,3,4,5].map(i=>`<rect x="190" y="${810+i*50}" width="${300+rnd(i)*150}" height="20" rx="10" fill="#2c3854"/>`).join("")+`</g>`}
+function moon(){return `<circle cx="860" cy="560" r="90" fill="${INK}" opacity=".9"/><circle cx="895" cy="535" r="85" fill="#0a1222"/>`+Array.from({length:40},(_,i)=>`<circle cx="${rnd(i)*1080}" cy="${450+rnd(i+40)*500}" r="${1+rnd(i+80)*2.5}" fill="#fff" opacity="${.3+rnd(i+3)*.6}"/>`).join("")}
+function label(x,y,s,col,fg,size=56,rot=0){const w=s.length*size*.52+60;return `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.3}" fill="${col}"/><text x="0" y="${size*.3}" fill="${fg}" font-family="Anton" font-size="${size}" text-anchor="middle">${s}</text></g>`}
+const BG={night:["#0a1222","#05080F"],warm:["#2a1a14","#05080F"],red:["#3a0f18","#05080F"],calm:["#0f2238","#05080F"],gold:["#2e2610","#05080F"],office:["#16243c","#070b14"]};
+const LIB={phone,clock,score,bar,desk,moon,label};
+(async()=>{const d=process.argv[2];const cfg=JSON.parse(fs.readFileSync(path.join(__dirname,"ilustrasi-cfg.json")))[path.basename(d)];
+  const css=fs.readFileSync(path.join(__dirname,"..","shared","base.css"),"utf8").split("\n").filter(l=>l.startsWith("@font-face")).join("\n");
+  fs.mkdirSync(path.join(d,"img"),{recursive:true});const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
+  for(let k=0;k<cfg.length;k++){const sc=cfg[k];const [c1,c2]=BG[sc.bg||"night"];let g="";
+    (sc.items||[]).forEach(it=>{const f=LIB[it[0]];g+=f(...it.slice(1))});
+    const html=`<!doctype html><html><head><meta charset="utf-8"><style>${css}html,body{margin:0;width:1080px;height:1920px;overflow:hidden}</style></head><body><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="r" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#r)"/>${g}</svg></body></html>`;
+    const tmp=path.resolve(d,"img","_tmp.html");fs.writeFileSync(tmp,html);await p.goto("file://"+tmp);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(d,"img",`b${k+1}.jpg`),type:"jpeg",quality:90})}
+  fs.unlinkSync(path.resolve(d,"img","_tmp.html"));await b.close();console.log("ilustrasi",d,cfg.length)})();

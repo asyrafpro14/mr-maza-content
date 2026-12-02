@@ -1,0 +1,17 @@
+{
+"v59":[
+ {"bg":"gold","items":[["phone",540,920,0.8,{"trend":[2,2,1],"pl":["HIJAU","#E7CE7C"],"btn":["TUTUP CEPAT","#E7CE7C"],"seed":1}]]},
+ {"bg":"red","items":[["phone",540,920,0.8,{"trend":[-1,-2,-3],"pl":["MERAH","#E0465A"],"btn":["TAK SANGGUP TUTUP","#E0465A"],"seed":2}]]},
+ {"bg":"red","items":[["score",115,640,["W","W","W","L","W","W","W","W","L","W"]],["label",540,1140,"8 MENANG, 2 KALAH","#E0465A","#fff",64]]},
+ {"bg":"calm","items":[["phone",540,920,0.8,{"trend":[1,1,2],"sl":[38,"SL SIAP DULU"],"pl":["IKUT PLAN","#E7CE7C"],"seed":3}]]},
+ {"bg":"warm","items":[["label",540,720,"JUAL YANG UNTUNG","#E7CE7C","#0F1B33",72,-3],["label",540,940,"SIMPAN YANG RUGI","#E0465A","#fff",72,3]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v60":[
+ {"bg":"office","items":[["clock",540,800,230,9,10],["label",540,1150,"9:00  9:05  9:10","#E0465A","#fff",62]]},
+ {"bg":"office","items":[["desk"],["phone",830,1010,0.45,{"trend":[0,1,-1],"seed":4}]]},
+ {"bg":"red","items":[["phone",540,920,0.8,{"trend":[0,-1,1,-1],"pl":["12 TRADE","#E0465A"],"n":30,"seed":6}]]},
+ {"bg":"night","items":[["moon"],["label",540,880,"BOSAN","#9AA6BF","#0F1B33",96,-4],["label",540,1100,"TAKUT TERLEPAS","#E0465A","#fff",84,3]]},
+ {"bg":"calm","items":[["phone",540,920,0.8,{"trend":[1,1],"alert":"Harga sampai level","seed":8}]]},
+ {"bg":"night","items":[["desk"]]}
+]}

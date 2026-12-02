@@ -36,7 +36,7 @@ function build(tl){TL=tl;P=tl.p;
   // bar bab
   let f="";BS.forEach((b,k)=>{const x=b/TL.total*900;f+=`<g transform="translate(${x} 0)"><path d="M0 -8 V-42 L28 -33 L0 -24" fill="#E0465A"/><text id="bl${k}" x="0" y="40" fill="#9AA6BF" font-family="Pop" font-weight="700" font-size="24" text-anchor="middle">0${k+1}</text></g>`});
   W.appendChild(el("div","position:absolute;left:90px;top:1660px;width:900px;height:80px",`<svg width="900" height="80" viewBox="0 -50 900 100" style="overflow:visible"><line x1="0" x2="900" y1="0" y2="0" stroke="rgba(255,255,255,.25)" stroke-width="6" stroke-linecap="round"/><line id="bp" x1="0" x2="0" y1="0" y2="0" stroke="#F4F1E8" stroke-width="6" stroke-linecap="round"/>${f}<circle id="bd" cx="0" cy="0" r="14" fill="#fff"/></svg>`)).id="bar";
-  W.appendChild(el("div","position:absolute;left:0;right:0;top:1790px;text-align:center;font:500 24px Pop;color:#9AA6BF","Pendidikan sahaja. Bukan nasihat kewangan. Watak rekaan, visual AI."));
+  W.appendChild(el("div","position:absolute;left:0;right:0;top:1790px;text-align:center;font:500 24px Pop;color:#9AA6BF",V.foot||"Pendidikan sahaja. Bukan nasihat kewangan. Watak rekaan, visual AI."));
   W.appendChild(el("div","position:absolute;inset:0;background:#fff;opacity:0;mix-blend-mode:screen")).id="fl";
   return TL.total}
 function bab(t){let k=0;BS.forEach((b,i)=>{if(t>=b)k=i});return k}
