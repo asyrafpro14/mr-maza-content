@@ -88,3 +88,8 @@
 ## 2026-12-01 (03:13): OK jana suara batch 1
 - Asyraf: "Ok jana suara" untuk 10 skrip BARU batch 1 (skrip/2026-11-29-batch.md).
 - Video Editor (Rizal): jana suara terus. Cuba API dahulu; jika masih 403, guna connector ElevenLabs creative_generate_speech (eleven_v4, voice 1uDSnuWUOvbosqTWAzfW, generations_count 1, SATU panggilan untuk semua 10 skrip), anggaran ~7k kredit (baki 50.2k). Muat turun mp3 dari full_res_url; jika muat turun disekat, beri link generation kepada Asyraf. Kemudian render dan masukkan ke giliran. Keutamaan tinggi: stok sedia tinggal 8.
+
+## 2026-12-03: Kredit ElevenLabs sudah ditambah
+- Asyraf upgrade/tambah kredit ElevenLabs. Disemak GM: had kini 231,031, guna 120,949, baki ~110k (reset 20 Dis). Halangan "kredit 82" sudah selesai.
+- Video Editor (Rizal): run seterusnya jana suara batch 3 (skrip/2026-12-02-batch3.md, 7 skrip) dan batch 2 yang tertunggak (Ichimoku, Flag, Nombor Bulat) jika mp3 belum ada, ikut bajet CLAUDE.md (semak account_get_usage dahulu).
+- Developer (Imran): kemas kini status kredit dalam semakan pagi.
