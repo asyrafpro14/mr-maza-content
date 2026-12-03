@@ -26,8 +26,11 @@ function desk(){return `<rect x="0" y="1180" width="1080" height="740" fill="#1a
   `<g opacity=".8">`+[0,1,2,3,4,5].map(i=>`<rect x="190" y="${810+i*50}" width="${300+rnd(i)*150}" height="20" rx="10" fill="#2c3854"/>`).join("")+`</g>`}
 function moon(){return `<circle cx="860" cy="560" r="90" fill="${INK}" opacity=".9"/><circle cx="895" cy="535" r="85" fill="#0a1222"/>`+Array.from({length:40},(_,i)=>`<circle cx="${rnd(i)*1080}" cy="${450+rnd(i+40)*500}" r="${1+rnd(i+80)*2.5}" fill="#fff" opacity="${.3+rnd(i+3)*.6}"/>`).join("")}
 function label(x,y,s,col,fg,size=56,rot=0){const w=s.length*size*.52+60;return `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.3}" fill="${col}"/><text x="0" y="${size*.3}" fill="${fg}" font-family="Anton" font-size="${size}" text-anchor="middle">${s}</text></g>`}
+function gap(){const A=candles(110,640,440,240,10,[0.3,-0.2,0.4],5),B=candles(640,1000,330,150,7,[-0.4,0.3],9);
+  return A.g+B.g+`<line x1="80" x2="1000" y1="920" y2="920" stroke="${RED}" stroke-width="6" stroke-dasharray="16 10"/><text x="990" y="900" fill="${RED}" font-family="Anton" font-size="44" text-anchor="end">SL</text>`+
+  `<line x1="595" x2="595" y1="860" y2="980" stroke="${GOLD}" stroke-width="6" stroke-dasharray="10 8"/><path d="M572 975 L595 1010 L618 975 Z" fill="${GOLD}"/>`+label(330,590,"JUMAAT",MUTE,NAVY,48)+label(380,1070,"ISNIN",RED,"#fff",48)+label(595,940,"GAP",GOLD,NAVY,52)}
 const BG={night:["#0a1222","#05080F"],warm:["#2a1a14","#05080F"],red:["#3a0f18","#05080F"],calm:["#0f2238","#05080F"],gold:["#2e2610","#05080F"],office:["#16243c","#070b14"]};
-const LIB={phone,clock,score,bar,desk,moon,label};
+const LIB={phone,clock,score,bar,desk,moon,label,gap};
 (async()=>{const d=process.argv[2];const cfg=JSON.parse(fs.readFileSync(path.join(__dirname,"ilustrasi-cfg.json")))[path.basename(d)];
   const css=fs.readFileSync(path.join(__dirname,"..","shared","base.css"),"utf8").split("\n").filter(l=>l.startsWith("@font-face")).join("\n");
   fs.mkdirSync(path.join(d,"img"),{recursive:true});const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});

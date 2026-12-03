@@ -14,4 +14,69 @@
  {"bg":"night","items":[["moon"],["label",540,880,"BOSAN","#9AA6BF","#0F1B33",96,-4],["label",540,1100,"TAKUT TERLEPAS","#E0465A","#fff",84,3]]},
  {"bg":"calm","items":[["phone",540,920,0.8,{"trend":[1,1],"alert":"Harga sampai level","seed":8}]]},
  {"bg":"night","items":[["desk"]]}
-]}
+],
+"v70":[
+ {"bg":"night","items":[["moon"],["phone",540,900,0.72,{"trend":[-1,-2,-1],"pl":["MERAH","#E0465A"],"btn":["SOROK","#E0465A"],"seed":11}]]},
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[-1,-1,-2],"pl":["MERAH","#E0465A"],"btn":["TAMBAH DUIT","#E0465A"],"seed":12}]]},
+ {"bg":"red","items":[["bar",160,1000,760,[5,4.2,3.1,2,0.8],["#E7CE7C","#E7CE7C","#E0465A","#E0465A","#E0465A"]],["label",540,1110,"SIMPANAN RUMAH","#E0465A","#fff",64]]},
+ {"bg":"calm","items":[["label",540,760,"AKAUN TRADING ASING","#E7CE7C","#0F1B33",64,-2],["label",540,980,"JUMLAH SANGGUP HILANG","#F4F1E8","#0F1B33",56,2]]},
+ {"bg":"warm","items":[["label",540,760,"ISTERI TAHU BERAPA","#E7CE7C","#0F1B33",64,-2],["label",540,980,"HABIS = BERHENTI","#F4F1E8","#0F1B33",60,2],["label",540,1150,"BELAJAR SEMULA","#E7CE7C","#0F1B33",56]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v71":[
+ {"bg":"gold","items":[["phone",540,860,0.75,{"trend":[1,2,1,2],"pl":["DEMO","#E7CE7C"],"seed":13}]]},
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[0,-1,1,-1],"pl":["LIVE","#E0465A"],"sl":[40,"SL DIALIH"],"seed":14}]]},
+ {"bg":"red","items":[["label",540,740,"STRATEGI SAMA","#9AA6BF","#0F1B33",72,-3],["label",540,950,"KEPUTUSAN BEZA","#E0465A","#fff",72,3]]},
+ {"bg":"calm","items":[["phone",540,860,0.75,{"trend":[1,0,1,1],"pl":["KECIL","#E7CE7C"],"seed":15}]]},
+ {"bg":"calm","items":[["label",540,760,"DISIPLIN DULU","#E7CE7C","#0F1B33",72,-2],["label",540,980,"BARU NAIK RISIKO","#F4F1E8","#0F1B33",60,2]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v72":[
+ {"bg":"night","items":[["moon"],["phone",540,900,0.72,{"trend":[2,1,2],"pl":["POST","#E7CE7C"],"seed":16}]]},
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[-1,-2,-1],"pl":["KENA SL","#E0465A"],"btn":["MASUK LAGI","#E0465A"],"seed":17}]]},
+ {"bg":"red","items":[["label",540,740,"BUKAN SEBAB MARKET","#9AA6BF","#0F1B33",64,-3],["label",540,950,"KEJAR ORANG LAIN","#E0465A","#fff",68,3]]},
+ {"bg":"calm","items":[["phone",540,860,0.75,{"trend":[1,1],"btn":["TUTUP APLIKASI","#E7CE7C"],"seed":18}]]},
+ {"bg":"warm","items":[["label",540,760,"ORANG JARANG SHARE RUGI","#E7CE7C","#0F1B33",56,-2],["label",540,980,"BUKA JURNAL SENDIRI","#F4F1E8","#0F1B33",60,2]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v73":[
+ {"bg":"night","items":[["moon"],["phone",540,900,0.72,{"trend":[1,0,1],"pl":["TERBUKA","#E0465A"],"sl":[40,"SL"],"seed":19}]]},
+ {"bg":"night","items":[["label",540,760,"MARKET TUTUP","#9AA6BF","#0F1B33",72,-3],["label",540,980,"BERITA KELUAR","#E0465A","#fff",72,3]]},
+ {"bg":"red","items":[["gap"]]},
+ {"bg":"calm","items":[["clock",540,760,220,5,0],["label",540,1110,"SEMAK SEBELUM TUTUP","#E7CE7C","#0F1B33",60]]},
+ {"bg":"calm","items":[["label",540,760,"KURANGKAN RISIKO","#E7CE7C","#0F1B33",68,-2],["label",540,980,"ATAU TUTUP TERUS","#F4F1E8","#0F1B33",64,2]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v74":[
+ {"bg":"gold","items":[["phone",540,860,0.75,{"trend":[0,1,0],"pl":["MARGIN","#E7CE7C"],"btn":["POSISI BESAR","#E0465A"],"seed":20}]]},
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[-1,-2,-3],"alert":"Margin call","pl":["EQUITY","#E0465A"],"seed":21}]]},
+ {"bg":"red","items":[["label",540,800,"STOP OUT","#E0465A","#fff",120,-3],["label",540,1040,"POSISI DITUTUP","#F4F1E8","#0F1B33",60,2]]},
+ {"bg":"calm","items":[["phone",540,860,0.75,{"trend":[1,1,0],"sl":[40,"SL"],"pl":["DIKIRA","#E7CE7C"],"seed":22}]]},
+ {"bg":"calm","items":[["label",540,760,"MARGIN BUKAN SASARAN","#E7CE7C","#0F1B33",60,-2],["label",540,980,"SAIZ IKUT STOP LOSS","#F4F1E8","#0F1B33",60,2]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v75":[
+ {"bg":"office","items":[["desk"],["label",540,600,"KENA MARAH","#E0465A","#fff",72,-3]]},
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[-1,-2,-1],"pl":["KENA SL","#E0465A"],"btn":["NAK RASA MENANG","#E0465A"],"seed":23}]]},
+ {"bg":"night","items":[["moon"],["label",540,880,"HARI TERUK","#9AA6BF","#0F1B33",80,-4],["label",540,1100,"JADI 2X TERUK","#E0465A","#fff",76,3]]},
+ {"bg":"calm","items":[["label",540,760,"AKU TENANG?","#E7CE7C","#0F1B33",76,-2],["label",540,980,"ATAU TENGAH LARI?","#E0465A","#fff",68,2]]},
+ {"bg":"calm","items":[["clock",540,740,200,6,30],["label",540,1060,"JALAN KAKI DULU","#E7CE7C","#0F1B33",64]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v76":[
+ {"bg":"red","items":[["phone",540,860,0.75,{"trend":[-1,-2,-3],"pl":["HABIS","#E0465A"],"btn":["PADAM APLIKASI","#E0465A"],"seed":24}]]},
+ {"bg":"warm","items":[["score",115,620,["L","W","L","L","W","L","L","L","W","L"]],["label",540,1080,"TULIS SEMUA TRADE","#E7CE7C","#0F1B33",60]]},
+ {"bg":"red","items":[["label",540,760,"RUGI BESAR","#E0465A","#fff",80,-3],["label",540,980,"TANPA STOP LOSS","#F4F1E8","#0F1B33",68,3]]},
+ {"bg":"calm","items":[["label",540,760,"BUKAN MODAL","#9AA6BF","#0F1B33",76,-2],["label",540,980,"TAPI CARA","#E7CE7C","#0F1B33",80,2]]},
+ {"bg":"calm","items":[["phone",540,860,0.75,{"trend":[0,1,0,1],"pl":["DEMO","#E7CE7C"],"sl":[40,"SL"],"seed":25}]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v77":[
+ {"bg":"gold","items":[["phone",540,860,0.75,{"trend":[2,2,1],"pl":["IKUT RASA","#E7CE7C"],"btn":["BUY","#E7CE7C"],"seed":26}]]},
+ {"bg":"red","items":[["score",115,620,["W","L","L","W","L","W","L","L","W","L"]],["label",540,1080,"TAK TAHU KENAPA","#E0465A","#fff",64]]},
+ {"bg":"night","items":[["clock",540,760,220,9,0],["label",540,1110,"MACAM HARI PERTAMA","#9AA6BF","#0F1B33",60]]},
+ {"bg":"office","items":[["desk"],["label",540,640,"CHECKLIST 3 BARIS","#E7CE7C","#0F1B33",60,-2]]},
+ {"bg":"calm","items":[["label",540,700,"1  ARAH TF BESAR","#F4F1E8","#0F1B33",56],["label",540,880,"2  HARGA DI LEVEL","#F4F1E8","#0F1B33",56],["label",540,1060,"3  CANDLE PENGESAHAN","#E7CE7C","#0F1B33",56]]},
+ {"bg":"night","items":[["desk"]]}
+]
+}
