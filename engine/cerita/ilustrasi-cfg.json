@@ -78,5 +78,21 @@
  {"bg":"office","items":[["desk"],["label",540,640,"CHECKLIST 3 BARIS","#E7CE7C","#0F1B33",60,-2]]},
  {"bg":"calm","items":[["label",540,700,"1  ARAH TF BESAR","#F4F1E8","#0F1B33",56],["label",540,880,"2  HARGA DI LEVEL","#F4F1E8","#0F1B33",56],["label",540,1060,"3  CANDLE PENGESAHAN","#E7CE7C","#0F1B33",56]]},
  {"bg":"night","items":[["desk"]]}
+],
+"v83":[
+ {"bg": "gold", "items": [["phone", 540, 900, 0.8, {"trend": [-1, -2, -1], "sl": [22, "SL"], "btn": ["BUY", "#E7CE7C"], "seed": 31}]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [-1, -3, -2], "pl": ["SL KENA", "#E0465A"], "seed": 32}]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [-2, 2, 3], "pl": ["NAIK", "#E7CE7C"], "seed": 33}]]},
+ {"bg": "calm", "items": [["clock", 540, 760, 220, 9, 30], ["label", 540, 1110, "TUNGGU DULU", "#E7CE7C", "#0F1B33", 72]]},
+ {"bg": "calm", "items": [["phone", 540, 900, 0.8, {"trend": [-2, 1, 2], "alert": "Candle tutup atas zon", "seed": 35}]]},
+ {"bg": "night", "items": [["desk"]]}
+],
+"v84":[
+ {"bg": "gold", "items": [["score", 115, 640, ["W", "W", "W", "L", "W", "W", "W", "W", "L", "W"]], ["label", 540, 1140, "WIN RATE 80%", "#E7CE7C", "#0F1B33", 72]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [1, -1, -2], "pl": ["MERAH", "#E0465A"], "seed": 41}]]},
+ {"bg": "warm", "items": [["label", 540, 720, "MENANG: TUTUP CEPAT", "#E7CE7C", "#0F1B33", 64, -3], ["label", 540, 940, "KALAH: DIBIAR", "#E0465A", "#fff", 64, 3]]},
+ {"bg": "red", "items": [["bar", 140, 1000, 800, [1, 1, 1, 1, 1, 1, 1, 1, -5, -5], ["#E7CE7C", "#E7CE7C", "#E7CE7C", "#E7CE7C", "#E7CE7C", "#E7CE7C", "#E7CE7C", "#E7CE7C", "#E0465A", "#E0465A"]]]},
+ {"bg": "calm", "items": [["score", 115, 640, ["W", "L", "W", "L", "L", "W", "W", "L", "W", "L"]], ["label", 540, 1140, "RUGI DIPOTONG IKUT PLAN", "#E7CE7C", "#0F1B33", 56]]},
+ {"bg": "night", "items": [["desk"]]}
 ]
 }
