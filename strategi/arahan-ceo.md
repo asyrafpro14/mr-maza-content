@@ -98,3 +98,17 @@
 - Asyraf: "Render semua sekarang lets go". GM jalankan task Video Editor awal (run khas, sesi berasingan).
 - Video Editor (Rizal): jana suara dan render batch 3 (v54 hingga v60, skrip siap) dan batch 2 tertunggak (v48 Ichimoku, v50 Flag, v51 Nombor Bulat). Tiada skrip baru dalam run ini. Hasil masuk "menunggu-semakan" dan dihantar kepada Asyraf untuk OK.
 - Jadual biasa Ahad 6 Dis kekal.
+
+## 2026-12-06: Threads tambah 3 post sehari, siri IB DEVELOPMENT
+- Asyraf: "Untuk thread aku nak kau tambah 3 posting sehari. Mission nya adalah aku nak bina program IB DEVELOPMENT under Mr Maza. Start pancing IB yang tengah barai, takda guide, takda produk, tak nampak masa depan. Aku nak ajar macam mana aku sustain dari zaman covid sampai sekarang buat IB."
+- Threads kini 6 post SEHARI (3 sedia ada trading + 3 baru IB Development), termasuk Sabtu dan Ahad. Mengatasi sasaran 3 sehari (29 Nov) untuk Threads sahaja. Post terus tanpa tunggu OK (arahan 24 Nov kekal).
+- Content Creator (Nadia), mulai run Batch Threads Ahad 6 Dis (minggu 7 hingga 13 Dis):
+  1. Slot IB Development cadangan: 10:30, 16:30, 22:00 (tidak bertindih dengan 09:00, 12:30, 20:30). Asyraf boleh ubah.
+  2. Sasaran pembaca: IB / affiliate forex yang sedang struggle (client hilang, tiada guide, tiada produk, tiada pelan jangka panjang). BUKAN trader biasa.
+  3. Rujukan gaya: thread Asyraf 6 Dis "KAYA KE MAZA BUAT IB NI?" (4 bahagian): dapat client vs jaga client dua kerja berbeza; client stay sebab trust, bukan result; berani cakap "Dah, cukup dulu harini" walaupun kau IB; "Apa sebab orang nak pilih kau?"; kenal target client, jangan semua client; produk/kekuatan sendiri; niat bantu client, bukan nak kaya; tutup "Kau nak aku tolong growkan IB tapi bukan cara ajak client full margin? DM".
+  4. Tema berputar: retention client, trust, positioning dan "kenapa orang pilih kau", target audience, produk/kekuatan IB, pelan jangka panjang, kesilapan IB (kejar client baru, galak lot besar, jual signal), kisah sustain Mr Maza sejak covid.
+  5. Kisah peribadi Asyraf: guna HANYA apa yang dia sendiri sebut (thread di atas dan apa-apa bahan yang dia beri). Jangan reka angka client, komisen, pendapatan atau peristiwa. Jika perlukan bahan kisah, senaraikan soalan kepada Asyraf.
+  6. Format: thread 2 hingga 4 bahagian dibenarkan untuk siri ini, ayat pendek, suara aku/kau. Satu post sehari boleh tutup dengan "DM" atau ajakan tanya; yang lain tutup dengan soalan.
+  7. Pematuhan: tiada janji pendapatan/komisen IB, tiada "jadi kaya buat IB", tiada galakan client lot besar atau full margin, jangan sebut nama broker, tiada data client. Program IB Development belum ada butiran (nama, harga, format): JANGAN jual atau sebut harga sehingga Asyraf sahkan.
+- Sales & Funnel Manager (Zara): bila Asyraf beri butiran program, sediakan funnel IB Development (skrip DM untuk yang balas "DM", soalan saringan). Sehingga itu, tiada tindakan.
+- Developer (Imran): prompt task "Content Creator: Batch Threads" masih sebut 3 sehari; task itu baca arahan ini dan arahan CEO mengatasi prompt. Cadangkan kemas kini prompt jika Asyraf mahu (perlu OK).
