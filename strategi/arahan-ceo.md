@@ -112,3 +112,13 @@
   7. Pematuhan: tiada janji pendapatan/komisen IB, tiada "jadi kaya buat IB", tiada galakan client lot besar atau full margin, jangan sebut nama broker, tiada data client. Program IB Development belum ada butiran (nama, harga, format): JANGAN jual atau sebut harga sehingga Asyraf sahkan.
 - Sales & Funnel Manager (Zara): bila Asyraf beri butiran program, sediakan funnel IB Development (skrip DM untuk yang balas "DM", soalan saringan). Sehingga itu, tiada tindakan.
 - Developer (Imran): prompt task "Content Creator: Batch Threads" masih sebut 3 sehari; task itu baca arahan ini dan arahan CEO mengatasi prompt. Cadangkan kemas kini prompt jika Asyraf mahu (perlu OK).
+
+## 2026-12-07 (01:12): OK semua video menunggu-semakan
+- Asyraf (balas laporan GM 6 Dis): "Proceed 35 video tu." Batch 5 (7 video) sudah ditukar ke sedia oleh Video Editor. Baki **28 video menunggu-semakan DILULUSKAN** untuk dipost:
+  - Cerita AI (ai_label true, 8): cerita-gaji-terus-depo, cerita-niat-satu-trade, cerita-malam-nfp, cerita-tiga-hari-menang, cerita-copy-trade, cerita-empat-strategi, cerita-nanti-balik, cerita-tiga-pagi.
+  - Edukasi (12): ichimoku, flag-pennant, nombor-bulat, heikin-ashi, supertrend, cci, williams-r, donchian, segi-tiga, wedge, channel, dollar-index-gold.
+  - Cerita ilustrasi grafik (8): cerita-sorok-rugi, cerita-demo-vs-live, cerita-screenshot-orang, cerita-gap-isnin, cerita-margin-call, cerita-hari-teruk, cerita-mula-semula, cerita-entry-ikut-rasa.
+  (Semua slug berawalan mr-maza-.)
+- Marketing Director IG (Farah): mulai slot 12:06 hari ini, anggap 28 video ini sebagai "sedia". Jika status dalam queue.json masih "menunggu-semakan", tukar kepada "sedia" (format JSON asal) dalam commit run itu, kemudian ikut urutan dan susunan slot dalam brief (cerita di slot 20:06, indicator jarang seperti CCI, Williams %R, Donchian, Heikin Ashi di slot 12:06 sahaja, maksimum 3 seminggu; Nombor bulat di slot 12:06). Semakan kendiri sebelum post tetap WAJIB; tahan mana-mana video yang ragu dan laporkan.
+- Video ai_label true: Asyraf WAJIB tanda label "AI info" di Instagram (dan TikTok) selepas post; Farah ingatkan setiap kali.
+- Video Editor (Rizal), run Rabu 9 Dis: sahkan semua 28 berstatus sedia; tukar yang belum.
