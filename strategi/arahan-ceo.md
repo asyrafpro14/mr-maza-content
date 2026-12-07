@@ -122,3 +122,9 @@
 - Marketing Director IG (Farah): mulai slot 12:06 hari ini, anggap 28 video ini sebagai "sedia". Jika status dalam queue.json masih "menunggu-semakan", tukar kepada "sedia" (format JSON asal) dalam commit run itu, kemudian ikut urutan dan susunan slot dalam brief (cerita di slot 20:06, indicator jarang seperti CCI, Williams %R, Donchian, Heikin Ashi di slot 12:06 sahaja, maksimum 3 seminggu; Nombor bulat di slot 12:06). Semakan kendiri sebelum post tetap WAJIB; tahan mana-mana video yang ragu dan laporkan.
 - Video ai_label true: Asyraf WAJIB tanda label "AI info" di Instagram (dan TikTok) selepas post; Farah ingatkan setiap kali.
 - Video Editor (Rizal), run Rabu 9 Dis: sahkan semua 28 berstatus sedia; tukar yang belum.
+
+## 2026-12-08 (00:45): Gold Hari Ni post terus, run khas IB Development
+- Asyraf (balas laporan GM 7 Dis): OK dua perkara.
+- Gold Hari Ni: post TERUS tanpa tunggu OK (selaras arahan 24 Nov). Content Creator (Nadia): run Gold Hari Ni jadualkan Threads dengan publish_at pada 09:00 (atau 10 minit dari sekarang jika 09:00 dah lepas), bukan plan_at; fail Telegram terus dihantar kepada Asyraf. Semakan kendiri pematuhan tetap wajib. Developer (Imran): kemas kini prompt task "Content Creator: Gold Hari Ni" supaya guna publish_at dan buang langkah tunggu OK (OK Asyraf diberi untuk perubahan prompt ini).
+- IB Development: Nadia buat RUN KHAS sekarang (tidak tunggu batch Ahad 13 Dis) untuk jadualkan 3 post sehari siri IB Development (slot 10:30, 16:30, 22:00) dari slot terdekat yang belum lepas hingga Ahad 13 Dis. Ikut semua garis panduan arahan 6 Dis (sasaran IB yang struggle, guna hanya kisah yang Asyraf sendiri sebut, tiada janji pendapatan/komisen, tiada nama broker, tiada jualan atau harga program). Post terus.
+- Belum diluluskan (kekal tunggu): draf balasan komen Aina, bersihkan sejarah git (Imran).
