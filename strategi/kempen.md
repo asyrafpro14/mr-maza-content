@@ -1,11 +1,12 @@
 # Kempen semasa (ditulis oleh Sales & Funnel Manager)
-Dikemas kini: Selasa 1 Dis 2026 malam (Zara). Kit penuh (WhatsApp, tawaran FTC, bantahan, kalkulator funnel) dihantar terus kepada Asyraf, bukan dalam repo.
+Dikemas kini: Selasa 8 Dis 2026 malam (Zara), kit v2. Kit penuh (WhatsApp, tawaran FTC, bantahan, kalkulator funnel) dihantar terus kepada Asyraf, bukan dalam repo.
 
 ## Webinar Grand Finale (DRAF, belum disahkan Asyraf)
-- Andaian: Sabtu 26 hingga Isnin 28 Dis 2026, 9:00 hingga 12:00 malam, Zoom, RM49, daftar www.tradelikemrmaza.com (link di bio). Silibus, isi tiket, rakaman dan kuota: tunggu Asyraf.
+- Andaian: Sabtu 26 hingga Isnin 28 Dis 2026, 9:00 hingga 12:00 malam, Zoom, RM49, daftar www.tradelikemrmaza.com (link di bio). Silibus diandaikan ikut struktur Nov (Hari 1 arah, Hari 2 storyline candle dan pengesahan level, Hari 3 SOP dan trading plan); semak semula bila silibus sah.
 - Pilihan B jika Dis tak jadi: 9 hingga 11 Jan 2027, "Reset 2027: Plan Trading Gold Dari Kosong".
-- Fasa ikut strategi/grand-finale-video.md: SEEDING 1 hingga 10 Dis dan BUZZ 11 hingga 20 Dis TANPA ajakan beli. Post di bawah hanya mula 21 Dis.
-- Selepas webinar: Asyraf terangkan FTC di hujung Hari 3; follow-up 29 Dis kepada yang balas "FTC" sahaja. Tiada blast desakan, tiada tarikh tutup kecuali Asyraf sahkan.
+- Keputusan diminta dari Asyraf sebelum Ahad 13 Dis: tarikh, nama acara, silibus (untuk Reel B20 19 Dis dan produksi Rizal Rabu 16 Dis). Sebelum 15 Dis: pakej, rakaman ulang tayang.
+- Fasa ikut strategi/grand-finale-video.md: SEEDING hingga 10 Dis, BUZZ 11 hingga 20 Dis TANPA ajakan beli. Post di bawah hanya mula 21 Dis.
+- Selepas webinar: Asyraf terangkan FTC di hujung Hari 3; follow-up 29 Dis, butiran FTC hanya kepada yang balas "FTC". Tiada blast desakan, tiada tarikh tutup kecuali Asyraf sahkan.
 
 ## Jadual untuk Content Creator dan Video Editor
 - 19 Dis (H-7): Reel Buzz B20 "Bulan lepas Blueprint Top Trader. Bulan ni Grand Finale." Tiada harga/link.
@@ -18,17 +19,17 @@ Dikemas kini: Selasa 1 Dis 2026 malam (Zara). Kit penuh (WhatsApp, tawaran FTC, 
 - 26 hingga 28 Dis: Story "malam ni 9:00" setiap hari.
 - 29 Dis (H+3): post terima kasih + "tulis trading plan kau hari ni", tanpa desakan.
 
-## 5 post promosi (ringkas; teks penuh dalam kit Asyraf)
-1. "Setahun trade gold. Kadang kena, kadang tak. Tapi kau tak tahu KENAPA." Tiada SOP. Soalan: ada SOP bertulis? ADA/BELUM.
-2. "Entry kemas. SL ada. Harga tetap lari arah lain." Masalah arah, 3 soalan sebelum buka chart. Soalan: berita dulu (1) atau chart (2)?
-3. "Harga sampai support. Kau buy. Kena sapu." Level cuma tempat, reaksi candle yang sahkan. Soalan: PERNAH/TAK.
-4. "Webinar ni bukan untuk semua orang." Bukan untuk pencari signal atau kaya cepat. Soalan: CARI SIGNAL / NAK FAHAM.
-5. "Esok malam 9:00. 3 malam terakhir 2026." Bawa buku nota, chart, satu soalan. Soalan: soalan apa nak aku jawab?
+## 5 post promosi v2 (MENGGANTIKAN v1; hook formula brief 6 Dis "aksi salah + kena sapu"; teks penuh dalam kit Asyraf)
+1. 21 Dis: "Harga sentuh support. Kau terus buy. 5 minit lepas tu, kena sapu." Level cuma tempat, reaksi candle + arah yang sahkan. Soalan: Komen TUNGGU atau TERUS (candle tutup).
+2. 22 Dis: "Letak SL betul-betul bawah support. Kena sapu dulu, lepas tu baru harga naik." Zon, bukan garis (Hari 2). Soalan: SL kau DALAM atau LUAR zon?
+3. 23 Dis: "Gold naik 3 hari. Kau sell sebab 'dah terlalu tinggi'." Masalah arah, 3 soalan sebelum buka chart (Hari 1). Soalan: semak H4 dulu? YA atau TAK.
+4. 24 Dis: "Webinar ni bukan untuk semua orang." Bukan untuk pencari signal, kaya cepat, tambah lot kejar rugi. Soalan: SIGNAL atau FAHAM?
+5. 25 Dis (H-1): "Entry kemas. Harga jalan ke arah kau. Lepas tu patah balik." Plan keluar sebelum masuk; esok 9:00, bawa chart, buku nota, satu soalan. Soalan: ADA atau BELUM plan keluar?
 
-## 2 Reel promosi (Video Editor, produksi Launching Rabu 16 Dis)
-- A (21 Dis, ~35 s): Hook "Kena SL lagi? Masalahnya bukan indicator kau." 3 SL berturut atas chart M30, cheat sheet 4 langkah (Arah H4, Lokasi zon, Pengesahan candle, Plan keluar sebelum masuk), CTA.
-- B (23 Dis, ~38 s): Hook "Ni bukan group signal." Pangkah 3 benda yang TAK ada (signal, janji untung, tambah lot), tunjuk 3 benda yang ADA atas chart, CTA.
-- Gaya chart sebenar (enjin indicator), tiada 3D, hook teks saat 0 hingga 1.
+## 2 Reel promosi (Video Editor, produksi Rabu 16 Dis)
+- A (21 Dis, ~35 s): Hook "Sentuh support terus buy? Itu sebab kau kena sapu." 3 kali kena sapu atas chart M30, skrin checklist 4 langkah di saat 11 hingga 24 dengan "Save ni" (Arah H4, Lokasi zon, Pengesahan candle tutup, Plan keluar sebelum masuk), CTA, teks soalan TUNGGU/TERUS 4 saat terakhir.
+- B (23 Dis, ~38 s): Hook "Ikut entry group signal, kena SL. Ni bukan group signal." Pangkah 3 benda TAK ada (signal, janji untung, tambah lot), 3 benda ADA atas chart (arah, storyline candle, plan keluar), CTA, soalan SIGNAL/FAHAM.
+- Gaya chart sebenar (enjin indicator), tiada 3D, hook teks saat 0 hingga 1. Mesej signal dalam Reel B mesti generik (tiada nama broker atau orang sebenar).
 
 ## Wajib dalam setiap bahan
 - CTA (hanya dari 21 Dis): "Webinar Grand Finale 26 hingga 28 Dis, 9 malam, Zoom, RM49. Link di bio."
