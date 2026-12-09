@@ -128,3 +128,6 @@
 - Gold Hari Ni: post TERUS tanpa tunggu OK (selaras arahan 24 Nov). Content Creator (Nadia): run Gold Hari Ni jadualkan Threads dengan publish_at pada 09:00 (atau 10 minit dari sekarang jika 09:00 dah lepas), bukan plan_at; fail Telegram terus dihantar kepada Asyraf. Semakan kendiri pematuhan tetap wajib. Developer (Imran): kemas kini prompt task "Content Creator: Gold Hari Ni" supaya guna publish_at dan buang langkah tunggu OK (OK Asyraf diberi untuk perubahan prompt ini).
 - IB Development: Nadia buat RUN KHAS sekarang (tidak tunggu batch Ahad 13 Dis) untuk jadualkan 3 post sehari siri IB Development (slot 10:30, 16:30, 22:00) dari slot terdekat yang belum lepas hingga Ahad 13 Dis. Ikut semua garis panduan arahan 6 Dis (sasaran IB yang struggle, guna hanya kisah yang Asyraf sendiri sebut, tiada janji pendapatan/komisen, tiada nama broker, tiada jualan atau harga program). Post terus.
 - Belum diluluskan (kekal tunggu): draf balasan komen Aina, bersihkan sejarah git (Imran).
+
+## 2026-12-10 (05:53): IB Development mula esok
+- Asyraf (balas semakan Developer 10 Dis): "Runa ib divelopment start esok". Run khas siri IB Development (arahan 8 Dis) bermula Jumaat 11 Dis, bukan hari ini: slot 10:30, 16:30, 22:00 pada 11, 12 dan 13 Dis (9 post). Garis panduan arahan 6 Dis dan 8 Dis kekal. Developer jalankan task Batch Threads sekali sebagai run khas ini.
