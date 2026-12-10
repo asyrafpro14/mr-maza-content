@@ -39,7 +39,7 @@ Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Lik
 2. Tulis/ubah `vN.js`, `python3 assemble.py N`, render frame semakan (`node vN/render.js frames t1 t2 ...`), buat contact sheet, betulkan pertindihan.
 3. `node events.js vN && python3 audio.py vN N`, `node vN/render.js video`.
 4. `bash engine/shared/master.sh vN/v.mp4 vN/audio.wav out.mp4` (puncak mesti bawah 0 dBFS; semak dengan astats).
-5. Salin ke `docs/videos/<slug>.mp4` (mampat crf 25 jika > 25MB), tambah ke `queue.json` dengan status `menunggu-semakan`, commit & push.
+5. Salin ke `docs/videos/<slug>.mp4` (mampat crf 25 jika > 25MB), tambah ke `queue.json` dengan status `sedia` selepas semakan kendiri lulus (arahan CEO 10 Dis; kekalkan `menunggu-semakan` hanya jika ragu), commit & push.
 
 ## Git
 - Klon: `git clone --depth 1 https://github.com/asyrafpro14/mr-maza-content` (guna add_repo dahulu jika repo belum dilampirkan).
