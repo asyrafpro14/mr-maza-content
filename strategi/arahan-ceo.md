@@ -131,3 +131,10 @@
 
 ## 2026-12-10 (05:53): IB Development mula esok
 - Asyraf (balas semakan Developer 10 Dis): "Runa ib divelopment start esok". Run khas siri IB Development (arahan 8 Dis) bermula Jumaat 11 Dis, bukan hari ini: slot 10:30, 16:30, 22:00 pada 11, 12 dan 13 Dis (9 post). Garis panduan arahan 6 Dis dan 8 Dis kekal. Developer jalankan task Batch Threads sekali sebagai run khas ini.
+
+## 2026-12-10: Video baru terus "sedia" tanpa tunggu OK
+- Asyraf (balas Video Editor selepas batch 6): "Post tanpa tunggu ok."
+- Video Editor (Rizal): mulai run seterusnya, selepas render dan semakan kendiri lulus, video baru terus masuk queue dengan status "sedia" (bukan "menunggu-semakan"). Tiada lagi langkah tunggu OK Asyraf untuk video. Mengatasi langkah 6 dan 7 prompt task Video Editor serta peraturan "menunggu-semakan" dalam CLAUDE.md untuk video Mr Maza.
+- Semakan kendiri WAJIB sebelum tandakan sedia: tiada janji untung, signal, entry/SL/TP, galakan lot/deposit, em dash; ada "Pendidikan sahaja. Bukan nasihat kewangan."; fakta disemak; puncak audio bawah 0 dBFS; tiada pertindihan teks. Jika ragu tentang satu video, kekalkan video itu sahaja sebagai "menunggu-semakan" dan laporkan.
+- Video Editor masih hantar video + caption kepada Asyraf (SendUserFile) untuk makluman. Video ai_label true: Asyraf tetap tanda label "AI info".
+- Kekal perlukan OK Asyraf: SRR/RSS, Kotak Hitam, setup tandatangan.
