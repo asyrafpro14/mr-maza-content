@@ -139,3 +139,7 @@
 - Semakan kendiri WAJIB sebelum tandakan sedia: tiada janji untung, signal, entry/SL/TP, galakan lot/deposit, em dash; ada "Pendidikan sahaja. Bukan nasihat kewangan."; fakta disemak; puncak audio bawah 0 dBFS; tiada pertindihan teks. Jika ragu tentang satu video, kekalkan video itu sahaja sebagai "menunggu-semakan" dan laporkan.
 - Video Editor masih hantar video + caption kepada Asyraf (SendUserFile) untuk makluman. Video ai_label true: Asyraf tetap tanda label "AI info".
 - Kekal perlukan OK Asyraf: SRR/RSS, Kotak Hitam, setup tandatangan.
+
+## 2026-12-11 (11:30): Prompt Batch Threads dikemas kini (IB Development tetap)
+- Asyraf (balas semakan Developer 11 Dis): "Boleh jgk". Developer (Imran) kemas kini prompt task "Content Creator: Batch Threads" (jadual Ahad 19:40 tidak berubah).
+- Mulai run Ahad 13 Dis (minggu 14 hingga 20 Dis): Threads 6 post sehari termasuk Sabtu dan Ahad = 3 trading (Isnin hingga Jumaat 12:30, 20:30 + Gold Hari Ni 09:00; Sabtu dan Ahad 09:00, 12:30, 20:30) + 3 IB Development (10:30, 16:30, 22:00 setiap hari). Garis panduan IB Development 6 Dis dan 8 Dis dimasukkan terus dalam prompt. Post terus selepas semakan kendiri.
