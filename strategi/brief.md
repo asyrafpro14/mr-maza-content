@@ -1,75 +1,88 @@
-# Brief strategi minggu 6 hingga 12 Dis 2026
-Ditulis: Marketing Director, Sabtu 5 Dis. Analisis penuh: `strategi/laporan-2026-12-05.md`.
-Hierarki: `strategi/arahan-ceo.md` > `strategi/grand-finale-video.md` (pelan Disember) > brief ini. Minggu ini: SEEDING 6 hingga 10 Dis, BUZZ mula 11 Dis (hanya jika bahan Asyraf ada; lihat bawah). Tiada CTA jualan sepanjang minggu.
+# Brief strategi minggu 13 hingga 19 Dis 2026
+Ditulis: Marketing Director, Sabtu 12 Dis. Analisis penuh: `strategi/laporan-2026-12-12.md`.
+Hierarki: `strategi/arahan-ceo.md` > `strategi/grand-finale-video.md` (pelan Disember) > brief ini. Fasa: BUZZ (11 hingga 20 Dis) TETAPI bahan Asyraf belum ada, jadi minggu ini kekal seeding + B8/B11. Tiada CTA jualan sehingga 21 Dis.
 
-## Ringkasan data (29 Nov hingga 5 Dis)
-- 21 Reel, semua tepat slot. Purata **194 views** setiap Reel matang (minggu lepas 128, +51%). Skip 3 saat purata 67% (minggu lepas 73%). Save 0.66 setiap 100 views. Share 6. Komen **0**. Follower baru 15.
-- Views bukan follower 4,146 (59% daripada views akaun), naik 54%: Instagram mula tolak ke orang baru. Tapi follow tak ikut naik.
-- Top 3: Pengesahan SNR 416 (5 save), Double top/bottom 364 (5 save, skip 53%), Wick sapu vs breakout 272.
-- Lemah: 3 sebab blow akaun 72 (skip 88%), Market structure 85, Jadual masa gold 102.
-- Skip bawah 60% = purata 284 views. Skip 70% ke atas = purata 156. **Hook ialah tuil terbesar kita.**
-- Slot 16:00 terkuat (purata 222, separuh daripada semua save). 20:00 terlemah (157).
-- Threads: 14 daripada 18 post (30 Nov hingga 5 Dis); Gold Hari Ni keluar sekali sahaja. Tiada metrik (Threads belum disambung di Windsor.ai).
+## Ringkasan data (6 hingga 12 Dis)
+- 21 Reel, semua tepat slot. Purata **307 views** setiap Reel (minggu lepas 248 bila matang, +24%). Views akaun 10,045 (+22%), 62% bukan follower. Rekod harian 3,110 (11 Dis).
+- Save 1.24 setiap 100 views (hampir 2x). Share 32 (minggu lepas 6). **Komen 0** di 21 Reel. **Follower baru 7** (minggu lepas 22).
+- Top 3: **Doji 1,162** (9 jam, 15 save), **Timeframe bercanggah 947** (18 save, 10 share, tonton 17.6 s), **Cerita gaji terus depo 436** (9 share).
+- Lemah: Cerita tiga hari menang 100, Cerita malam NFP 105 (skip 75%), Alih SL 132 (skip 77%). Sentuh resistance 134 (skip 76%) walaupun formula hook sama dengan juara minggu lepas.
+- Skip bawah 60% = purata 521 views. Skip 70% ke atas = 140. Price action/candle/pattern purata 472, indicator 215, cerita 175 (save sangat rendah).
+- Slot 20:00 terlemah dua minggu berturut (median 133). 12:00 dan 16:00 hampir sama (median 261 dan 258).
+- Threads: 27 post diterbitkan, tiada error. Tiada metrik (Threads belum disambung di Windsor.ai).
+
+## Pengajaran utama
+**Topik ASAS yang semua trader hadap + hook satu baris = 3 hingga 4 kali views.** Doji dan timeframe bercanggah bukan topik canggih, tapi setiap pemula pernah keliru. Topik niche (Parabolic SAR, ADX) dan hook amaran umum ("itu cara paling cepat rugi besar") kalah. Tetapi views tidak jadi follow: kita perlu beri sebab untuk follow.
 
 ## Arahan minggu depan
-1. **Hook formula baru: "AKSI SALAH KONKRIT + KENA SAPU/TRAP".** Setiap hook mesti ada (a) satu aksi yang penonton sendiri buat di chart ("sentuh support terus buy", "nampak double top terus sell") dan (b) akibat yang dia pernah rasa ("kena sapu", "harga terus naik", "kena trap"). DILARANG hook soalan "Kenapa ramai trader..." atau "Kenapa X kau..." tanpa aksi. Sasaran skip bawah 60%.
-2. **Utamakan price action di level (SNR, breakout, pattern, retest) berbanding indicator jarang.** Dari 21 Reel, sekurang-kurangnya 8 ialah price action/level. Indicator kurang popular (CCI, Williams %R, Donchian, Heikin Ashi) letak di slot 12:00 sahaja dan maksimum 3 minggu ini.
-3. **Susunan slot:** 16:00 = video edukasi terkuat hari tu (price action). 12:00 = indicator/edukasi kedua. 20:00 = cerita realiti trader (1 sehari, ikut arahan CEO 1 Dis; IG kekal 3 sehari sehingga Asyraf putuskan 5).
-4. **Setiap video edukasi mesti ada satu skrin "nombor/checklist" yang boleh di-screenshot** (formula, 3 hingga 5 langkah, atau kira-kira mudah) dan sebut "Save" pada saat itu, bukan di hujung. Kandungan ada kira-kira dapat 2 hingga 4 kali ganda save.
-5. **Pecahkan 0 komen.** Soalan penutup mesti pilihan A/B tentang CHART yang dijawab 1 perkataan dan berkait terus dengan hook ("Kau tunggu candle tutup atau terus masuk? Komen TUNGGU atau TERUS."). Letak soalan yang sama sebagai teks skrin 2 saat terakhir. Komen pertama setiap Reel dari akaun Asyraf (pin) dalam 30 minit, jika Asyraf setuju.
+1. **Lebih banyak "asas yang semua orang keliru" dengan hook satu baris.** Formula A (salah faham): "Nampak [benda asas di chart] terus [aksi]? Tak semestinya." Formula B (dilema): "[X] kata naik, [Y] kata turun. Kau ikut yang mana?" Maksimum 12 perkataan dalam hook, tiada istilah yang pemula tak faham dalam 3 saat pertama. Frame pertama mesti tunjuk chart dengan benda yang disebut (doji, dua timeframe) dan teks hook besar. Sasaran skip bawah 60%.
+2. **Mula SIRI untuk tukar views jadi follow.** "Siri Candle" (Doji sudah jadi episod 1) dan "Siri Dilema Trader". Setiap video siri: teks kecil "Siri Candle 2/5" di penjuru, dan ayat penutup "Episod seterusnya esok. Follow supaya tak terlepas." (CTA follow sahaja, bukan jualan). Maksimum 1 CTA follow setiap video.
+3. **Kurangkan indicator jarang kepada 2 minggu ini**, dan hanya dengan hook formula A atau B (contoh Williams %R, Supertrend). Ichimoku, CCI, Donchian, Heikin Ashi tahan ke minggu depan.
+4. **Cerita realiti: kekal 1 sehari (arahan CEO 1 Dis), tetapi tukar formula hook dan uji slot.** Hook cerita mesti ikut juara Gaji terus depo: CAP MASA + aksi + akibat dalam 3 ayat pendek ("Pukul 9 malam... Pukul 9:05... Pagi esok..."). Elak hook abstrak ("Setup cantik. Masa salah."). Setiap cerita mesti ada skrin "3 langkah elak" yang boleh di-screenshot dan sebut "Save". Ujian slot: Rabu 16 dan Jumaat 18 Dis, tukar: cerita di 16:00, edukasi di 20:00, untuk tahu sama ada lemah sebab slot atau sebab format.
+5. **Pecahkan 0 komen dengan soalan satu perkataan yang ada dalam video DAN caption.** Penutup: "Komen WICK atau BODY." / "Komen H4 atau M30." Teks skrin 2 saat terakhir mesti sama. Video Editor: semak setiap video baru ada skrin soalan ini sebelum tanda sedia. Pin komen pertama dari akaun Asyraf masih tunggu keputusan Asyraf.
 
-## Campuran 21 Reel (6 hingga 12 Dis)
-- 14 edukasi (sekurang-kurangnya 8 price action/level) + 7 cerita realiti (slot 20:00). Legenda: 0 minggu ini (kekal di Threads).
-- Stok: 12 sedia (semua edukasi) + 28 menunggu-semakan (12 edukasi batch 4, 16 cerita). **Perlu Asyraf luluskan cerita realiti** supaya slot 20:00 ada bahan; tanpa itu, 20:00 guna edukasi.
-- Susunan cadangan dari stok sedia (Farah IG): Volume (breakout), Timeframe bercanggah, Alih SL, Inside bar, 3 soalan sebelum chart, Doji, ADX, SMA vs EMA, Parabolic SAR, Kurangkan indicator, Jurnal, 3 keadaan jangan trade. Selepas lulus: Segi tiga, Flag/pennant, Wedge, Channel, Nombor bulat, Supertrend, Dollar index.
-- Video stok dengan hook lemah (soalan "kenapa" atau abstrak): Nombor bulat ("Kenapa harga gold suka berhenti..."), 3 keadaan jangan trade ("Ada hari, tak trade itu..."). Rizal: tukar teks hook skrin saat 0 hingga 2 kepada formula aksi + akibat jika boleh tanpa suara baru; jika tidak, post di slot 12:00.
+## Susunan IG cadangan (Farah IG, 13 hingga 19 Dis, dari stok sedia)
+Video baru batch Ahad 13 Dis (Siri Candle / Dilema) yang lulus semakan BOLEH potong giliran di 12:00 dan 16:00 mulai Isnin.
+| Hari | 12:06 | 16:06 | 20:06 |
+|---|---|---|---|
+| Ahd 13 | lawan-trend | sentuhan-keempat | cerita-terlalu-tinggi |
+| Isn 14 | high-semalam | segi-tiga | cerita-sentuh-support |
+| Sel 15 | risk-1-vs-5 | wedge | cerita-lima-kali-kalah |
+| Rab 16 | flag-pennant | cerita-win-rate-80 (ujian slot) | channel (ujian slot) |
+| Kha 17 | kira-drawdown | supertrend | cerita-nanti-balik |
+| Jum 18 | dollar-index-gold | cerita-gap-isnin (ujian slot) | jurnal-trading (ujian slot) |
+| Sab 19 | williams-r | nombor-bulat | cerita-screenshot-orang |
+Nombor bulat: hook stok lemah ("Kenapa harga gold suka berhenti..."); jika Rizal boleh tukar teks hook skrin kepada "Harga sampai nombor bulat terus buy? Ramai kena trap kat situ." tanpa suara baru, buat; jika tidak, kekal di slot ini.
 
-## Cadangan topik video (untuk run Ahad 6 Dis dan Rabu 9 Dis)
-Price action / level (keutamaan):
-1. "Harga sentuh resistance terus sell? Itu sebab kau kena sapu sebelum harga turun." (pasangan juara Pengesahan SNR, 5 langkah tunggu pengesahan)
-2. "Letak SL betul-betul bawah support? Itu sebab kau kena sapu dulu, baru harga naik." (SL di luar zon + buffer ATR, tiada angka SL spesifik)
-3. "Masuk masa retest, harga terus tembus? Tak semua retest sah." (3 tanda retest sah)
-4. "Entry sebelum candle tutup? Itu sebab signal kau hilang dalam 5 minit." (kenapa tunggu candle close)
-5. "Nampak triple top terus sell, harga tembus juga?" (pattern siap bila neckline pecah, sambung Double top)
-6. "Buy sebab harga pecah high semalam? Ramai kena trap kat situ." (high/low hari sebelumnya sebagai zon sapu)
-7. "Harga sentuh level kali ke-4, kau masih percaya level tu?" (level makin lemah setiap sentuhan)
-8. "Trend naik, kau sell sebab harga dah 'terlalu tinggi'? Itu sebab kau lawan arus." (higher high higher low, jangan teka puncak)
-Kira-kira / risk (pemenang save):
-9. "Rugi 50%, kau perlu untung 100% untuk balik modal." (jadual drawdown vs pemulihan; nombor peratus sahaja)
-10. "Risk reward 1:2, tapi akaun tetap turun?" (expectancy dalam 3 langkah, sambung Win rate vs RR)
-11. "Kalah 5 kali berturut-turut? Itu normal, kalau kau kira dulu." (losing streak dan saiz risiko kecil setiap trade)
-12. "Risk 1% atau 5% setiap trade? Ni beza lepas 10 kali kalah." (perbandingan peratus, tiada galakan lot)
-Cerita realiti (slot 20:00, gaya `strategi/gaya-cerita-realiti.md`):
-13. "Harga sentuh support. Dia buy. 5 minit lepas tu, kena sapu." (watak rekaan, pengajaran tunggu pengesahan)
-14. "Win rate dia 80%. Akaun dia tetap merah." (watak rekaan, pengajaran RR)
-15. Stok sedia ada yang menunggu: Gaji terus depo, Nanti balik, Copy trade, Tiga hari menang, Demo vs live (semua hook situasi yang kuat).
-BUZZ tanpa bahan (boleh dibuat Rabu 9 Dis untuk 11 Dis): B8 "Aku bedah chart gold minggu lepas. Ni apa chart cerita." (ulasan, tiada ramalan) dan B11 "Ada benda yang aku TAK akan ajar." (tiada signal, tiada janji untung).
+## Cadangan topik video (Video Editor, run Ahad 13 dan Rabu 16 Dis)
+Siri Candle (sambung juara Doji):
+1. "Nampak hammer terus buy? Tak semestinya." (lokasi lebih penting dari bentuk; 3 syarat hammer sah)
+2. "Candle hijau besar terus buy? Itu sebab kau beli kat puncak." (candle momentum vs candle habis tenaga)
+3. "Nampak shooting star terus sell? Tengok dulu kat mana dia muncul." (shooting star di resistance vs di tengah)
+4. "Tiga candle kecil lepas candle besar. Rehat atau pusing?" (morning/evening star, pengesahan candle ketiga)
+5. "Lukis support guna wick atau body? Komen WICK atau BODY." (dilema, cara tanda zon, bukan garis)
+Siri Dilema Trader (sambung juara Timeframe bercanggah):
+6. "RSI kata overbought, trend kata naik. Kau ikut yang mana?" (indicator vs struktur harga)
+7. "MACD kata buy, RSI kata sell. Siapa betul?" (indicator bercanggah: satu untuk trend, satu untuk timing)
+8. "D1 kat resistance, M15 baru breakout. Kau masuk ke?" (ruang ke level seterusnya, RR)
+9. "Trendline pecah. Trend dah tukar atau belum?" (sambung Trendline 791 views: pecah trendline vs pecah struktur)
+Price action / risk:
+10. "Nampak bahu kanan terus sell? Neckline belum pecah." (cuba semula head and shoulders dengan hook pendek; minggu 2 Dis skip 84% sebab hook panjang)
+11. "Spread gold melebar masa berita. SL kau kena walaupun harga tak sampai." (bid/ask dan spread, fakta disemak WebSearch)
+12. "Untung kecil kau tutup cepat, rugi kau biar lari?" (purata untung vs purata rugi, kira-kira peratus sahaja)
+Cerita realiti (hook cap masa, slot 20:00):
+13. "Bonus hujung tahun masuk. Pukul 9 malam dah depo semua. Pagi esok, margin call." (watak rekaan; pengajaran: duit yang diperlukan jangan masuk akaun trading, risiko kecil setiap trade; TIADA galakan deposit)
+14. "25 Disember. Market sunyi. Dia trade juga. Spread lebar, harga melompat." (cuti dan kecairan rendah, fakta disemak)
+15. "1 Januari: 'Tahun ni aku ikut plan.' 2 Januari: dah langgar 3 kali." (jurnal dan peraturan bertulis)
+BUZZ tanpa bahan (Rabu 16 Dis): B8 "Aku bedah chart gold minggu lepas. Ni apa chart cerita." (ulasan, tiada ramalan) dan B11 "Ada benda yang aku TAK akan ajar." (tiada signal, tiada janji untung).
 
-## Sudut Threads (3 sehari, 09:00 / 12:30 / 20:30)
-- **Content Creator: Gold Hari Ni MESTI guna publish_at.** Minggu ini hanya 1 daripada 5 keluar kerana draf kekal "planned".
-- Versi teks Reel top 16:00 hari tu pada 20:30 ("Sentuh support terus buy? 3 baris kenapa kena sapu. Kau TUNGGU atau TERUS?").
-- "Kena sapu" minggu ni: 1 gambar chart XAUUSD lama bertanda zon dan wick sapu (bukan signal, tiada entry/SL/TP).
-- Satu soalan kira-kira: "Rugi 20%, perlu untung berapa % untuk balik modal? Teka nombor." (jawapan esok).
-- Kisah legenda falsafah (Seykota, Douglas, Minervini, Druckenmiller) maksimum 2 seminggu, tutup dengan satu ayat pengajaran.
+## Sudut Threads (Content Creator, batch Ahad 13 Dis; 6 sehari ikut arahan CEO 11 Dis)
+- 12:30: versi teks Reel 12:06 hari itu, format 3 hingga 5 baris + soalan sepatah ("Nampak doji terus fikir harga pusing? ... Kau tunggu candle seterusnya atau terus masuk? TUNGGU atau TERUS.").
+- Dilema satu baris (sekali sehari, slot 20:30 Isnin hingga Rabu): "H4 naik, M30 turun. Kau ikut mana? H4 atau M30." / "Support guna wick atau body?" Jawapan + gambar chart lama bertanda esoknya di 12:30.
+- Kisah legenda falsafah maksimum 2 seminggu, tutup dengan satu ayat pengajaran.
+- Minggu sebelum Krismas: satu post tentang kecairan rendah musim cuti (fakta disemak, tiada ramalan arah).
+- IB Development 10:30 / 16:30 / 22:00 kekal ikut garis panduan arahan CEO 6 dan 8 Dis.
 - Tiada CTA jualan. CTA "Follow" atau "Join Telegram" maksimum 1 sehari.
 
 ## Hook yang terbukti
-- "Harga sentuh support terus buy? Itu sebab kau kena sapu sebelum harga naik." (416 views, 5 save, skip 55%, minggu ini)
-- "Sell sebab nampak double top, lepas tu harga terus naik? Itu sebab kau masuk sebelum pattern siap." (364 views, 5 save, skip 53%, tonton 11.8 s)
-- "Harga tembus level sekejap, lepas tu patah balik? Itu bukan breakout. Itu sapu." (272 views, skip 58%)
-- "RSI atas 70 terus sell? Itu sebab kau asyik kena tipu dengan market." (1,324 views, 18 save, Nov)
-- "Sentuh band atas terus sell? Ini sebab akaun kau asyik burn." (1,154 views, 20 save, Nov; untuk iklan elak "akaun kau")
-- "Trade M5 tanpa tengok H4? Itu sebab kau asyik lawan arah besar." (kini 318 views, skip 60%)
+- "Nampak doji terus fikir harga nak pusing? Tak semestinya." (1,162 views dalam 9 jam, 15 save, skip 57%)
+- "H4 kata naik, M30 kata turun. Kau ikut yang mana?" (947 views, 18 save, 10 share, tonton 17.6 s)
+- "Gaji masuk pukul 12. Pukul 12:05 dah depo semua. Pukul 6 pagi, margin call." (436 views, 9 share; formula cerita)
+- "Lukis trendline ikut sedap mata? Ada 3 peraturan yang ramai langgar." (791 views, 13 save, 3 komen)
+- "Nampak triple top terus sell, tapi harga tembus juga? Itu sebab kau masuk sebelum pattern siap." (413 views, tonton 20.4 s)
+- "Entry sebelum candle tutup? Itu sebab signal kau hilang dalam lima minit." (378 views, skip 53%)
+- Lama: "RSI atas 70 terus sell?..." (1,324 views, Nov), "Sentuh band atas terus sell?..." (1,154 views, Nov).
 
 ## Elakkan
-- Hook soalan "Kenapa ramai trader..." / "Kenapa X kau..." (3 sebab blow akaun skip 88%, Keltner 76%).
-- Hook panjang dua ayat yang terangkan jawapan dalam hook (Head & shoulders skip 84%).
-- Topik umum tanpa aksi chart (Jadual masa gold 102, Market structure 85).
+- Hook amaran umum tanpa gambar chart ("Alih SL... itu cara paling cepat rugi besar", skip 77%).
+- Hook cerita abstrak tanpa cap masa atau aksi ("Setup cantik. Masa salah.", skip 75%).
+- Indicator niche lebih 2 seminggu. Ulang hook formula juara pada topik yang sama tanpa ubah frame pertama (Sentuh resistance skip 76%).
+- Hook soalan "Kenapa ramai trader..." dan hook panjang dua ayat yang terangkan jawapan.
 - CTA jualan/webinar sehingga 21 Dis. Hook soalan status kewangan penonton.
-- Janji untung, signal, entry/SL/TP spesifik, galakan lot/deposit besar, em dash. SRR/RSS, Kotak Hitam, setup tandatangan: perlu OK Asyraf. Visual 3D dilarang untuk video trading. Setiap video: "Pendidikan sahaja. Bukan nasihat kewangan." Fakta disemak WebSearch.
+- Janji untung, signal, entry/SL/TP spesifik, galakan lot/deposit besar, em dash. SRR/RSS, Kotak Hitam, setup tandatangan: perlu OK Asyraf. Visual 3D dilarang. Setiap video: "Pendidikan sahaja. Bukan nasihat kewangan." Fakta disemak WebSearch. Video ai_label true: Asyraf tanda "AI info".
 
 ## Perlu keputusan Asyraf
-1. Luluskan 16 video cerita realiti + 12 edukasi batch 4 yang menunggu-semakan (stok sedia tinggal 12, cukup 4 hari).
-2. BUZZ 11 Dis: bahan (rakaman webinar Nov, feedback dengan izin, gambar WTT Sarawak) belum diterima. Tanpa bahan, 11 dan 12 Dis teruskan seeding + B8/B11.
-3. Pin komen pertama di setiap Reel dari akaun Asyraf (untuk pecahkan 0 komen)?
-4. Sambung Threads @asyraf_maza di Windsor.ai (masih terbuka sejak 24 Nov).
+1. **Grand Finale:** bahan BUZZ (rakaman webinar Nov, feedback dengan izin, gambar WTT) belum diterima, dan launching 21 Dis perlukan tarikh, link, silibus dan isi tiket RM49 **sebelum 14 Dis**. Teruskan, tangguh, atau ubah pelan?
+2. Pin komen pertama di setiap Reel dari akaun Asyraf (0 komen dua minggu berturut).
+3. Sambung Threads @asyraf_maza di Windsor.ai (terbuka sejak 24 Nov) supaya Threads boleh dianalisis.
+4. Setuju "Siri Candle" dan "Siri Dilema" dengan CTA follow di hujung video?
