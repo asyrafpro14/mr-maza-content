@@ -2,6 +2,28 @@
 Ditulis: Marketing Director, Sabtu 12 Dis. Analisis penuh: `strategi/laporan-2026-12-12.md`.
 Hierarki: `strategi/arahan-ceo.md` > `strategi/grand-finale-video.md` (pelan Disember) > brief ini. Fasa: BUZZ (11 hingga 20 Dis) TETAPI bahan Asyraf belum ada, jadi minggu ini kekal seeding + B8/B11. Tiada CTA jualan sehingga 21 Dis.
 
+## ARAHAN CEO 13 Dis: SASARAN VIEWS TINGGI (WAJIB untuk SEMUA kandungan BARU)
+Asyraf: "Kita nak target views yang tinggi, barulah dapat branding yang kuat." Mulai run Video Editor Ahad 13 Dis dan batch Threads Content Creator Ahad 13 Dis, setiap kandungan BARU (yang belum dibuat) mesti ke arah video yang mudah viral: ramai orang SAVE, SHARE dan PERLUKAN. Stok sedia ada tetap dipost seperti biasa.
+
+**Kenapa (data 13 Dis petang):** 3 Reel lepas atau hampir 1,000 views: Doji 1,332, Tunggu candle tutup 1,270, Timeframe bercanggah 966. Visual, enjin, panjang (50 hingga 57 s) dan slot sama dengan video lain. Beza sebenar: **SHARE**. Ketiga-tiga dapat 8 hingga 10 share dan like 4 hingga 5% daripada reach. Triple top (tonton 20 s tapi 1 share) dan SL bawah support (0 share) tersangkut sekitar 400. Ketua Instagram (Mosseri) sebut watch time, like dan share ("sends") isyarat utama, dan share lebih penting untuk sampai kepada bukan follower (62% views kita).
+
+**Ujian 4 soalan sebelum tulis skrip (semua mesti YA, kalau tidak tukar topik):**
+1. **Asas?** Situasi yang SEMUA trader (termasuk pemula) pernah alami di chart: candle, timeframe, entry, SL, level. Bukan indicator niche.
+2. **Share?** Penonton akan hantar kepada kawan trading sebab "aku pun pernah" atau nak tanya "kau ikut yang mana?"
+3. **Save?** Ada satu skrin checklist/langkah/kira-kira yang orang perlu rujuk semula, dan sebut "Save" pada saat itu.
+4. **Hook satu ayat lawan kepercayaan biasa** (maksimum 12 perkataan): "Nampak doji terus fikir harga nak pusing? Tak semestinya." / "H4 kata naik, M30 kata turun. Kau ikut yang mana?" / "Entry sebelum candle tutup? Itu sebab signal kau hilang dalam lima minit."
+
+**Video Editor (Rizal), teknikal:**
+- **Frame pertama (saat 0) mesti sudah penuh:** teks hook lengkap + chart dengan benda yang disebut (doji dibulatkan, dua kotak timeframe). Sekarang SEMUA video mula dengan frame hampir kosong (satu perkataan kelabu), punca skip awal. Ubah dalam enjin (`engine/indicator/lib.js`): hook dan chart hadir dari frame 0, animasi boleh sambung selepas itu.
+- Dalam 1.5 saat pertama visual mesti tunjuk situasi itu, bukan konsep abstrak atau amaran umum.
+- Penutup: soalan dilema satu perkataan (skrin + caption), contoh "Komen H4 atau M30." Boleh tambah satu ajakan share ringkas dalam caption, contoh "Hantar kat kawan yang selalu entry awal."
+- Keutamaan topik: senarai "Cadangan topik video" di bawah, nombor 1 hingga 9 dahulu (Siri Candle dan Siri Dilema). Indicator niche: 0 dalam batch baru minggu ini.
+
+**Content Creator (Nadia), Threads:**
+- Post trading 12:30 dan 20:30 guna ujian 4 soalan yang sama: situasi asas + soalan dilema sepatah yang orang nak jawab/repost ("Doji muncul di resistance. Kau TUNGGU atau TERUS?").
+- Versi teks Reel juara (Doji, Tunggu candle tutup, Timeframe bercanggah) dan Reel baru yang lepas 500 views.
+- Satu post "cheat sheet" pendek seminggu yang orang nak save (contoh: 3 syarat doji sah), selaras arahan CEO 24 Nov (format pendek kekal untuk post harian).
+
 ## Ringkasan data (6 hingga 12 Dis)
 - 21 Reel, semua tepat slot. Purata **307 views** setiap Reel (minggu lepas 248 bila matang, +24%). Views akaun 10,045 (+22%), 62% bukan follower. Rekod harian 3,110 (11 Dis).
 - Save 1.24 setiap 100 views (hampir 2x). Share 32 (minggu lepas 6). **Komen 0** di 21 Reel. **Follower baru 7** (minggu lepas 22).

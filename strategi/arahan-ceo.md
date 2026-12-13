@@ -150,3 +150,8 @@
 - Sales & Funnel Manager (Zara): baca website, kemas kini strategi/kempen.md (tarikh, nama, silibus, pakej) dan kit kempen. Jika website tidak dapat dibaca dari sesi cloud, minta Asyraf tampal teks atau screenshot halaman.
 - Video Editor (Rizal) dan Content Creator (Nadia): topik Reel/Threads webinar ikut silibus di website; fasa BUZZ tanpa ajakan beli sehingga 21 Dis kekal.
 - Nota GM: semakan GM 13 Dis tidak dapat membaca website (kebenaran akses web tidak dijawab dalam sesi), jadi butiran belum disahkan dalam repo.
+
+## 2026-12-13 (17:14): Sasaran views tinggi untuk semua kandungan baru
+- Asyraf (dalam sesi Marketing Director, selepas kajian kenapa Reel terbaru lepas 1,000 views): semua kandungan BARU yang belum dibuat mesti ke arah video yang mudah viral, yang ramai orang save, share dan perlukan. "Kita nak target views yang tinggi, barulah dapat branding yang kuat."
+- Video Editor (Rizal) dan Content Creator (Nadia): mulai run Ahad 13 Dis, ikut bahagian "ARAHAN CEO 13 Dis" di atas `strategi/brief.md` (ujian 4 soalan: asas, share, save, hook satu ayat; frame pertama penuh; indicator niche 0 dalam batch baru). Stok sedia tetap dipost.
+- Peraturan pematuhan kekal: tiada janji untung, signal, entry/SL/TP, galakan lot/deposit, em dash; "Pendidikan sahaja. Bukan nasihat kewangan."
