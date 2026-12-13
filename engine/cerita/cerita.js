@@ -51,9 +51,9 @@ function render(t){const k=bab(t),b0=BS[k],b1=k<5?BS[k+1]:TL.total,s=V.sc[k],p=(
   const fp=t-b0;$("fl").style.opacity=k>0&&fp<0.18?0.35*(1-fp/0.18):0;
   $("bn").textContent=`0${k+1} / 06`;
   // chip & tag
-  const ch=$("chip"),tg=$("tag");
-  if(s.chip&&k<5){ch.style.opacity=cl(fp/0.2);ch.style.transform=`translateX(${-40*(1-ease(fp/0.3))}px)`;$("chk").textContent=s.chip[0];$("chv").textContent=s.chip[1]}else ch.style.opacity=0;
-  if(s.tag&&k<5){const q=fp-0.35;tg.style.opacity=q>0?1:0;tg.style.transform=`scale(${q>0?back(q/0.35):0}) rotate(${s.tone==="red"?-3:2}deg)`;
+  const ch=$("chip"),tg=$("tag");const fc=V.full0&&k===0?fp+1:fp; // V.full0: chip/tag babak 1 penuh dari frame 0
+  if(s.chip&&k<5){ch.style.opacity=cl(fc/0.2);ch.style.transform=`translateX(${-40*(1-ease(fc/0.3))}px)`;$("chk").textContent=s.chip[0];$("chv").textContent=s.chip[1]}else ch.style.opacity=0;
+  if(s.tag&&k<5){const q=fc-0.35;tg.style.opacity=q>0?1:0;tg.style.transform=`scale(${q>0?back(q/0.35):0}) rotate(${s.tone==="red"?-3:2}deg)`;
     tg.className="A";tg.textContent=s.tag;tg.style.background=s.tone==="gold"?"#E7CE7C":s.tone==="navy"?"#0F1B33":"#E0465A";tg.style.color=s.tone==="gold"?"#0F1B33":"#fff"}else tg.style.opacity=0;
   // babak 6: senarai
   const L=k===5;$("dim").style.opacity=L?0.55*cl(fp/0.5):0;$("rl").style.opacity=L?1:0;

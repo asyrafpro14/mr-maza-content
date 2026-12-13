@@ -110,5 +110,21 @@
  {"bg":"warm","items":[["label",540,720,"BUKAN SALAH BACA","#E7CE7C","#0F1B33",64,-3],["label",540,940,"TAK NAK TERIMA","#E0465A","#fff",64,3]]},
  {"bg":"calm","items":[["phone",540,900,0.8,{"trend":[2,-1,2],"alert":"Higher low belum pecah","seed":75}]]},
  {"bg":"night","items":[["desk"]]}
+],
+"v97":[
+ {"bg":"night","items":[["moon"],["clock",540,820,230,9,0],["label",540,1200,"BONUS MASUK","#E7CE7C","#0F1B33",70,-3]]},
+ {"bg":"night","items":[["clock",270,560,140,9,5],["phone",620,960,0.62,{"trend":[0.5,0.4,0.5],"btn":["DEPOSIT SEMUA","#E0465A"],"seed":97}]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[-2,-3,-3],"pl":["MARGIN CALL","#E0465A"],"seed":98}]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[1,-3,-4],"pl":["TRADE BESAR","#E0465A"],"seed":96}]]},
+ {"bg":"calm","items":[["phone",540,900,0.8,{"trend":[0.6,-0.3,0.6],"alert":"Risiko kecil, macam biasa","seed":99}]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v98":[
+ {"bg":"night","items":[["moon"],["clock",540,820,230,10,0],["label",540,1200,"24 DISEMBER","#E7CE7C","#0F1B33",70,-3]]},
+ {"bg":"night","items":[["phone",540,900,0.8,{"trend":[0.2,-0.1,0.1],"btn":["BUKA POSISI","#E7CE7C"],"seed":81}]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[3,-4,3,-3],"pl":["SPREAD LEBAR","#E0465A"],"seed":82}]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[-1,-3,-2],"pl":["SL TERISI JAUH","#E0465A"],"seed":83}]]},
+ {"bg":"calm","items":[["label",540,760,"TUTUP CHART AWAL","#E7CE7C","#0F1B33",66,-3],["label",540,980,"KECAIRAN RENDAH","#E0465A","#fff",66,3]]},
+ {"bg":"night","items":[["desk"]]}
 ]
 }
