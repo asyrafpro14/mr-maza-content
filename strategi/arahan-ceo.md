@@ -143,3 +143,10 @@
 ## 2026-12-11 (11:11): Prompt Batch Threads dikemas kini (IB Development tetap)
 - Asyraf (balas semakan Developer 11 Dis): "Boleh jgk". Developer (Imran) kemas kini prompt task "Content Creator: Batch Threads" (jadual Ahad 19:40 tidak berubah).
 - Mulai run Ahad 13 Dis (minggu 14 hingga 20 Dis): Threads 6 post sehari termasuk Sabtu dan Ahad = 3 trading (Isnin hingga Jumaat 12:30, 20:30 + Gold Hari Ni 09:00; Sabtu dan Ahad 09:00, 12:30, 20:30) + 3 IB Development (10:30, 16:30, 22:00 setiap hari). Garis panduan IB Development 6 Dis dan 8 Dis dimasukkan terus dalam prompt. Post terus selepas semakan kendiri.
+
+## 2026-12-13 (00:05): Butiran webinar Grand Finale ikut website
+- Asyraf (balas laporan GM 12 Dis): "Untuk webinar, boleh tengok dekat website tradelikemrmaza.com. Semua detail ada dekat situ."
+- Sumber rasmi untuk tarikh, nama acara, silibus dan pakej webinar seterusnya ialah www.tradelikemrmaza.com. Draf dalam strategi/kempen.md (26 hingga 28 Dis, Pilihan B 9 hingga 11 Jan) mesti disemak dan disesuaikan dengan website.
+- Sales & Funnel Manager (Zara): baca website, kemas kini strategi/kempen.md (tarikh, nama, silibus, pakej) dan kit kempen. Jika website tidak dapat dibaca dari sesi cloud, minta Asyraf tampal teks atau screenshot halaman.
+- Video Editor (Rizal) dan Content Creator (Nadia): topik Reel/Threads webinar ikut silibus di website; fasa BUZZ tanpa ajakan beli sehingga 21 Dis kekal.
+- Nota GM: semakan GM 13 Dis tidak dapat membaca website (kebenaran akses web tidak dijawab dalam sesi), jadi butiran belum disahkan dalam repo.
