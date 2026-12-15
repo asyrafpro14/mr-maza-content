@@ -1,5 +1,8 @@
 # Kempen semasa (ditulis oleh Sales & Funnel Manager)
-Dikemas kini: Selasa 8 Dis 2026 malam (Zara), kit v2. Kit penuh (WhatsApp, tawaran FTC, bantahan, kalkulator funnel) dihantar terus kepada Asyraf, bukan dalam repo.
+Dikemas kini: Selasa 15 Dis 2026 malam (Zara), kit v3. Kit penuh (WhatsApp, tawaran FTC, bantahan, kalkulator funnel) dihantar terus kepada Asyraf, bukan dalam repo.
+- Status 15 Dis: butiran Grand Finale MASIH belum disahkan. Website tradelikemrmaza.com tidak dapat dibaca dari sesi cloud (kali kedua); Asyraf diminta tampal teks/screenshot (tarikh, silibus, pakej, rakaman, link, butiran FTC). Jadual dan tema di bawah KEKAL; hanya hook dipendekkan.
+- v3: hook 5 post dipendekkan ikut brief 13 Dis (maks 12 perkataan, soalan jawapan satu perkataan) + satu ajakan share ringkas dalam post 1 dan 3. Nadia: guna teks v3 di bawah semasa batch Ahad 20 Dis. Rizal: Reel A/B tidak berubah.
+- Jika Asyraf sahkan tarikh lain (contoh Pilihan B Jan), jadual di bawah dianjak dan Zara kemas kini fail ini.
 
 ## Webinar Grand Finale (DRAF, belum disahkan Asyraf)
 - Andaian: Sabtu 26 hingga Isnin 28 Dis 2026, 9:00 hingga 12:00 malam, Zoom, RM49, daftar www.tradelikemrmaza.com (link di bio). Silibus diandaikan ikut struktur Nov (Hari 1 arah, Hari 2 storyline candle dan pengesahan level, Hari 3 SOP dan trading plan); semak semula bila silibus sah.
@@ -19,12 +22,13 @@ Dikemas kini: Selasa 8 Dis 2026 malam (Zara), kit v2. Kit penuh (WhatsApp, tawar
 - 26 hingga 28 Dis: Story "malam ni 9:00" setiap hari.
 - 29 Dis (H+3): post terima kasih + "tulis trading plan kau hari ni", tanpa desakan.
 
-## 5 post promosi v2 (MENGGANTIKAN v1; hook formula brief 6 Dis "aksi salah + kena sapu"; teks penuh dalam kit Asyraf)
-1. 21 Dis: "Harga sentuh support. Kau terus buy. 5 minit lepas tu, kena sapu." Level cuma tempat, reaksi candle + arah yang sahkan. Soalan: Komen TUNGGU atau TERUS (candle tutup).
-2. 22 Dis: "Letak SL betul-betul bawah support. Kena sapu dulu, lepas tu baru harga naik." Zon, bukan garis (Hari 2). Soalan: SL kau DALAM atau LUAR zon?
-3. 23 Dis: "Gold naik 3 hari. Kau sell sebab 'dah terlalu tinggi'." Masalah arah, 3 soalan sebelum buka chart (Hari 1). Soalan: semak H4 dulu? YA atau TAK.
-4. 24 Dis: "Webinar ni bukan untuk semua orang." Bukan untuk pencari signal, kaya cepat, tambah lot kejar rugi. Soalan: SIGNAL atau FAHAM?
-5. 25 Dis (H-1): "Entry kemas. Harga jalan ke arah kau. Lepas tu patah balik." Plan keluar sebelum masuk; esok 9:00, bawa chart, buku nota, satu soalan. Soalan: ADA atau BELUM plan keluar?
+## 5 post promosi v3 (MENGGANTIKAN v2; tema sama, hook dipendekkan ikut brief 13 Dis; teks penuh dalam kit Asyraf)
+1. 21 Dis: "Harga sentuh support. Kau terus buy. Lima minit, kena sapu." Support cuma tempat; candle tutup + arah timeframe besar yang sahkan. Soalan: TUNGGU atau TERUS. Share: "Hantar kat kawan yang selalu buy masa sentuh support."
+2. 22 Dis: "SL betul-betul bawah support? Itu tempat semua orang letak." Zon, bukan garis (Hari 2, storyline candle). Soalan: SL kau DALAM atau LUAR zon?
+3. 23 Dis: "Gold naik tiga hari. Kau sell sebab 'dah terlalu tinggi'." Masalah arah, 3 soalan sebelum buka chart M30 (Hari 1). Soalan: semak H4 dulu? YA atau TAK. Share: "Hantar kat kawan yang suka lawan trend."
+4. 24 Dis: "Webinar ni bukan untuk semua orang." Bukan untuk pencari signal, kaya cepat, tambah lot kejar rugi; untuk yang nak faham dan ada plan. Soalan: SIGNAL atau FAHAM?
+5. 25 Dis (H-1): "Entry kemas. Harga jalan ke arah kau. Lepas tu patah balik." Plan keluar sebelum masuk; esok 9 malam, bawa chart, buku nota, satu soalan. Soalan: ADA atau BELUM plan keluar?
+Setiap post tutup dengan CTA di bawah + penafian + ayat risiko.
 
 ## 2 Reel promosi (Video Editor, produksi Rabu 16 Dis)
 - A (21 Dis, ~35 s): Hook "Sentuh support terus buy? Itu sebab kau kena sapu." 3 kali kena sapu atas chart M30, skrin checklist 4 langkah di saat 11 hingga 24 dengan "Save ni" (Arah H4, Lokasi zon, Pengesahan candle tutup, Plan keluar sebelum masuk), CTA, teks soalan TUNGGU/TERUS 4 saat terakhir.
