@@ -1248,6 +1248,97 @@
    "batch": "batch-7",
    "ai_label": false,
    "nota": "v98, cerita Zul vs Danial (watak rekaan, brief #14). Ilustrasi grafik (bukan AI), tiada label AI. WAJIB post SEBELUM 24 Dis (topik bermusim)."
+  },
+  {
+   "slug": "mr-maza-rsi-vs-trend",
+   "fail": "docs/videos/mr-maza-rsi-vs-trend.mp4",
+   "kategori": "indicator",
+   "caption": "RSI kata overbought, trend kata naik. Kau ikut yang mana?\n\nSiri Dilema 3. 5 langkah baca RSI dalam trend: struktur dulu (high dan low makin tinggi), trend kuat RSI boleh duduk atas 70 lama, dalam trend naik RSI rehat sekitar 40 hingga 50, perhati bila harga buat high baru tapi RSI tak ikut, trend hanya tukar bila struktur pecah. Save dulu.\n\nRSI atau trend, kau dengar yang mana? Komen RSI atau TREND.\nHantar kat kawan yang selalu sell sebab RSI atas 70.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#rsi #indicator #priceaction #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v99, Siri Dilema 3 (brief #6). Hook penuh frame 0. RSI dikira formula sebenar (Wilder 14). Slot 12:00 atau 16:00. Tiada CTA jualan."
+  },
+  {
+   "slug": "mr-maza-macd-vs-rsi",
+   "fail": "docs/videos/mr-maza-macd-vs-rsi.mp4",
+   "kategori": "indicator",
+   "caption": "MACD kata buy, RSI kata sell. Siapa betul?\n\nSiri Dilema 4. 5 langkah guna MACD dan RSI: faham kerja masing-masing (MACD dari moving average, lambat, tunjuk arah), RSI lebih laju bagi amaran awal, bila bercanggah dua-dua boleh betul, MACD untuk arah dan RSI untuk masa, keputusan akhir pada struktur harga dan level. Save dulu.\n\nSelama ni kau lebih percaya yang mana? Komen MACD atau RSI.\nHantar kat kawan yang pasang 5 indicator sekali gus.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#macd #rsi #indicator #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v100, Siri Dilema 4 (brief #7). MACD 12/26/9 dan RSI 14 dikira formula sebenar. Slot 12:00 atau 16:00."
+  },
+  {
+   "slug": "mr-maza-trendline-pecah",
+   "fail": "docs/videos/mr-maza-trendline-pecah.mp4",
+   "kategori": "priceaction",
+   "caption": "Trendline pecah. Trend dah tukar atau belum?\n\nSiri Dilema 5. 5 langkah baca trendline pecah: trend naik = high dan low makin tinggi (bukan garis), trendline pecah cuma lampu amaran, harga selalu cucuk bawah garis kemudian sambung naik, tengok high seterusnya, trend tukar bila low terakhir pecah dan candle tutup bawahnya. Save dulu.\n\nKau percaya garis atau struktur? Komen GARIS atau STRUKTUR.\nHantar kat kawan yang terus sell bila trendline pecah.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#trendline #marketstructure #priceaction #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v101, Siri Dilema 5 (brief #9, sambung Trendline 791 views). Slot 12:00 atau 16:00."
+  },
+  {
+   "slug": "mr-maza-morning-star",
+   "fail": "docs/videos/mr-maza-morning-star.mp4",
+   "kategori": "candle",
+   "caption": "Merah besar, kecil, hijau. Harga pusing atau cuma rehat?\n\nSiri Candle 6. 5 langkah morning star sah: muncul lepas harga turun (candle 1 merah besar), candle 2 kecil (doji atau body pendek), candle 3 hijau tutup melepasi separuh body candle 1, kalau tak sampai separuh itu rehat bukan pusing, terbalikkan lepas harga naik = evening star. Save dulu.\n\nCandle ketiga tak sampai separuh. Pusing atau rehat? Komen PUSING atau REHAT.\nHantar kat kawan yang tengah belajar candlestick.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#morningstar #candlestick #priceaction #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v102, Siri Candle 6 (brief #4). Slot 12:00 atau 16:00."
+  },
+  {
+   "slug": "mr-maza-bahu-kanan",
+   "fail": "docs/videos/mr-maza-bahu-kanan.mp4",
+   "kategori": "pattern",
+   "caption": "Nampak bahu kanan terus sell? Neckline belum pecah.\n\n5 langkah baca head and shoulders: tiga puncak (kepala paling tinggi, bahu kiri dan kanan), lukis neckline sambung low antara bahu dan kepala, selagi harga atas neckline pattern belum siap, pattern sah bila harga pecah neckline dengan jelas, lepas pecah harga kadang uji semula neckline dari bawah. Save dulu.\n\nBahu kanan siap, neckline belum pecah. Kau masuk atau tunggu? Komen MASUK atau TUNGGU.\nHantar kat kawan yang selalu masuk sebelum pattern siap.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#headandshoulders #chartpattern #priceaction #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v103 (brief #10, cuba semula H&S dengan hook pendek; video head-and-shoulders lama skip 84%). Jarakkan dari triple-top. Slot 12:00 atau 16:00."
+  },
+  {
+   "slug": "mr-maza-cerita-1-januari",
+   "fail": "docs/videos/mr-maza-cerita-1-januari.mp4",
+   "kategori": "cerita",
+   "caption": "1 Januari: \"Tahun ni aku ikut plan.\" 2 Januari, pukul 11 malam: dah langgar plan 3 kali.\n\nKisah Faiz dan Aiman (watak rekaan). 3 langkah elak: tulis peraturan pendek yang boleh disemak dalam 5 saat, lepas kena SL tutup chart sekejap, catat setiap trade dalam jurnal termasuk yang langgar plan. Save dulu.\n\nKau Faiz atau Aiman? Komen satu nama.\nHantar kat kawan yang dah tulis azam trading 2027.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#kisahtrader #tradingplan #jurnaltrading #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v104, cerita Faiz vs Aiman (watak rekaan, brief #15). Ilustrasi grafik (bukan AI), tiada label AI. Paling sesuai dipost 29 Dis hingga 3 Jan."
+  },
+  {
+   "slug": "mr-maza-cerita-overtrading",
+   "fail": "docs/videos/mr-maza-cerita-overtrading.mp4",
+   "kategori": "cerita",
+   "caption": "Pukul 9 pagi, trade pertama. Pukul 12, trade kelapan. Pukul 5 petang, trade ke-23.\n\nKisah Rafiq dan Syafiq (watak rekaan). 3 langkah elak overtrading: tetapkan had bilangan trade sehari dalam plan, setiap trade mesti ada sebab bertulis sebelum masuk, bila fokus dah hilang berhenti untuk hari tu. Save dulu.\n\nKau Rafiq atau Syafiq? Komen satu nama.\nHantar kat kawan yang tak boleh berhenti tekan buy sell.\n\nFollow Mr Maza untuk ilmu gold setiap hari.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#kisahtrader #overtrading #disiplin #xauusd #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "sedia",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "batch-8",
+   "ai_label": false,
+   "nota": "v105, cerita Rafiq vs Syafiq (watak rekaan). Ilustrasi grafik (bukan AI), tiada label AI. Tiada angka untung."
   }
  ]
 }

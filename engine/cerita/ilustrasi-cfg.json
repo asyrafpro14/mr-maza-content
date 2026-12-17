@@ -126,5 +126,21 @@
  {"bg":"red","items":[["phone",540,900,0.8,{"trend":[-1,-3,-2],"pl":["SL TERISI JAUH","#E0465A"],"seed":83}]]},
  {"bg":"calm","items":[["label",540,760,"TUTUP CHART AWAL","#E7CE7C","#0F1B33",66,-3],["label",540,980,"KECAIRAN RENDAH","#E0465A","#fff",66,3]]},
  {"bg":"night","items":[["desk"]]}
+],
+"v104":[
+ {"bg":"gold","items":[["clock",540,820,230,9,0],["label",540,1150,"IKUT PLAN","#E7CE7C","#0F1B33",70,-3]]},
+ {"bg":"night","items":[["phone",540,900,0.8,{"trend":[0.4,0.3,0.5],"pl":["IKUT PLAN","#E7CE7C"],"seed":104}]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[0.5,-2,-2.5],"sl":[38,"SL"],"btn":["MASUK SEMULA","#E0465A"],"seed":105}]]},
+ {"bg":"red","items":[["score",285,640,["L","L","L"]],["label",540,1080,"LANGGAR PLAN","#E0465A","#fff",68]]},
+ {"bg":"calm","items":[["label",540,700,"1. PERATURAN PENDEK","#E7CE7C","#0F1B33",54,-2],["label",540,900,"2. TAMPAL TEPI SKRIN","#E7CE7C","#0F1B33",54,2],["label",540,1100,"3. ISI JURNAL","#E7CE7C","#0F1B33",54,-2]]},
+ {"bg":"night","items":[["desk"]]}
+],
+"v105":[
+ {"bg":"gold","items":[["clock",280,760,140,9,0],["phone",650,1000,0.62,{"trend":[0.3,0.5,0.4],"pl":["TRADE #1","#E7CE7C"],"seed":110}]]},
+ {"bg":"red","items":[["score",115,640,["W","L","W","L","L","W","L","L"]],["label",540,1090,"TRADE #8","#E0465A","#fff",68]]},
+ {"bg":"red","items":[["clock",540,700,200,5,0],["label",540,1080,"23 TRADE","#E0465A","#fff",90,-3]]},
+ {"bg":"red","items":[["phone",540,900,0.8,{"trend":[0.5,-1.5,-2.5],"pl":["MERAH","#E0465A"],"seed":111}]]},
+ {"bg":"calm","items":[["phone",540,900,0.8,{"trend":[0.2,0.4,0.6],"alert":"Setup dalam plan","seed":112}]]},
+ {"bg":"night","items":[["desk"]]}
 ]
 }
