@@ -155,3 +155,12 @@
 - Asyraf (dalam sesi Marketing Director, selepas kajian kenapa Reel terbaru lepas 1,000 views): semua kandungan BARU yang belum dibuat mesti ke arah video yang mudah viral, yang ramai orang save, share dan perlukan. "Kita nak target views yang tinggi, barulah dapat branding yang kuat."
 - Video Editor (Rizal) dan Content Creator (Nadia): mulai run Ahad 13 Dis, ikut bahagian "ARAHAN CEO 13 Dis" di atas `strategi/brief.md` (ujian 4 soalan: asas, share, save, hook satu ayat; frame pertama penuh; indicator niche 0 dalam batch baru). Stok sedia tetap dipost.
 - Peraturan pematuhan kekal: tiada janji untung, signal, entry/SL/TP, galakan lot/deposit, em dash; "Pendidikan sahaja. Bukan nasihat kewangan."
+
+## 20 Dis 2026: TikTok Manager (Danish) dan siri SRR/RSS
+- Lantik Danish sebagai TikTok Manager. 5 post TikTok SETIAP hari di akaun Trade Like Maza, terus tanpa tunggu OK (Asyraf minta 5 sehari), kecuali video baru yang belum Asyraf lihat.
+- KPI setiap video TikTok: 100,000 views, 2,000 save, 2,000 share. Jadikan jenama Mr Maza sangat kuat. Hook mesti boleh viral (lihat brief dan data TikTok).
+- Sumber video TikTok: 85 video IG lama yang belum pernah naik TikTok, video 'sedia', dan siri SRR/RSS baru (1 sehari, dihasilkan 7 setiap Sabtu).
+- Kandungan awam trading HANYA SRR/RSS berdasarkan engulfing, trendline dan chart pattern. JANGAN buat kandungan awam tentang "accurate", Kotak Hitam atau breakout-pullback SOP (eksklusif Fast Track Coaching). Struktur betul: engine/srr/README.md.
+- Setiap video TikTok baru WAJIB ada CTA (end card + suara): top 3 WTT 2026 Sarawak, nombor 1 leaderboard MyFundFX, klik link di bio, claim 7 ebook + 7 e-video percuma.
+- Status 'tiktok-sahaja' dalam queue.json: untuk TikTok sahaja, penerbit Instagram LANGKAU.
+

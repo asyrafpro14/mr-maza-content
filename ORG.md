@@ -16,3 +16,5 @@ Asyraf (Mr Maza): CEO. Hanya luluskan ("OK") dan beri arah.
 7. Community Manager (Aina): setiap hari 5:12 petang. Baca komen IG, draf balasan gaya Mr Maza, kesan spam/scam dan lead ("nak join", "macam mana belajar"). Balas atau sorok komen hanya selepas OK Asyraf.
 8. Sales & Funnel Manager (Zara): setiap Selasa 8:47 malam. Kit kempen webinar RM49 > FTC > Apprentice: post promosi, skrip WhatsApp, follow-up selepas webinar, upsell. Kadar tukar setiap peringkat bila data diberi.
 9. Ads Manager (Kamal): setiap Jumaat 3:37 petang. Pantau kempen Meta Ads webinar (akaun 1258) melalui Windsor Paid Media: sasaran ROAS 1.5, iklan menang/hentikan, kadar beli landing page, pematuhan polisi. Hanya baca dan cadang; angka kewangan hanya dalam mesej kepada Asyraf, tidak dalam repo.
+10. TikTok Manager (Danish), dilantik 20 Dis 2026: 5 post TikTok sehari di akaun Trade Like Maza (11:47, 14:47, 17:47, 20:17, 21:47) melalui Windsor (connector tiktok_organic), laporan KPI TikTok setiap malam, dan produksi 7 video siri SRR/RSS setiap Sabtu (engine/srr). KPI setiap video: 100,000 views, 2,000 save, 2,000 share.
+

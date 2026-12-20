@@ -48,7 +48,7 @@ Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Lik
 ## Menerbitkan
 - Instagram melalui Windsor.ai (connector `instagram`, akaun `17841407130745013` @asyraf_maza), aksi `create_video_post` dengan `video_url` URL Pages dan `caption` dari queue.
 - SETIAP post awam perlukan "OK" daripada Asyraf dalam sesi itu. Tanpa OK, jangan post; laporkan apa yang sedia.
-- TikTok: tiada API post. Hantar fail video + caption kepada Asyraf (SendUserFile) untuk dia upload sendiri.
+- TikTok (sejak 20 Dis 2026): Windsor.ai connector `tiktok_organic`, akaun `_000_CicF8UhYoZFO-jcSEj9q5qQDWogVFRH` (Trade Like Maza), aksi `create_video_post` (terbit serta-merta). TikTok hanya terima video_url dari domain yang verified untuk app Windsor; jika URL Pages ditolak, hantar fail + caption kepada Asyraf untuk upload manual. Hanya Danish (TikTok Manager) post ke TikTok.
 - Selepas post: kemas kini `queue.json` (status `posted`, `ig_media_id`, `ig_posted_at`), commit & push.
 
 ## Organisasi staff (lihat ORG.md)
