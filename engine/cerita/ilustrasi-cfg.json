@@ -142,5 +142,21 @@
  {"bg":"red","items":[["phone",540,900,0.8,{"trend":[0.5,-1.5,-2.5],"pl":["MERAH","#E0465A"],"seed":111}]]},
  {"bg":"calm","items":[["phone",540,900,0.8,{"trend":[0.2,0.4,0.6],"alert":"Setup dalam plan","seed":112}]]},
  {"bg":"night","items":[["desk"]]}
+],
+"v111":[
+ {"bg": "night", "items": [["clock", 540, 760, 220, 11, 0], ["label", 540, 1150, "31 DISEMBER", "#E0465A", "#fff", 70, -3]]},
+ {"bg": "gold", "items": [["phone", 540, 900, 0.8, {"trend": [-0.3, -0.2, -0.1], "pl": ["MERAH SIKIT", "#E0465A"], "btn": ["SATU TRADE LAGI", "#E7CE7C"], "seed": 211}]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [0.5, -1.5, 1, -2], "sl": [38, "SL"], "pl": ["LOT BESAR", "#E0465A"], "seed": 212}]]},
+ {"bg": "red", "items": [["moon"], ["clock", 540, 820, 200, 12, 0], ["label", 540, 1150, "LEBIH MERAH", "#E0465A", "#fff", 80, 3]]},
+ {"bg": "calm", "items": [["clock", 540, 760, 180, 6, 0], ["label", 540, 1100, "SEMAK JURNAL", "#E7CE7C", "#0F1B33", 70, -2]]},
+ {"bg": "night", "items": [["desk"]]}
+],
+"v112":[
+ {"bg": "gold", "items": [["clock", 540, 720, 170, 8, 0], ["label", 540, 1080, "BUY SEKARANG!", "#E7CE7C", "#0F1B33", 80, -3]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [0.3, 0.4], "btn": ["BUY", "#E7CE7C"], "seed": 221}]]},
+ {"bg": "red", "items": [["phone", 540, 900, 0.8, {"trend": [0.6, -1.8, -2.4], "pl": ["MERAH", "#E0465A"], "seed": 222}]]},
+ {"bg": "red", "items": [["label", 540, 760, "ADMIN SENYAP", "#9AA6BF", "#0F1B33", 80, -3], ["label", 540, 980, "MESEJ DIPADAM", "#E0465A", "#fff", 76, 3]]},
+ {"bg": "calm", "items": [["phone", 540, 900, 0.8, {"trend": [0.1, 0.2, 0.1], "alert": "Tiada setup dalam plan", "seed": 223}]]},
+ {"bg": "night", "items": [["desk"]]}
 ]
 }
