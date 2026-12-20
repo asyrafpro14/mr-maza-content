@@ -170,3 +170,9 @@
 - Bawah setiap video TikTok: JANGAN letak "Trade Like Maza"; letak handle TikTok `@asyrafmazaofficial` sebagai overlay lembut (anti-curi) + ayat "JOIN WEBINAR HUJUNG BULAN INI".
 - 3 video SRR/RSS (engulfing, trendline, double top) sudah dirender semula dalam konsep ini (tiktok_status `sedia`).
 - TikTok Manager (Danish): SETIAP video lain yang naik TikTok (stok IG lama, video `sedia`) mesti melalui `engine/srr/tiktok_overlay.py` dahulu. Video SRR/RSS baru dirender terus dengan `SRR_THEME=dark` (default).
+
+## 21 Dis 2026: SRR/RSS autopilot, Penyemak Firdaus
+- Asyraf (sesi Danish): "Start harini, aq nak kau sendiri lantik seorang trader yang dah level full time trader and ada pengalaman handle akaun 1m usd yang belajar and konsistent gunakan teknik maza untuk semak semua skrip ni. Aq nak buat semua ni auto pilot tanpa ada aq."
+- Dilantik: Firdaus, Penyemak SRR/RSS (staff AI, peranan dan senarai semak di strategi/semakan-srr.md). Keputusan LULUS Firdaus MENGGANTIKAN OK Asyraf untuk skrip dan video SRR/RSS TikTok. Video lulus semakan Firdaus terus jadi tiktok-sahaja.
+- Firdaus dijalankan sebagai subagent baru (bukan penulis semak sendiri). Dia hanya ikut konsep yang ditulis dalam engine/srr/README.md; konsep baru (contoh pemetaan segi tiga, definisi "engulf fresh", "solid vs blend") kekal perlu Asyraf terangkan dahulu, kemudian ditambah ke README.
+- Kekal perlu Asyraf: mp3 ElevenLabs selagi proxy cloud sekat api.elevenlabs.io dan elevenlabsusercontent.com (sah 21 Dis 03:50, HTTP 403).

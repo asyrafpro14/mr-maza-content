@@ -16,7 +16,7 @@ Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Lik
 - Mesti ada nilai yang orang nak SAVE (langkah, cheat sheet). Fokus teknikal & indicator.
 - Fakta legenda/indicator mesti disemak dengan WebSearch sebelum skrip.
 - Tiada janji untung, tiada signal/entry/SL/TP, tiada galakan lot/deposit besar. Setiap video ada "Pendidikan sahaja. Bukan nasihat kewangan."
-- SRR/RSS, Kotak Hitam dan setup tandatangan Mr Maza: JANGAN buat skrip tanpa Asyraf sahkan konsep dahulu.
+- SRR/RSS, Kotak Hitam dan setup tandatangan Mr Maza: JANGAN buat skrip tanpa Asyraf sahkan konsep dahulu. Pengecualian (21 Dis 2026): skrip dan video SRR/RSS TikTok yang hanya guna konsep dalam engine/srr/README.md disahkan oleh Penyemak Firdaus (strategi/semakan-srr.md) tanpa OK Asyraf.
 - Brand: navy #0F1B33, emas #E7CE7C, merah #E0465A, font Anton + Poppins.
 
 ## Suara
