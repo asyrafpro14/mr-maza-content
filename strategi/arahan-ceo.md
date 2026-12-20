@@ -164,3 +164,9 @@
 - Setiap video TikTok baru WAJIB ada CTA (end card + suara): top 3 WTT 2026 Sarawak, nombor 1 leaderboard MyFundFX, klik link di bio, claim 7 ebook + 7 e-video percuma.
 - Status 'tiktok-sahaja' dalam queue.json: untuk TikTok sahaja, penerbit Instagram LANGKAU.
 
+
+## 20 Dis 2026 (23:43): Konsep baru TikTok, background gelap + overlay handle + webinar
+- Asyraf: rasa background putih terlalu kosong; kekalkan candle biru/merah tetapi guna background gelap premium seperti konsep IG. Dia akan PADAM video TikTok sedia ada dan mula semula esok (21 Dis) dengan 5 post sehari dalam konsep baru.
+- Bawah setiap video TikTok: JANGAN letak "Trade Like Maza"; letak handle TikTok `@asyrafmazaofficial` sebagai overlay lembut (anti-curi) + ayat "JOIN WEBINAR HUJUNG BULAN INI".
+- 3 video SRR/RSS (engulfing, trendline, double top) sudah dirender semula dalam konsep ini (tiktok_status `sedia`).
+- TikTok Manager (Danish): SETIAP video lain yang naik TikTok (stok IG lama, video `sedia`) mesti melalui `engine/srr/tiktok_overlay.py` dahulu. Video SRR/RSS baru dirender terus dengan `SRR_THEME=dark` (default).

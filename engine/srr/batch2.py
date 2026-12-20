@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import batch
 from batch import *
 
-GRAY = (90, 90, 90)
+GRAY = HARAM_GRAY
 
 
 def impulse(c, i0, closes, start):
@@ -68,7 +68,7 @@ def make_draw(cfg, title):
         f.candles()
         if s.get("tl") and cfg.get("tl"):
             tl = cfg["tl"]
-            f.tline(0, pk(tl(0)), 26, pk(tl(26)), color=(20, 40, 120))
+            f.tline(0, pk(tl(0)), 26, pk(tl(26)))
         if s.get("R"):
             p, i0 = cfg["R"]
             f.hline(pk(p), i0, 36, "S" if buy else ("TOP 1" if cfg.get("neck") else "R"))
@@ -124,7 +124,7 @@ def make_draw(cfg, title):
         if s.get("banner"):
             banner(f, s["banner"], s.get("bcol", BLACK))
         f.header(*title)
-        f.caption(s["cap"], s["key"], y=1650)
+        f.caption(s["cap"], s["key"], y=1650 if THEME != "dark" else 1490)
         return f
     return draw
 

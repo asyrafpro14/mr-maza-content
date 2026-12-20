@@ -39,7 +39,7 @@ def banner(f, text, color=BLACK, y=476):
     tw = f.d.textlength(text, font=fo)
     x = (W * S - tw) / 2
     f.d.rounded_rectangle([x - 28 * S, y * S, x + tw + 28 * S, (y + 74) * S], 18 * S, fill=color)
-    f.d.text((x, (y + 6) * S), text, font=fo, fill="white")
+    f.d.text((x, (y + 6) * S), text, font=fo, fill=on(color))
 
 
 def cross(f, i, p, size=60):
@@ -50,7 +50,7 @@ def cross(f, i, p, size=60):
 
 
 def base_frame(data, n, title):
-    f = Frame(data[:max(n, 1)], top=640, bottom=1560)
+    f = Frame(data[:max(n, 1)], top=640, bottom=1560) if THEME != "dark" else Frame(data[:max(n, 1)], top=600, bottom=1440)
     lo = min(x[2] for x in data); hi = max(x[1] for x in data); sp = hi - lo
     f.lo, f.hi = lo - sp * 0.1, hi + sp * 0.1
     f.c = data[:n]
