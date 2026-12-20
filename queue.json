@@ -1,6 +1,6 @@
 {
  "base_url": "https://asyrafpro14.github.io/mr-maza-content/videos/",
- "nota": "status: sedia | menunggu-semakan | posted. Staff Penerbit ambil item 'sedia' pertama ikut urutan.",
+ "nota": "status: sedia | menunggu-semakan | posted. Staff Penerbit ambil item 'sedia' pertama ikut urutan. | tiktok-sahaja: untuk TikTok sahaja, penerbit IG langkau.",
  "videos": [
   {
    "slug": "mr-maza-legenda-mark-minervini",
@@ -1339,6 +1339,45 @@
    "batch": "batch-8",
    "ai_label": false,
    "nota": "v105, cerita Rafiq vs Syafiq (watak rekaan). Ilustrasi grafik (bukan AI), tiada label AI. Tiada angka untung."
+  },
+  {
+   "slug": "mr-maza-rss-engulfing",
+   "fail": "docs/videos/mr-maza-rss-engulfing.mp4",
+   "kategori": "srr-rss",
+   "caption": "Sell kat support yang dah pecah, terus kena SL? Itu HARAM ENTRY ZONE.\n\nNi struktur RSS Mr Maza: R pecah, momentum satu warna pecah 2 support, entry kat engulf fresh punca breakout. Save dulu, backtest nanti.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#xauusd #goldtrading #engulfing #tradermalaysia #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "tiktok-sahaja",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "tiktok-srr-1",
+   "ai_label": false,
+   "nota": "Siri SRR/RSS untuk TikTok, konsep disahkan Asyraf 20 Dis. Status tiktok-sahaja: JANGAN post ke Instagram tanpa arahan Asyraf."
+  },
+  {
+   "slug": "mr-maza-rss-trendline",
+   "fail": "docs/videos/mr-maza-rss-trendline.mp4",
+   "kategori": "srr-rss",
+   "caption": "Trendline pecah, terus sell? Tunggu dulu. Retest trendline tu haram entry zone.\n\nNi cara Mr Maza gabung trendline dengan RSS: trendline bagi amaran, RSS bagi pengesahan, punca breakout bagi entry. Share kat kawan yang selalu sell awal.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#trendline #xauusd #belajartrading #tradermalaysia #forexmalaysia #tradelikemaza #mrmaza",
+   "status": "tiktok-sahaja",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "tiktok-srr-1",
+   "ai_label": false,
+   "nota": "Siri SRR/RSS untuk TikTok, konsep disahkan Asyraf 20 Dis. Status tiktok-sahaja: JANGAN post ke Instagram tanpa arahan Asyraf."
+  },
+  {
+   "slug": "mr-maza-rss-double-top",
+   "fail": "docs/videos/mr-maza-rss-double-top.mp4",
+   "kategori": "srr-rss",
+   "caption": "Double top dah ada, sell kat neckline, tapi harga naik balik? Zone sell sebenar ada kat atas.\n\nPattern bagi bentuk, RSS bagi pengesahan. Save untuk backtest malam ni.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#doubletop #chartpattern #xauusd #goldtrading #tradermalaysia #tradelikemaza #mrmaza",
+   "status": "tiktok-sahaja",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "tiktok_dihantar": false,
+   "batch": "tiktok-srr-1",
+   "ai_label": false,
+   "nota": "Siri SRR/RSS untuk TikTok, konsep disahkan Asyraf 20 Dis. Status tiktok-sahaja: JANGAN post ke Instagram tanpa arahan Asyraf."
   }
  ]
 }
