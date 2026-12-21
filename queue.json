@@ -620,10 +620,14 @@
    "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
-   "tiktok_dihantar": false,
+   "tiktok_dihantar": true,
    "batch": "cerita-realiti-1",
    "ai_label": true,
-   "nota": "v46, cerita Amir vs Hakim (watak rekaan AI). WAJIB tanda label AI info semasa post IG. Tiada CTA jualan."
+   "nota": "v46, cerita Amir vs Hakim (watak rekaan AI). WAJIB tanda label AI info semasa post IG. Tiada CTA jualan.",
+   "tiktok_posted_at": "2026-12-21T15:55",
+   "tiktok_status": "metricool",
+   "tiktok_caption": "Tengok chart sampai 3 pagi tak buat kau lebih untung.\n\nKisah Amir (watak rekaan): trade M1 sampai pagi, esok lewat kerja. Hakim pula trade satu sesi je, set alert, terus tidur. Video ni tunjuk 3 peraturan dia.\n\nSave dulu. Share kat kawan yang masih online chart pukul 3 pagi.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n\n#xauusd #tradermalaysia #tradelikemaza #mrmaza #psikologitrading #kisahtrader",
+   "metricool_id": 478053076
   },
   {
    "slug": "mr-maza-wick-sapu-vs-breakout",
