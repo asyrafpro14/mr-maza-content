@@ -176,3 +176,6 @@
 - Dilantik: Firdaus, Penyemak SRR/RSS (staff AI, peranan dan senarai semak di strategi/semakan-srr.md). Keputusan LULUS Firdaus MENGGANTIKAN OK Asyraf untuk skrip dan video SRR/RSS TikTok. Video lulus semakan Firdaus terus jadi tiktok-sahaja.
 - Firdaus dijalankan sebagai subagent baru (bukan penulis semak sendiri). Dia hanya ikut konsep yang ditulis dalam engine/srr/README.md; konsep baru (contoh pemetaan segi tiga, definisi "engulf fresh", "solid vs blend") kekal perlu Asyraf terangkan dahulu, kemudian ditambah ke README.
 - Kekal perlu Asyraf: mp3 ElevenLabs selagi proxy cloud sekat api.elevenlabs.io dan elevenlabsusercontent.com (sah 21 Dis 03:50, HTTP 403).
+
+## 21 Dis 2026: TikTok auto-post melalui Metricool
+- TikTok @asyrafmazaofficial disambung ke Metricool (brand 9091493). Arahan Asyraf: "Boleh push terus. Jangan lambat." Danish post 5 sehari terus melalui Metricool tanpa tunggu OK. Video SRR/RSS baru masih perlu OK Asyraf (status tiktok-sahaja) sebelum dipost.

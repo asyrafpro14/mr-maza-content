@@ -1388,18 +1388,20 @@
    "status": "tiktok-sahaja",
    "ig_media_id": null,
    "ig_posted_at": null,
-   "tiktok_dihantar": false,
+   "tiktok_dihantar": true,
    "batch": "tiktok-srr-1",
    "ai_label": false,
    "nota": "Siri SRR/RSS untuk TikTok. Dirender semula 20 Dis 23:50 dalam konsep gelap baru (background gelap, candle biru/merah, overlay @asyrafmazaofficial + JOIN WEBINAR HUJUNG BULAN INI). Status tiktok-sahaja: JANGAN post ke Instagram tanpa arahan Asyraf.",
-   "tiktok_status": "sedia",
+   "tiktok_status": "metricool",
    "tiktok_caption": "Double top dah ada, sell kat neckline, tapi harga naik balik? Zone sell sebenar ada kat atas.\n\nPattern bagi bentuk, RSS bagi pengesahan. Save untuk backtest malam ni.\n\nNak belajar lebih detail? Join webinar hujung bulan ni. Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#doubletop #chartpattern #xauusd #goldtrading #tradermalaysia #tradelikemaza #mrmaza",
    "tiktok_lama": {
     "video_id": "7721409297690676532",
     "posted_at": "2026-12-20T23:30:00+08:00",
     "nota": "versi putih, Asyraf padam dari TikTok 20 Dis"
    },
-   "gaya": "gelap-v2"
+   "gaya": "gelap-v2",
+   "tiktok_posted_at": "2026-12-21T12:05",
+   "metricool_id": 477868712
   },
   {
    "slug": "mr-maza-tp-nombor-bulat",
