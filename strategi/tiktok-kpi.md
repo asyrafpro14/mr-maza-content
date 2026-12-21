@@ -1,30 +1,31 @@
 # KPI TikTok (Danish, TikTok Manager)
 
-Dikemas kini: 20 Dis 2026, 21:50 (run malam). Sumber: Windsor tiktok_organic, akaun Trade Like Maza.
+Dikemas kini: 21 Dis 2026, 21:55 (run malam). Sumber: Windsor tiktok_organic (cache, bukan refresh terkini) + Metricool brand 9091493.
 KPI setiap video: 100,000 views, 2,000 save, 2,000 share.
 
-## 14 hari lepas (6 hingga 20 Dis)
-- 0 video dalam akaun (post terakhir 19 Jul 2026). Belum ada data untuk dibanding dengan KPI.
-- Hari ini: 0/5 berjaya dipost melalui Windsor. Run 21:47 (mr-maza-rss-engulfing) ditolak: URL GitHub Pages bukan domain verified untuk app TikTok Windsor. Fail + caption dihantar kepada Asyraf untuk upload manual.
+## 14 hari lepas (7 hingga 21 Dis)
+Akaun dimulakan semula 21 Dis (Asyraf padam video lama 20 Dis). Angka di bawah ialah hari pertama, umur video 3 hingga 18 jam.
 
-## Rujukan sejarah (semua masa, 22 video)
-| Video (hook) | Tarikh | Views | Save | Share |
-|---|---|---|---|---|
-| PAKAI ENGULFING TAPI FLOATING? | 21 Dis 2025 | 63,450 | 2,213 | 665 |
-| Swing Gold dengan OHLC | 5 Mac 2026 | 15,819 | 0* | 50 |
-| Secret sharp entry, floating sampai MC? | 19 Apr 2026 | 12,886 | 268 | 37 |
-| Entry selalu floating sampai MC? | 10 Apr 2026 | 7,497 | 0* | 40 |
-| Entry selalu floating (18 Apr) | 18 Apr 2026 | 5,411 | 0* | 27 |
-*0 save mungkin data tidak lengkap dari API.
+| Video (hook) | Keluar | Views | Save | Share | Like | Purata tonton | Full watch | Follower baru |
+|---|---|---|---|---|---|---|---|---|
+| RSS Double Top: "sell kat neckline, tapi harga naik balik?" | 12:05 | 712 | 27 | 2 | 38 | 15.2 s | 1.7% | 3 |
+| Nombor bulat: "Harga sampai 2,000 terus buy?" | 14:07 | 274 | 2 | 1 | 9 | 11.5 s | 2.5% | 0 |
+| 3 keadaan jangan trade: "Kau loss bukan sebab salah entry" | 18:56 | 189 | 0 | 0 | 8 | 13.1 s | 1.0% | 1 |
+| Cerita 3 pagi (AI): "Tengok chart sampai 3 pagi" | 15:55 | 145 | 0 | 0 | 9 | 7.9 s | 1.7% | 0 |
+| RSS Engulfing: "Sell kat support pecah, terus kena SL?" | 21:56 | (baru keluar) | | | | | | |
 
-Jarak dengan KPI: video terbaik capai save KPI (2,213/2,000) tapi views 63% dan share 33% sahaja.
+Hari ini: 5/5 post (semua melalui Metricool).
+Jarak dengan KPI (terbaik, Double Top): views 0.7%, save 1.4%, share 0.1%. Masih awal, nilai semula esok.
 
 ## Pengajaran
-- Topik menang: ENGULFING + sakit "floating/MC". Hook soalan pendek huruf besar tentang masalah entry.
-- Video promosi webinar dan hook "SERIUS LA" tanpa nilai: bawah 3.3k views, hampir 0 save.
-- Share paling lemah di semua video: perlu ajakan share spesifik ("share kat kawan yang ...").
+- SRR/RSS chart pattern menang jauh: 2.6x views dan 13x save berbanding video terbaik kedua. Save rate 3.8% (27/712) ialah isyarat kuat; ini format jenama Mr Maza.
+- Video stok IG (nombor bulat, risk, cerita AI) lemah di TikTok: save hampir 0. Cerita AI paling rendah purata tonton (7.9 s).
+- Full watch rate sangat rendah (1 hingga 2.5%): video terlalu panjang untuk TikTok, penonton keluar sebelum nilai/CTA.
+- Share hampir 0 di semua video: ajakan share belum cukup kuat.
+- Sejarah (sebelum reset): topik ENGULFING + sakit "floating/MC" pernah capai 63k views dan 2.2k save.
 
 ## Pembetulan esok
-1. Developer (Imran): Windsor/TikTok tolak URL asyrafpro14.github.io (tiktok-url-ditolak). Perlu domain/URL prefix verified untuk app Windsor, jika tidak semua post TikTok jadi manual.
-2. Danish: item dengan tiktok_status "manual" dianggap sudah dihantar, jangan pilih semula.
-3. Utamakan siri engulfing/sharp entry dengan hook sakit "floating sampai MC" untuk 5 slot esok.
+1. Lebih slot untuk SRR/RSS dan chart pattern (bila stok tiktok-sahaja ada); stok IG pilih yang teknikal/pattern dahulu, elak cerita AI.
+2. Hook visual dalam 1 saat: chart + teks besar masalah trader. Utamakan video bawah 45 s.
+3. Ajakan share spesifik dalam caption DAN first comment ("tag kawan yang selalu sell kat support pecah").
+4. Stok SRR/RSS tiktok-sahaja kini 1 (trendline). Produksi batch SRR baru perlu mp3 dari Asyraf (proxy masih sekat ElevenLabs).
