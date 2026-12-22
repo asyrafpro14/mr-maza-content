@@ -1386,18 +1386,21 @@
    "status": "tiktok-sahaja",
    "ig_media_id": null,
    "ig_posted_at": null,
-   "tiktok_dihantar": false,
+   "tiktok_dihantar": true,
    "batch": "tiktok-srr-1",
    "ai_label": false,
    "nota": "Siri SRR/RSS untuk TikTok. Dirender semula 20 Dis 23:50 dalam konsep gelap baru (background gelap, candle biru/merah, overlay @asyrafmazaofficial + JOIN WEBINAR HUJUNG BULAN INI). Status tiktok-sahaja: JANGAN post ke Instagram tanpa arahan Asyraf.",
-   "tiktok_status": "sedia",
-   "tiktok_caption": "Trendline pecah, terus sell? Tunggu dulu. Retest trendline tu haram entry zone.\n\nNi cara Mr Maza gabung trendline dengan RSS: trendline bagi amaran, RSS bagi pengesahan, punca breakout bagi entry. Share kat kawan yang selalu sell awal.\n\nNak belajar lebih detail? Join webinar hujung bulan ni. Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n#trendline #xauusd #belajartrading #tradermalaysia #forexmalaysia #tradelikemaza #mrmaza",
+   "tiktok_status": "metricool",
+   "tiktok_caption": "Trendline pecah, terus sell? Itu sebab kau kena sapu.\n\nTrendline pecah cuma amaran, bukan entry. Retest trendline tu haram entry zone. Cara Mr Maza: trendline bagi amaran, struktur RSS bagi pengesahan, punca breakout baru jadi kawasan yang kau perhati.\n\nSave untuk backtest malam ni. Share kat kawan yang selalu sell awal.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n\n#xauusd #tradermalaysia #tradelikemaza #mrmaza #trendline #priceaction #belajartrading",
    "tiktok_lama": {
     "video_id": "7721393750055931142",
     "posted_at": "2026-12-20T22:30:00+08:00",
     "nota": "versi putih, Asyraf padam dari TikTok 20 Dis"
    },
-   "gaya": "gelap-v2"
+   "gaya": "gelap-v2",
+   "tiktok_posted_at": "2026-12-22T21:55+08:00",
+   "tiktok_title": "Trendline pecah terus sell? Tunggu dulu",
+   "metricool_id": 480496501
   },
   {
    "slug": "mr-maza-rss-double-top",
