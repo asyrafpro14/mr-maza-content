@@ -67,3 +67,6 @@ Kemudian commit dan push (`git pull --rebase` dahulu jika push ditolak). General
 
 ## Arahan CEO
 `strategi/arahan-ceo.md` mengandungi arahan terkini Asyraf (dicatat oleh General Manager). Semua staff WAJIB membacanya bersama brief; arahan CEO mengatasi brief.
+
+## Pembersihan storan Pages
+- Arahan Asyraf 22 Dis 2026: video yang SUDAH posted di Instagram DAN TikTok (disahkan di Metricool/Windsor tiktok_organic) boleh dipadam dari `docs/videos/` untuk jimat had 1GB Pages. Video yang belum keluar di kedua-dua platform JANGAN dipadam. Tandakan item dengan `fail_dibuang_at` dalam queue.json supaya staff tidak memilihnya lagi.
