@@ -22,3 +22,10 @@ Video stok (IG lama) sebelum naik TikTok: `python3 tiktok_overlay.py <masuk.mp4>
 1. Tulis skrip (satu perenggan setiap video), satu suara gabungan dengan `[long pause] [long pause] [long pause]` di antara skrip (ElevenLabs connector, eleven_v4, voice_id `NQWjxoF0WXfCkwUkwYjb` "Maza", generations_count 1).
 2. Muat turun mp3 (atau minta Asyraf attach jika disekat), `python3 batch2.py <mp3>` (pecah ikut jeda > 2 s), semak contact sheet (`python3 batch2.py preview`).
 3. `bash append_cta.sh <in> <out>` untuk setiap video, salin ke `docs/videos/<slug>.mp4`.
+
+## Enjin v3 (WAJIB untuk batch baru, 23 Dis 2026): `srr3/`
+Chart bergerak ikut suara, kamera zoom ke tempat yang disebut, label tajam, sari kata ikut perkataan, SFX ringan, CTA terus dipasang (jangan jalankan append_cta.sh).
+1. `scripts.txt` satu skrip satu baris. Masa perkataan: ElevenLabs creative_transcribe_audio pada node suara dalam flow (0 kredit) beri masa tepat ~600 perkataan pertama (`seed_words.json`); `align.py <wav 16k mono>` padankan yang selebihnya (kemas kini SEG ikut jeda panjang). Ralat median ~0.1 s.
+2. `naskhah.py`: setiap video = kind (engulf/dtop/flag/wedge/tline/nopull), seed, buy, hook, tajuk, dan (frasa disebut, arahan). `gen()` ada assert struktur RSS; SRR ialah cermin.
+3. `SRR_CTA_OUT=/tmp/srr/cta python3 ../cta.py`, kemudian `SRR_VO=<mp3> python3 viral.py sheet N` dan `DETIK=1 ... sheet N` (semak detik TUNGGU SINI), Firdaus semak, baru `viral.py render N` (~35 s setiap video).
+- Label TUNGGU SINI mesti DALAM kotak punca, tidak boleh dalam haram entry zone (punca 6 video ditolak pada semakan pertama).

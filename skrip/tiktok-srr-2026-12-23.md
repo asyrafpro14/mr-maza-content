@@ -1,5 +1,7 @@
 # Skrip TikTok SRR/RSS: 23 Dis 2026 (Danish)
 
+SIAP 23 Dis 18:00: 20 video dirender (engine/srr/srr3), semakan video Firdaus 20 LULUS (semakan pertama 6 TOLAK, dibetulkan).
+
 Status: DISEMAK FIRDAUS 23 Dis (subagent baru). 20 LULUS: 5 lulus terus (1, 3, 6, 7, 14), 15 lulus dengan pembetulan (pembetulan dimasukkan tepat), 0 ditolak. Nota Firdaus: teks skrin skrip 17 guna "kawasan kelabu"/"zone", bukan "kotak". Skrip 6 jangan tukar skrin kepada ayat yang sebut "support pecah". Semakan video (contact sheet) masih wajib selepas render.
 Suara: DIJANA 23 Dis (ElevenLabs connector, eleven_v4, voice Maza, 1 take, 1193.7 s, 8,629 kredit; flow kn3mdDEgKD6EeOC6N2yr, generation pV27iU6CG1sF8wHomqBl). Muat turun dari sesi cloud DISEKAT (CONNECT 403 elevenlabsusercontent.com). TUNGGU MP3 dari Asyraf: simpan sebagai skrip/2026-12-23-srr3.mp3. Teks tanpa tag untuk split: engine/srr/srr3/scripts.txt (20 perenggan, urutan sama).
 Stok awal: 0 video tiktok-sahaja belum dihantar, 0 tiktok-semakan, 8 skrip LULUS 21 Dis belum dirender (wajib tulis semula ikut arahan CEO 23 Dis). Stok kira = 8, video baru = 30 tolak 8 = 22, had 12.

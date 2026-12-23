@@ -191,3 +191,8 @@
 - Asyraf: "Candle biru, candle merah okey, tapi bila kau buat background warna biru tua, biru tu jadi tenggelam, dia tak jadi kontra."
 - engine/srr/render.py (tema dark) sudah ditukar: hitam neutral, candle biru dan merah lebih terang, wick lebih tebal, trendline putih, handle lebih lembut. Mengatasi "biru-hitam" 20 Dis. SEMUA video SRR/RSS baru, termasuk 20 skrip 23 Dis yang tunggu mp3, guna tema ini.
 - Peraturan: warna background tidak boleh sama keluarga dengan warna candle.
+
+## 23 Dis 2026 (18:00): Batch SRR 3 siap, 20 video tiktok-sahaja
+- 20 video baru (batch tiktok-srr-3) sudah dalam queue, lulus Firdaus (skrip dan gambar), caption dan tajuk TikTok siap guna. Pakai tiktok_caption dan tiktok_title seadanya.
+- Danish: ikut sasaran Asyraf 21 Dis (2 SRR/RSS + 3 stok sehari). Run 6:47 petang DAN 9:47 malam ambil video "tiktok-sahaja" batch tiktok-srr-3 ikut urutan dalam queue, bermula 23 Dis petang.
+- Produksi seterusnya: guna engine/srr/srr3/ (align.py, naskhah.py, viral.py), bukan batch2.py. Cara dalam engine/srr/README.md.
