@@ -59,7 +59,7 @@ def card(stage, cap, key):
         centered(d, 1180 - OFF, "REGISTER SEKARANG", 46, BLACK)
     if stage >= 4:
         y = 1270 - OFF
-        d.rounded_rectangle([90 * S, y * S, 990 * S, (y + 250) * S], 28 * S, fill=((255, 247, 228) if THEME != "dark" else (20, 26, 40)), outline=GOLD, width=6 * S)
+        d.rounded_rectangle([90 * S, y * S, 990 * S, (y + 250) * S], 28 * S, fill=((255, 247, 228) if THEME != "dark" else (24, 24, 26)), outline=GOLD, width=6 * S)
         centered(d, y + 22, "PERCUMA", 54, ORANGE)
         centered(d, y + 100, "7 EBOOK + 7 E-VIDEO", 72, BLACK)
     fr.caption(cap, key, y=1650 if THEME != "dark" else 1482)

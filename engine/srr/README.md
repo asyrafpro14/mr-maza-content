@@ -1,6 +1,6 @@
 # Enjin siri SRR/RSS (TikTok, Danish)
 
-KONSEP BARU (Asyraf, 20 Dis 2026 23:43, default `SRR_THEME=dark`): background GELAP premium (biru-hitam, cahaya biru lembut, grid halus), candle bullish BIRU dan bearish MERAH dikekalkan, aksen emas brand #E7CE7C, chart penuh skrin. TIADA pill "TRADE LIKE MAZA". Overlay bawah wajib (fungsi `footer()` dalam render.py): handle `@asyrafmazaofficial` lembut (alpha rendah, anti-curi) + pill emas "JOIN WEBINAR HUJUNG BULAN INI". Tiada 3D, tiada mockup telefon. Versi putih lama: `SRR_THEME=light`.
+KONSEP BARU (Asyraf, 20 Dis 2026 23:43, default `SRR_THEME=dark`): background HITAM NEUTRAL (Asyraf 23 Dis 2026: background biru tua buat candle biru tenggelam; JANGAN letak tint biru pada background, cahaya atau grid), candle bullish BIRU dan bearish MERAH dikekalkan, aksen emas brand #E7CE7C, chart penuh skrin. TIADA pill "TRADE LIKE MAZA". Overlay bawah wajib (fungsi `footer()` dalam render.py): handle `@asyrafmazaofficial` lembut (alpha rendah, anti-curi) + pill emas "JOIN WEBINAR HUJUNG BULAN INI". Tiada 3D, tiada mockup telefon. Versi putih lama: `SRR_THEME=light`.
 
 Video stok (IG lama) sebelum naik TikTok: `python3 tiktok_overlay.py <masuk.mp4> <keluar.mp4>` untuk tambah overlay bawah yang sama.
 

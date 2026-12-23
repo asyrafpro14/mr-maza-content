@@ -12,7 +12,7 @@ def make_png():
     im = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im, "RGBA")
     # bayang lembut supaya terbaca atas latar terang atau gelap
-    d.rounded_rectangle([200 * S, 1596 * S, 880 * S, 1744 * S], 40 * S, fill=(8, 12, 22, 110))
+    d.rounded_rectangle([200 * S, 1596 * S, 880 * S, 1744 * S], 40 * S, fill=(12, 12, 13, 110))
     footer(d)
     im.resize((W, H), Image.LANCZOS).save(PNG)
 

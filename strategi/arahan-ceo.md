@@ -186,3 +186,8 @@
 - Danish, run produksi SRR/RSS 23 Dis: 8 skrip LULUS dalam skrip/tiktok-srr-2026-12-21.md ditulis SEBELUM arahan ini. Jangan render suara lama. Tulis semula ayatnya ikut bahasa-skrip.md (3 contoh sudah ada di situ), struktur kekal, hantar kepada Firdaus, kemudian baru jana suara baru.
 - Firdaus: tambah semakan ke-9, bahasa percakapan. Ayat buku = LULUS DENGAN PEMBETULAN, bukan lulus terus.
 - Danish, laporan KPI malam: selain views, banding kadar kekal tonton saat 4 dan saat 8 (Windsor tiktok_organic, video_view_retention_second dan video_view_retention_percentage) untuk setiap video, dan tulis APA yang jadi atas skrin masa orang lari.
+
+## 23 Dis 2026 (17:30): Background video SRR/RSS tukar ke hitam neutral
+- Asyraf: "Candle biru, candle merah okey, tapi bila kau buat background warna biru tua, biru tu jadi tenggelam, dia tak jadi kontra."
+- engine/srr/render.py (tema dark) sudah ditukar: hitam neutral, candle biru dan merah lebih terang, wick lebih tebal, trendline putih, handle lebih lembut. Mengatasi "biru-hitam" 20 Dis. SEMUA video SRR/RSS baru, termasuk 20 skrip 23 Dis yang tunggu mp3, guna tema ini.
+- Peraturan: warna background tidak boleh sama keluarga dengan warna candle.

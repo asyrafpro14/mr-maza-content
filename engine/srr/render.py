@@ -17,14 +17,15 @@ BG = (255, 255, 255)
 HANDLE = "@asyrafmazaofficial"
 FOOT_TEXT = "JOIN WEBINAR HUJUNG BULAN INI"
 if THEME == "dark":
-    BLUE = (46, 134, 255)
-    RED = (246, 70, 88)
+    # 23 Dis 2026 (Asyraf): background biru tua buat candle biru tenggelam. Hitam neutral, JANGAN letak tint biru.
+    BLUE = (64, 156, 255)
+    RED = (255, 72, 88)
     ORANGE = (231, 206, 124)   # emas brand #E7CE7C
     BLACK = (236, 239, 246)    # "ink" utama (teks/garisan) jadi terang
-    GRID = (26, 34, 54)
-    HARAM_GRAY = (140, 148, 168)
-    TL_COL = (120, 190, 255)
-    BG = (8, 12, 22)
+    GRID = (28, 28, 30)
+    HARAM_GRAY = (158, 158, 162)
+    TL_COL = (245, 245, 245)
+    BG = (12, 12, 13)
 F_BOLD = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 F_XB = "/usr/share/fonts/truetype/google-fonts/Poppins-ExtraBold.ttf"
 F_SEMI = "/usr/share/fonts/truetype/google-fonts/Poppins-SemiBold.ttf"
@@ -46,10 +47,10 @@ def background():
         import numpy as np
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         t = yy / H
-        base = np.stack([8 + 6 * t, 12 + 10 * t, 22 + 22 * t], -1)
-        # cahaya biru lembut di tengah chart + vignette
+        base = np.stack([9 + 3 * t, 9 + 3 * t, 10 + 3 * t], -1)
+        # cahaya kelabu neutral lembut di tengah chart + vignette (bukan biru)
         g = np.exp(-(((xx - W / 2) / 620) ** 2 + ((yy - 1020) / 560) ** 2))
-        base += g[..., None] * np.array([10, 26, 58])
+        base += g[..., None] * np.array([13, 13, 14])
         v = np.clip(1 - 0.35 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2), 0.6, 1)
         base *= v[..., None]
         im = Image.fromarray(np.clip(base, 0, 255).astype("uint8")).resize((W * S, H * S), Image.BILINEAR)
@@ -61,7 +62,7 @@ def footer(d):
     """overlay bawah: handle TikTok lembut + ajakan webinar"""
     f = font(F_SEMI, 34)
     tw = d.textlength(HANDLE, font=f)
-    d.text(((W * S - tw) / 2, 1606 * S), HANDLE, font=f, fill=(255, 255, 255, 72) if THEME == "dark" else (0, 0, 0, 80))
+    d.text(((W * S - tw) / 2, 1606 * S), HANDLE, font=f, fill=(112, 112, 116) if THEME == "dark" else (0, 0, 0, 80))
     f2 = font(F_XB, 36)
     tw = d.textlength(FOOT_TEXT, font=f2)
     x0, y0 = (W * S - tw) / 2 - 34 * S, 1664 * S
@@ -128,7 +129,7 @@ class Frame:
         for i, (o, h, l, c) in enumerate(self.c):
             col = BLUE if c >= o else RED
             x = self.x(i)
-            self.d.line([(x, self.y(h)), (x, self.y(l))], fill=col, width=int(2.2 * S))
+            self.d.line([(x, self.y(h)), (x, self.y(l))], fill=col, width=int(3.4 * S))
             y1, y2 = sorted([self.y(o), self.y(c)])
             if y2 - y1 < 2 * S:
                 y2 = y1 + 2 * S
