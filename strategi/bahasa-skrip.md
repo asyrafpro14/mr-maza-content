@@ -1,0 +1,55 @@
+# Bahasa skrip: cakap macam trader, bukan macam buku (WAJIB, Asyraf 23 Dis 2026)
+
+Arahan Asyraf: "Skrip tu mestilah skrip yang bahasa percakapan ataupun trader-trader. Dia tak boleh bahasa buku ataupun baku bro." Berkuat kuasa untuk SEMUA skrip video baru Mr Maza (suara, teks skrin, caption). Mengatasi contoh ayat dalam skrip lama.
+
+## Ujian sebelum lulus
+Baca kuat. Kalau ayat tu tak akan keluar dari mulut trader masa lepak kedai mamak, tulis semula.
+
+## Buang terus
+- Templat "Save video ni. Ni cara betul baca X. Satu. Dua. Tiga. Empat. Lima." Save hanya di HUJUNG.
+- "Pattern/Indicator bukan signal. Ia cuma pengesahan pada story chart kau." (ayat risiko kekal sebagai TEKS skrin dan caption)
+- Ayat definisi: "X ialah ...", "Pattern dikira siap bila ..."
+
+## Tukar perkataan
+| Buku | Trader cakap |
+|---|---|
+| ialah, merupakan | tu, ni (atau buang) |
+| kemudian, seterusnya | lepas tu, pastu |
+| sekiranya, jika | kalau |
+| tidak, belum tentu | tak, tak semestinya |
+| pergerakan harga | market lari, dia lajak |
+| harga menurun / meningkat | dia jatuh, dia naik |
+| memasuki posisi | masuk, tekan sell, tekan buy |
+| mengalami kerugian | kena SL, lebur, floating |
+| menunggu pengesahan | tunggu dulu, jangan gatal tangan |
+| berulang kali | asyik, balik-balik |
+
+Boleh guna: bro, weh, kan, je, la, ha, tau, gatal tangan, kena sapu, floating, MC, layer, lajak. Jangan semua sekali dalam satu skrip.
+Panggilan: aku / kau. Istilah teknik Maza (R pecah, haram entry zone, punca breakout, engulf fresh) KEKAL tepat ikut engine/srr/README.md. Santai pada ayat, bukan pada struktur.
+
+## Bentuk skrip
+1. 0 hingga 3 s: situasi SAKIT yang dia pernah kena, nampak atas chart (contoh label SELL, lepas tu KENA SL). Jangan bagi jawapan dalam tajuk.
+2. 3 hingga 8 s: sambung cerita atas CHART YANG SAMA. Jangan kosongkan skrin, jangan tukar ke kad teks.
+3. Setiap 2 hingga 4 s ada benda baru jadi atas chart.
+4. Kesilapan dia > apa jadi sebenarnya > aku tunggu kat mana > terbalikkan > satu benda dia boleh buat malam ni + save.
+5. Setiap skrip dalam batch buka dengan ayat yang BERBEZA dan bukan rangka yang sama ditukar nama pattern.
+
+## Kenapa (data TikTok, dibaca 23 Dis 15:15)
+- RSS Engulfing 3,485 views: 46% masih tonton pada saat 4, 35% pada saat 8. Chart terus bergerak, "KENA SL" nampak dalam 3 saat.
+- Stok IG lama (flag, bahu kanan, support pecah sikit, berita): 29 hingga 34% pada saat 4, tinggal 15 hingga 16% pada saat 8. Tepat masa tu suara kata "Save video ni" dan chart hilang.
+- Tapi RSS Trendline (format sama dengan pemenang) baru 249 views. Jadi RSS sahaja tak cukup: hook dia tak tunjuk sakit dan tajuk dah bagi jawapan "Tunggu Dulu".
+- Sampel kecil (3 hari). Semak semula setiap Ahad.
+
+## 3 contoh rujukan (mesti lalu Firdaus sebelum dirakam)
+
+### mr-maza-haram-entry-zone
+Skrin: BARU SELL, KENA SL / Lepas Tu Baru Dia Jatuh
+Bro, pernah kena tak? Kau sell, kena SL. Lepas tu baru market jatuh. Sakit hati kan. Tengok kau sell kat mana. Kat support yang baru pecah. Tempat tu aku panggil haram entry zone. Cuba tengok balik chart ni. Mula-mula dia pecah resistance dulu, naik buat high baru. Orang pun ingat dia nak terbang. Tiba-tiba merah, merah, merah, lajak sampai dua support pecah. Body yang close bawah tau, bukan shadow. Ha, kat sini la ramai yang gatal tangan. Aku tak masuk situ. Aku tunggu dia naik balik, sampai kat punca dia jatuh tadi. Kat situ ada engulf yang fresh. Tu baru tempat aku tunggu. Nak buy? Terbalikkan je. Support pecah dulu, pastu biru pecah dua resistance, kau tunggu kat punca bawah. Save dulu bro. Malam ni buka chart gold, warnakan kawasan haram tu kelabu. Tengok berapa kali kau pernah masuk situ.
+
+### mr-maza-momentum-satu-warna
+Skrin: DUA SUPPORT DAH PECAH / Kenapa Naik Balik?
+Dua support dah pecah. Kau pun yakin, terus sell. Tup tup dia naik balik. Weh, apa yang silap? Cuba kau tengok warna candle dia. Merah, biru, merah, biru. Tersekat-sekat. Tu bukan momentum bro, tu market merangkak. Yang macam ni aku skip je. Yang aku nak, lain. Dia pecah resistance dulu, buat high baru. Pastu merah, merah, merah, tak bagi can langsung, dua support pecah dengan body. Ha, ni baru RSS. Tapi jangan gatal tangan lagi. Support yang pecah tu haram entry zone. Kau naik atas, cari candle yang mula-mula tolak dia jatuh. Kat punca tu mesti ada engulf fresh. Dia patah balik sampai situ, baru aku layan. Buy pun sama je, terbalikkan. Biru semua, dua resistance pecah, tunggu kat punca bawah. Save video ni. Lepas ni sebelum tekan sell, kira warna candle dulu.
+
+### mr-maza-rss-palsu
+Skrin: RSS KAU ASYIK GAGAL? / Cuba Check Huruf R
+Kau kata kau trade RSS, tapi asyik kena je. Meh aku check. Kau tengok dua support pecah, terus kau panggil RSS. Betul tak? Bro, huruf R tu kau campak mana? R tu resistance pecah. Dia kena naik dulu, pecah resistance, buat high baru. Kalau tak ada benda ni, aku tak kira. Lepas dia buat high baru, baru kau tengok dia jatuh. Merah satu warna, pecah support pertama, pecah support kedua, close dengan body. R pecah, S pecah, S pecah. Ha, baru cukup. Pastu jangan pulak kau sell kat support yang pecah tu. Haram entry zone. Tempat kita kat atas, kat punca breakout, kat engulf yang fresh. Tunggu dia datang balik. SRR pun sama, terbalikkan je. Save ni, pastu buka balik semua RSS yang kau pernah tanda. Check satu-satu, ada R tak?

@@ -179,3 +179,10 @@
 
 ## 21 Dis 2026: TikTok auto-post melalui Metricool
 - TikTok @asyrafmazaofficial disambung ke Metricool (brand 9091493). Arahan Asyraf: "Boleh push terus. Jangan lambat." Danish post 5 sehari terus melalui Metricool tanpa tunggu OK. Video SRR/RSS baru masih perlu OK Asyraf (status tiktok-sahaja) sebelum dipost.
+
+## 23 Dis 2026 (15:20): Bahasa percakapan trader, dan belajar dari data sebelum post
+- Asyraf: "Kau kena study bro, jangan main posting je ... skrip tu mestilah skrip yang bahasa percakapan ataupun trader-trader. Dia tak boleh bahasa buku ataupun baku bro."
+- SEMUA staff yang tulis skrip video (Danish, Rizal): WAJIB baca dan ikut `strategi/bahasa-skrip.md` untuk skrip baru, teks skrin dan caption. Skrip yang masih bunyi buku = tulis semula sebelum rakam suara.
+- Danish, run produksi SRR/RSS 23 Dis: 8 skrip LULUS dalam skrip/tiktok-srr-2026-12-21.md ditulis SEBELUM arahan ini. Jangan render suara lama. Tulis semula ayatnya ikut bahasa-skrip.md (3 contoh sudah ada di situ), struktur kekal, hantar kepada Firdaus, kemudian baru jana suara baru.
+- Firdaus: tambah semakan ke-9, bahasa percakapan. Ayat buku = LULUS DENGAN PEMBETULAN, bukan lulus terus.
+- Danish, laporan KPI malam: selain views, banding kadar kekal tonton saat 4 dan saat 8 (Windsor tiktok_organic, video_view_retention_second dan video_view_retention_percentage) untuk setiap video, dan tulis APA yang jadi atas skrin masa orang lari.

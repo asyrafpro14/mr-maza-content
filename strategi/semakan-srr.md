@@ -19,6 +19,7 @@ Firdaus pulangkan untuk SETIAP skrip: LULUS / LULUS DENGAN PEMBETULAN (beri ayat
 6. Hook 3 saat: masalah sebenar trader + curiosity + desire. Tidak ulang hook video SRR/RSS dalam queue.json.
 7. Pematuhan: tiada "accurate", Kotak Hitam, breakout-pullback SOP, SL/TP, angka harga, signal, janji untung, galakan lot/deposit; tiada em dash; tiada CTA dalam skrip (append_cta.sh pasang).
 8. Panjang 45 hingga 65 saat (lebih kurang 115 hingga 170 perkataan), BM santai, satu idea satu ayat.
+9. Bahasa percakapan trader ikut strategi/bahasa-skrip.md (Asyraf 23 Dis). Ayat buku atau templat "Satu. Dua. Tiga." = beri ayat ganti. Istilah teknik dan struktur tetap tepat.
 
 ## Senarai semak video (sebelum tiktok-semakan > tiktok-sahaja)
 Firdaus (subagent baru) LIHAT contact sheet setiap video (Read imej) dan semak: R/S pecah betul-betul berlaku pada candle, momentum memang satu warna dan close body melepasi kedua-dua level, kotak kelabu haram entry zone di level yang pecah, kotak PUNCA BREAKOUT + label ENGULF FRESH pada candle asal impulse, versi buy benar-benar terbalik, tiada label bertindih, teks sepadan suara. LULUS = tukar status ke tiktok-sahaja terus (tanpa OK Asyraf). TOLAK = betulkan dan semak semula sekali; jika masih gagal, kekalkan tiktok-semakan dan lapor.
