@@ -1,6 +1,7 @@
 # Skrip TikTok SRR/RSS: 21 Dis 2026 (Danish)
 
 NOTA 23 Dis 15:20 (Asyraf): bahasa skrip di bawah masih kaku. TULIS SEMULA ikut strategi/bahasa-skrip.md dan semak semula dengan Firdaus sebelum rakam. JANGAN guna suara lama.
+KEMAS KINI 23 Dis (Danish): 8 skrip LULUS di bawah sudah DITULIS SEMULA dalam skrip/tiktok-srr-2026-12-23.md (no. 1 hingga 8) dan disemak semula Firdaus. Fail ini rujukan sahaja; jangan render dari sini.
 
 Status: DISEMAK FIRDAUS (penyemak SRR/RSS, strategi/semakan-srr.md) 21 Dis. 8 LULUS (1, 4, 5, 6, 9, 10, 11, 12, pembetulan dimasukkan). 4 DITOLAK (2, 3, 7, 8): konsep belum ada dalam README, perlu Asyraf terangkan dahulu.
 Stok awal: 3 (engulfing, trendline, double top). Video baru run ini: 8 (12 ditulis, 4 ditolak).
