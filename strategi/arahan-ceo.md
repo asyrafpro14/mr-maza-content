@@ -196,3 +196,10 @@
 - 20 video baru (batch tiktok-srr-3) sudah dalam queue, lulus Firdaus (skrip dan gambar), caption dan tajuk TikTok siap guna. Pakai tiktok_caption dan tiktok_title seadanya.
 - Danish: ikut sasaran Asyraf 21 Dis (2 SRR/RSS + 3 stok sehari). Run 6:47 petang DAN 9:47 malam ambil video "tiktok-sahaja" batch tiktok-srr-3 ikut urutan dalam queue, bermula 23 Dis petang.
 - Produksi seterusnya: guna engine/srr/srr3/ (align.py, naskhah.py, viral.py), bukan batch2.py. Cara dalam engine/srr/README.md.
+
+## 25 Dis 2026: TikTok SRR/RSS naik ke 3 slot sehari
+- Asyraf (balas laporan GM 24 Dis): "Okey, beritahu dekat Danish buat sehari SRR RSS 3 slot dekat TikTok." Ini meluluskan cadangan Danish dalam strategi/tiktok-kpi.md (tindakan 1).
+- TikTok Manager (Danish): mulai hari ini 25 Dis, run 12:47 tengah hari, 6:47 petang DAN 9:47 malam ambil video SRR/RSS status "tiktok-sahaja" (belum ada tiktok_dihantar_at / tiktok_posted_at) ikut urutan dalam queue. Run 9:47 pagi dan 3:47 petang kekal stok IG terbaik yang chart muncul dari frame 1 (tiada skrin kosong "SAVE VIDEO NI" dalam 8 saat pertama). Mengatasi pembahagian 2 SRR/RSS + 3 stok (21 Dis dan 23 Dis 18:00) dan langkah 3 prompt task post TikTok.
+- Jika tiada video SRR/RSS tiktok-sahaja yang layak dalam slot SRR, guna stok terbaik dan catat dalam log.
+- Stok: 17 SRR/RSS belum ke TikTok (24 Dis), cukup kira-kira 5 hingga 6 hari pada 3 sehari. Danish, run produksi Sabtu 26 Dis: kira stok seperti biasa (sasaran 20 hingga 30) dan hasilkan sehingga had 12; beri amaran kepada Asyraf awal jika stok SRR/RSS jatuh bawah 6 (2 hari).
+- Peraturan semakan Firdaus dan pematuhan kekal.
