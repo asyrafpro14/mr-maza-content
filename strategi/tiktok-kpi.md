@@ -39,3 +39,28 @@ Jarak dengan KPI (terbaik, RSS Engulfing): views 3.9%, save 6.3%, share 2.5%.
 3. Caption: baris pertama ikut corak menang "Kau sell, kena SL. Lepas tu baru dia jatuh."; ajakan share spesifik dengan sebab ("hantar kat kawan yang baru sell kat support pecah").
 
 Stok belum ke TikTok: 18 tiktok-sahaja + 15 sedia + 55 posted IG (sebahagian ada CTA webinar tamat, perlu versi -seed).
+
+## Kajian FYP (24 Dis, 21:40, Windsor tiktok_organic: sumber trafik + jenis penonton)
+Semua video dapat 58% hingga 96% views dari For You, jadi semua "masuk FYP". Bezanya: lepas atau tidak batch ujian pertama (~200 hingga 500 views). Hanya 5 daripada 19 video yang lepas:
+
+| Video | Views | For You | Bukan follower | Purata tonton | Follower baru |
+|---|---|---|---|---|---|
+| RSS Engulfing (21 Dis) | 4,959 | 95.7% | 80% | 23.5 s | 52 |
+| RSS Double Top (21 Dis) | 1,569 | 91.1% | 79% | 15.2 s | 7 |
+| Haram entry zone SRR3 (23 Dis) | 1,135 | 91.3% | 73% | 19.3 s | 8 |
+| Sentuhan keempat (24 Dis) | 806 | 93.8% | 79% | 13.6 s | 6 |
+| RSS Bear Flag (24 Dis, 2j45m) | 468 | 89.1% | 63% | 15.3 s | 0 |
+
+Video lain tersekat 137 hingga 525 views; For You 58% hingga 84%, banyak tontonan dari profil dan follower (sampai 60% follower), purata tonton 5 hingga 12 s.
+
+Corak pemenang:
+- Purata tonton 13 s ke atas = lepas batch ujian. Bawah 10 s = mati. Ini isyarat utama, bukan hashtag.
+- Hook "kau buat benda biasa, kena SL / kena sapu, rupanya ..." + chart terus dari frame 1. 4 daripada 5 pemenang = siri RSS/SRR gaya ini.
+- Stok IG gaya lama (kad SAVE skrin kosong saat 4 hingga 8): semua tersekat.
+- Pengecualian: kejar candle besar (SRR3) purata 21.5 s tapi 173 views, 21% dari Follow; keluar 3 jam selepas haram entry zone dengan format sama, like/share hampir 0. Hook "candle besar, kau kejar" tak cukup sakit.
+
+Tindakan:
+1. Cadangan kepada Asyraf: naikkan SRR/RSS gelap-v3 ke 3 slot sehari (12:47, 6:47, 9:47), 2 slot lain stok terbaik yang chart dari frame 1. (Perlu OK sebab ubah prompt task.)
+2. Henti post stok IG yang ada kad SAVE skrin kosong dalam 8 saat pertama.
+3. Minta produksi: remake topik IG terbaik dalam gaya gelap-v3, hook "kena SL" dalam 2 saat pertama.
+4. Asyraf pin RSS Engulfing di profil TikTok (manual dalam app) supaya pelawat profil nampak video terbaik dulu.
