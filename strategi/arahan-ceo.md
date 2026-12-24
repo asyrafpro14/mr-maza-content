@@ -203,3 +203,10 @@
 - Jika tiada video SRR/RSS tiktok-sahaja yang layak dalam slot SRR, guna stok terbaik dan catat dalam log.
 - Stok: 17 SRR/RSS belum ke TikTok (24 Dis), cukup kira-kira 5 hingga 6 hari pada 3 sehari. Danish, run produksi Sabtu 26 Dis: kira stok seperti biasa (sasaran 20 hingga 30) dan hasilkan sehingga had 12; beri amaran kepada Asyraf awal jika stok SRR/RSS jatuh bawah 6 (2 hari).
 - Peraturan semakan Firdaus dan pematuhan kekal.
+
+## 25 Dis 2026 (03:00): Tarikh webinar Grand Finale DISAHKAN 27, 28, 29 Dis
+- Asyraf: "webinar betul 27, 28, 29." Tarikh Ahad 27 hingga Selasa 29 Dis 2026 (9:00 malam, Zoom, ikut website) kini DISAHKAN. Tarikh lama 26 hingga 28 Dis tidak digunakan lagi.
+- Pemilik kempen: Sales & Funnel Manager (Zara), ikut strategi/kempen.md (kit v4). Pelaksana: Nadia (post promosi Threads, CTA maksimum 1 post sehari), Farah (Reel promosi IG di slot 16:06, ganti slot bertanda *), Danish (TikTok, overlay "JOIN WEBINAR HUJUNG BULAN INI" kekal), Rizal (Reel A dan B jika belum dirender), Kamal (cadangan iklan sahaja).
+- Halangan "tiada CTA jualan sehingga Asyraf sahkan" dalam brief.md DIANGKAT untuk tarikh webinar: kandungan mulai 25 Dis boleh ajak join webinar 27 hingga 29 Dis, 9 malam, link di bio / www.tradelikemrmaza.com.
+- Belum disahkan Asyraf (kekal ikut kempen.md): harga RM97 (guna hanya jika masih tertera di website, jangan desak harga naik), pecahan silibus setiap hari, rakaman ulang tayang, butiran FTC, ayat kuota seat / SOLD OUT di landing page. Jangan sebut perkara ini sebagai fakta.
+- Pematuhan kekal: tiada janji untung, angka profit, desakan palsu; "Pendidikan sahaja. Bukan nasihat kewangan."; ayat risiko dalam bahan jualan.
