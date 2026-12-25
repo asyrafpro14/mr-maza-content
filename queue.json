@@ -1684,10 +1684,14 @@
    "batch": "tiktok-srr-3",
    "ai_label": false,
    "nota": "Skrip dan gambar lulus Firdaus 23 Dis. Enjin v3 (srr3/viral.py): hitam neutral, kamera zoom, sari kata ikut suara. JANGAN post ke Instagram tanpa arahan Asyraf.",
-   "tiktok_status": "sedia",
+   "tiktok_status": "manual-tunggu-asyraf",
    "tiktok_caption": "Jari dah atas butang sell? Kejap bro, check 4 benda ni.\n\nAda R pecah? Satu warna? Dua support pecah dengan body? Kau nak masuk kat mana? Satu tak lepas, jangan tekan.\n\nSave, screenshot letak sebelah chart. Tag kawan yang gatal tangan.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n\n#xauusd #tradermalaysia #tradelikemaza #mrmaza #tradingplan #checklist",
    "gaya": "gelap-v3",
-   "tiktok_title": "Check 4 benda ni sebelum tekan sell"
+   "tiktok_title": "Check 4 benda ni sebelum tekan sell",
+   "tiktok_dihantar": true,
+   "tiktok_dihantar_at": "2026-12-25T18:57+08:00",
+   "metricool_id": 485404265,
+   "tiktok_ralat": "Metricool 485404265 ERROR 18:57: had akaun Metricool (account limit). Fail + caption dihantar kepada Asyraf untuk upload manual."
   },
   {
    "slug": "mr-maza-sell-kat-bottom",
