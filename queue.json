@@ -1704,10 +1704,14 @@
    "batch": "tiktok-srr-3",
    "ai_label": false,
    "nota": "Skrip dan gambar lulus Firdaus 23 Dis. Enjin v3 (srr3/viral.py): hitam neutral, kamera zoom, sari kata ikut suara. JANGAN post ke Instagram tanpa arahan Asyraf.",
-   "tiktok_status": "sedia",
+   "tiktok_status": "manual-tunggu-asyraf",
    "tiktok_caption": "Kau sell kat low baru. Rupanya tu bottom.\n\nSupport pecah tak semestinya sambung jatuh. Dalam SRR, tu baru S pecah. Tengok apa jadi lepas tu.\n\nSave dulu. Share kat kawan yang asyik sell kat bottom.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n\n#xauusd #tradermalaysia #tradelikemaza #mrmaza #marketstructure #priceaction",
    "gaya": "gelap-v3",
-   "tiktok_title": "Low baru, kau sell, rupanya bottom"
+   "tiktok_title": "Low baru, kau sell, rupanya bottom",
+   "tiktok_dihantar": true,
+   "tiktok_dihantar_at": "2026-12-25T21:57+08:00",
+   "metricool_id": 485557102,
+   "tiktok_ralat": "Metricool 485557102 ERROR 21:57: had akaun Metricool (account limit). Fail + caption dihantar kepada Asyraf untuk upload manual."
   },
   {
    "slug": "mr-maza-srr-double-bottom",
