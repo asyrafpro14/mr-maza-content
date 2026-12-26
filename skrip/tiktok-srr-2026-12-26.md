@@ -2,6 +2,7 @@
 
 Status: DISEMAK FIRDAUS 26 Dis (subagent baru). 11 LULUS: 5 lulus terus (4, 5, 10, 11, 12), 6 lulus dengan pembetulan (1, 2, 3, 6, 8, 9; pembetulan dimasukkan tepat), 1 DITOLAK (7, hook/badan berulang, bukan konsep). Tiada soalan konsep wajib. Cadangan pilihan untuk README: engulf yang keluar dalam haram entry zone tetap tak boleh masuk; yang sah hanya engulf fresh di punca breakout. Semakan video (contact sheet) masih wajib selepas render.
 Suara: 11 skrip LULUS (1 hingga 6, 8 hingga 12) dalam satu fail, urutan nombor.
+Suara: DIJANA 26 Dis 15:34 (ElevenLabs connector, eleven_v4, voice Maza, 1 take, 661 s, 4,622 kredit; flow kylWRKZak3rK1o2z3eKn, generation TS9HzTKBCb6ntvXrclbk). Muat turun dari sesi cloud DISEKAT (CONNECT 403 elevenlabsusercontent.com). TUNGGU MP3 dari Asyraf: simpan sebagai skrip/2026-12-26-srr4.mp3. Teks tanpa tag untuk split: engine/srr/srr3/scripts-2026-12-26.txt (11 baris, urutan sama). Run seterusnya: tambah entri naskhah.py (21 hingga 31) dan render ikut README enjin v3.
 Stok awal: 12 video SRR/RSS tiktok-sahaja belum ke TikTok (batch tiktok-srr-3), 0 tiktok-semakan, 0 skrip LULUS belum dirender. Video baru = 30 tolak 12 = 18, had 12.
 Run ini: 12 skrip baru. Struktur ikut engine/srr/README.md, bahasa ikut strategi/bahasa-skrip.md, hook ikut strategi/tiktok-kpi.md (2 saat pertama ada "kena SL" / "kena sapu" / "salah"; sebab spesifik untuk share).
 CTA dipasang automatik oleh enjin (tiada dalam skrip).
