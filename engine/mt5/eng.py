@@ -67,7 +67,7 @@ def hookcard(d,T,L,t2):
     k=1+.05*max(0,1-T/.18);a,b,n=L;h=300
     d.rounded_rectangle([40,984,1040,984+h],24,fill=(10,12,18),outline=GD,width=6)
     tx(d,540,1036,a,fit(a,56),(255,255,255),'mm');tx(d,540,1120,b,fit(b,int(96*k)),GD,'mm')
-    if n:tx(d,540,1179,n,fit(n,28),(170,175,185),'mm')
+    if n:tx(d,540,1179 if t2 else 1222,n,fit(n,30 if t2 else 40),(225,228,235),'mm')
     q=[x for a_,x in zip(t2,("TONTON","TONTON VIDEO NI","TONTON VIDEO NI SAMPAI HABIS")) if T>=a_]
     if q:
         l=[a_ for a_ in t2 if T>=a_][-1];g=1.1-.1*min(1,(T-l)/.15);w=F(int(44*g),1).getlength(q[-1])/2+36
@@ -77,6 +77,9 @@ def frame(t,V):
     if 'selit' in V and V['selit'][0]<=t<V['selit'][1]:V=V['selit'][2]
     T=t
     if 'tmap' in V:t=ke_lama(V['tmap'],t)
+    # V['sisip']: selitan jenama setup (SRR/RSS) antara a dan b; carta dibekukan pada masa asal 'beku'
+    si=V.get('sisip');si=si if si and si['a']<=T<si['b'] else None
+    if si:t=si['beku'];U=T-si['a']
     hk=V.get('hook') if T<V.get('hook',(0,))[0] else None
     C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+V.get('top',4.6));sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
@@ -137,6 +140,12 @@ def frame(t,V):
     for q,win in V['hits']:
         if q<=t<q+.3:d.rectangle([0,0,W,H],fill=(*((30,190,90) if win else (235,30,30)),int(100*(1-(t-q)/.3))))
     if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
+    if si:
+        for a_,k_,v_,q_,c_ in si['huruf']:
+            if a_<=U<si.get('hurufhabis',99):
+                g=1.5-.5*min(1,(U-a_)/.18);x_,y_=X(k_),Y(v_);R_=27*g;d.ellipse([x_-R_,y_-R_,x_+R_,y_+R_],fill=c_,outline=(255,255,255),width=3);tx(d,x_,y_,q_,F(int(36*g),1),(255,255,255),'mm')
+        g=[q for q in si['hd'] if q[0]<=U][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
+        g=[q for q in si['kad'] if q[0]<=U][-1];hookcard(d,U-g[0],g[1],());return im
     if hk:hookcard(d,T,hk[1],hk[2]);return im
     if t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:

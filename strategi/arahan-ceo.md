@@ -236,3 +236,6 @@
 
 ## 2026-12-26 (23:08)
 - Suara semua video: JANGAN laju, hook pun sama. Vibe Asyraf tengah mengajar, natural. Tiada atempo lebih 1.0. Hook guna ayat penuh "Tonton video ni sampai habis". Butiran di strategi/bahasa-skrip.md.
+
+## 2026-12-26 (23:14)
+- Rentak dan hook ads versi mengajar LULUS ("dah perfect dah"). Semua video yang guna setup ni WAJIB sebut dan tunjuk nama SRR / RSS sebagai jenama Maza. Butiran di strategi/bahasa-skrip.md.

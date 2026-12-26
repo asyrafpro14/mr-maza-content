@@ -89,3 +89,10 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 - Tag eleven_v4: hook `[natural, curious, talking to a friend, relaxed pace]`; isi `[calm, relaxed, teaching a friend, unhurried]`; langkah `[explaining slowly and clearly]` dengan "Satu..." "Dua..." supaya ada nafas.
 - Contoh hook dari Asyraf sendiri: "Nak tahu rahsia Maza dapatkan sharp entry dekat gold? Tonton video ni sampai habis."
 - Tukar rentak pada skrip sama: `engine/mt5/padan_masa.py` padankan masa chart dan kapsyen automatik.
+
+## Sebut nama setup: SRR / RSS (Asyraf 26 Dis 2026, 23:14), WAJIB bila chart guna setup ni
+"Kena mention SRR or RSS. Itu branding kita, setup kita."
+- Sebut dalam suara DAN tunjuk besar di skrin: "Ni setup Maza. Nama dia, RSS." Buy = SRR (support pecah, resistance, resistance). Sell = RSS (resistance pecah, support, support).
+- Chart mesti betul: pecahan pertama (R untuk RSS, S untuk SRR) mesti nampak. Jangan panggil RSS kalau cuma pecah 2 support.
+- Tajuk hujung: "SAVE SETUP RSS NI" / "SAVE SETUP SRR NI". Skrin: `V['sisip']` dalam `engine/mt5/eng.py`, contoh dalam `ads2.py`. Teks ElevenLabs tulis "R S S" dan "S R R".
+- Rentak dan hook versi ini diluluskan Asyraf ("dah perfect dah"). Jadikan rujukan.
