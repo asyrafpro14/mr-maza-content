@@ -210,3 +210,16 @@
 - Halangan "tiada CTA jualan sehingga Asyraf sahkan" dalam brief.md DIANGKAT untuk tarikh webinar: kandungan mulai 25 Dis boleh ajak join webinar 27 hingga 29 Dis, 9 malam, link di bio / www.tradelikemrmaza.com.
 - Belum disahkan Asyraf (kekal ikut kempen.md): harga RM97 (guna hanya jika masih tertera di website, jangan desak harga naik), pecahan silibus setiap hari, rakaman ulang tayang, butiran FTC, ayat kuota seat / SOLD OUT di landing page. Jangan sebut perkara ini sebagai fakta.
 - Pematuhan kekal: tiada janji untung, angka profit, desakan palsu; "Pendidikan sahaja. Bukan nasihat kewangan."; ayat risiko dalam bahan jualan.
+
+## 2026-12-26 (21:25): Semua video baru gaya MT5, 5 TikTok + 5 Instagram sehari mulai 27 Dis
+- Asyraf: "Setiap video lepas ni buat konsep macam ni dekat Instagram dan juga dekat TikTok. Bermula daripada esok, aku nak ada 5 video dekat TikTok dan 5 video dekat Instagram macam ni."
+- MENGATASI: IG 3 sehari (21 Nov, 29 Nov); gaya gelap-v2/v3 dan enjin indicator untuk video BARU; campuran SRR/RSS + stok lama di TikTok; "JANGAN post SRR ke Instagram" untuk video gaya `mt5`; campuran 3 edukasi + 2 cerita.
+- Gaya dan aliran kerja: `engine/mt5/README.md` (wajib). Video yang sama keluar di kedua-dua platform pada hari yang sama.
+- Pengecualian khas untuk gaya `mt5`: entry, SL, TP dan pips DIBENARKAN sebagai contoh pada chart simulasi atau chart lepas (Asyraf sendiri minta nampak entry dan kena SL). Tetap DILARANG: signal atau ramalan harga semasa, janji untung, galakan lot/deposit besar, "accurate", Kotak Hitam, breakout-pullback SOP, em dash. Tulisan "Chart contoh (simulasi), untuk pendidikan" dan "Pendidikan sahaja, bukan nasihat kewangan" wajib.
+- Setiap video mesti dirancang supaya trader WAJIB SAVE (kotak 3 langkah). CTA hujung wajib: save, like, share, tag kawan, kemudian link di bio. Ini menggantikan end card `append_cta.sh` untuk video `mt5`.
+- Video Editor (Rizal): produksi HARIAN 5 video `mt5` untuk siaran hari esoknya (bukan lagi 7 video Ahad dan Rabu).
+- Marketing Director IG (Farah): 5 Reel sehari, slot 9:06, 12:06, 15:06, 18:06, 21:06. Pilih gaya `mt5` dahulu.
+- TikTok (Danish): 5 sehari pada slot sedia ada, pilih gaya `mt5` dahulu. Run produksi Rabu dan Sabtu jadi sandaran: hanya buat video `mt5` jika stok kurang 10.
+- Stok lama (gelap, indicator, cerita) hanya jadi sandaran jika tiada video `mt5` dalam giliran.
+- General Manager: sasaran laporan sekarang IG 5/hari dan TikTok 5/hari gaya `mt5`.
+- Storan: selepas video `mt5` keluar di IG dan TikTok, fail boleh dibuang ikut arahan 22 Dis (Pages had 1GB, kini hampir 900MB).
