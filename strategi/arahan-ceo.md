@@ -242,3 +242,6 @@
 
 ## 2026-12-26 (23:22)
 - Semua video: Asyraf bahasakan diri "Maza", BUKAN "aku" (suara, skrin, caption). Mengatasi CLAUDE.md. Hook mesti ada energy hype tapi tidak dilajukan. Butiran di strategi/bahasa-skrip.md.
+
+## 2026-12-26 (23:32)
+- Demo chart mesti tunjuk entry betul-betul, 10 layer x 0.1, bukan satu entry. Label DEMO, SL nampak, tiada angka untung. Butiran di strategi/bahasa-skrip.md.

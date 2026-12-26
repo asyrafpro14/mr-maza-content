@@ -105,3 +105,8 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 ## Hook: hype, bukan laju (23:23)
 - Tag: `[hyped, high energy, excited, strong voice, natural pace]` + kata kunci HURUF BESAR + "?!". Jangan atempo. Hentaman visual dan bunyi pada kata kunci: `V['hits']=[(saat,2)]`.
 - Isi mengajar kekal tenang (120 hingga 135 perkataan seminit).
+
+## Demo mesti ENTRY betul-betul, berlapis (Asyraf 26 Dis 2026, 23:32)
+"Dia tak nampak wow sebab kau tak entry betul-betul. Jangan entry satu layer, sama je macam trader newbie. Letak 10 layer."
+- Tunjuk 10 x 0.1 masuk satu-satu dalam zone: butang SELL/BUY menyala, kaunter "x 1" sampai "x 10 LAYER", garisan entry, senarai position macam MT5. Mula dari hook (saat 0 hingga 1.1) dan ulang selepas langkah 3. Enjin: `V['lapis']` dalam `engine/mt5/eng.py`.
+- WAJIB: label "DEMO TRADE", garisan SL kelihatan, satu ayat "risk dah kira siap-siap". Chart simulasi: JANGAN tunjuk angka untung USD/RM, jangan sebut "full margin", jangan suruh penonton ikut saiz lot.

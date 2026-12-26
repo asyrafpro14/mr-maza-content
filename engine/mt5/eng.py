@@ -59,6 +59,31 @@ def cta(d,t,tm):
 def caption(d,t,CAP,hots,low,cy=None):
     c=[q for q in CAP if q[0]<=t][-1];hot=any(h in c[1] for h in hots)
     z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
+def lapis_aktif(V,T):
+    """V['lapis']: entry berlapis gaya demo. dict(a,b=mula/habis tekan, z=tamat, dir, h=[harga], sl, k=candle entry)."""
+    for l in V.get('lapis',()):
+        if l['a']<=T<l['z']:
+            q=len(l['h']);return l,min(q,1+int((T-l['a'])/max(.01,l['b']-l['a'])*(q-1)+1e-6))
+    return None,0
+def lapis_chart(d,T,l,n,X,Y):
+    jual=l['dir']=='SELL';y=Y(l['sl']);dash(d,0,XR,y,RD,3,14,7);g=-21 if jual else 21
+    d.rectangle([4,y+g-17,176,y+g+17],fill=(255,255,255,230));tx(d,12,y+g,f"SL {l['sl']:.2f}",F(27,1),RD)
+    for j,h in enumerate(l['h'][:n]):
+        y=Y(h);baru=T<l['a']+(l['b']-l['a'])*j/(len(l['h'])-1)+.1;d.line([0,y,XR,y],fill=(*GN,255 if baru else 190),width=5 if baru else 2)
+        q=X(l['k'])+14+j*15;r=9 if baru else 6;d.ellipse([q-r,y-r,q+r,y+r],fill=GN,outline=(255,255,255),width=2)
+def lapis_atas(d,T,l,n):
+    # butang SELL/BUY menyala setiap kali tekan, dan kaunter besar
+    q=len(l['h']);f=(T-l['a'])/max(.01,l['b']-l['a'])*(q-1)%1;jual=l['dir']=='SELL';c=RD if jual else (40,110,235)
+    if T<l['b']+1.1:
+        k=1.16-.16*min(1,f/.5) if T<l['b'] else 1;t=f"{l['dir']} 0.1   x {n} LAYER";z=int(62*k);w=F(z,1).getlength(t)/2+30
+        d.rounded_rectangle([540-w,338-52*k,540+w,338+52*k],18,fill=c);tx(d,540,338,t,F(z,1),(255,255,255),'mm');return True
+def lapis_senarai(d,l,n,px,py):
+    # senarai position macam tab Trade MT5: harga masuk -> harga sekarang, tiada angka untung
+    d.rounded_rectangle([20,py,1000,1150],14,fill=(255,255,255,250),outline=BK,width=4);d.rounded_rectangle([20,py,1000,py+42],14,fill=BK)
+    tx(d,40,py+21,"DEMO TRADE",F(27,1),GD);tx(d,980,py+21,f"{n} x 0.1 = {n/10:.2f} LOT",F(27,1),(255,255,255),'rm')
+    b=(1150-py-50)/5
+    for j,h in enumerate(l['h'][:n]):
+        x=40+(j//5)*488;y=py+46+b*(j%5+.5);tx(d,x,y,f"{l['dir'].lower()} 0.1",F(27,1),RD if l['dir']=='SELL' else (40,110,235));tx(d,x+135,y,f"{h:.2f}  \u2192  {px:.2f}",F(27),BK)
 def hookcard(d,T,L,t2):
     """Hook 3 saat: L=(baris kecil, baris BESAR, nota). Penuh dari frame pertama; 'TONTON SAMPAI HABIS' masuk saat t2."""
     def fit(q,z):
@@ -132,7 +157,11 @@ def frame(t,V):
         if pr>=o['p1']:
             a=(X(int(o['p0'])),Y(en));b=(X(int(o['p1'])),Y(ex));d.line([a,b],fill=c,width=3);d.ellipse([b[0]-9,b[1]-9,b[0]+9,b[1]+9],fill=(255,255,255),outline=c,width=4)
             if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],o.get('lab') or ("TP  +50 pips" if win else "SL  -25 pips"),32 if win else 29,c,(255,255,255),pad=12)
-    ui.FOOT=V.get('foot',FOOT0);V['over'](x);bottom(d,px,ask)
+    ui.FOOT=V.get('foot',FOOT0);V['over'](x);lp,ln=lapis_aktif(V,T)
+    if lp:lapis_chart(d,T,lp,ln,X,Y)
+    bottom(d,px,ask)
+    if lp and T<lp['b']+.12:
+        f_=(T-lp['a'])/max(.01,lp['b']-lp['a'])*(len(lp['h'])-1)%1;j_=lp['dir']=='SELL';d.rectangle([0,1456,325,1552] if j_ else [755,1456,W,1552],fill=(*(RD if j_ else (40,110,235)),int(190*(1-f_))))
     z=1
     th=T if 'tmap' in V else t
     for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],th))
@@ -147,8 +176,15 @@ def frame(t,V):
                 g=1.5-.5*min(1,(U-a_)/.18);x_,y_=X(k_),Y(v_);R_=27*g;d.ellipse([x_-R_,y_-R_,x_+R_,y_+R_],fill=c_,outline=(255,255,255),width=3);tx(d,x_,y_,q_,F(int(36*g),1),(255,255,255),'mm')
         g=[q for q in si['hd'] if q[0]<=U][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
         g=[q for q in si['kad'] if q[0]<=U][-1];hookcard(d,U-g[0],g[1],());return im
+    kira=lapis_atas(d,T,lp,ln) if lp else None
     if hk:hookcard(d,T,hk[1],hk[2]);return im
-    if t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
+    sl=V.get('sela');sl=sl if sl and sl['a']<=T<sl['b'] else None
+    if lp and not low:lapis_senarai(d,lp,ln,px,V.get('py',930))
+    if kira:pass
+    elif sl:g=[q for q in sl['hd'] if q[0]<=T-sl['a']][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
+    elif t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:
         g=[q for q in V['HD'] if q[0]<=t][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
-    caption(d,t,V['CAP'],V['hot'],low,V.get('cy'));return im
+    if sl:caption(d,T-sl['a'],sl['cap'],V['hot'],low,V.get('cy'))
+    else:caption(d,t,V['CAP'],V['hot'],low,V.get('cy'))
+    return im
