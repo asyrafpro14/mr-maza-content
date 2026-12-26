@@ -248,3 +248,8 @@
 
 ## 2026-12-27 (00:05)
 - Demo entry mesti nampak macam MT5 sebenar (split chart + jadual Trade), ikut rakaman Asyraf. Butiran di strategi/bahasa-skrip.md.
+
+## 2026-12-27 (00:17)
+- 3 video ads (sharp entry, 100 pips, rahsia no 3) = untuk FB ads kempen Januari. Versi tanpa klip CTA dibenarkan naik TikTok (slug mr-maza-mt5-sharp-entry-rss, -100-pips-srr, -rahsia-no3-wtt). Instagram belum diarahkan: jangan post.
+- Gaya entry MT5 sebenar LULUS ("Baru betul bro"). Rizal dan Danish: semua video mt5 baru ikut gaya ads2.py dan strategi/bahasa-skrip.md (Maza, bukan aku; hook hype; rentak tenang; sebut SRR/RSS; entry berlapis dengan label SIMULASI). BANYAKKAN konten dan variasikan hook serta topik, jangan ulang 3 video ni.
+- 5 video batch mt5-1 lama jalan macam biasa.

@@ -11,6 +11,9 @@ def siap(V,i,dur,dir,h0,sl,k,tengah=None):
     V['sela']=dict(a=c,b=c+N,hd=[(0,"TAPI BUKAN SEKETUL",BKB),(5.3,"KIRA RISK DULU, BARU LAYER",RD)],cap=[(0,"Tapi MAZA"),(1.18,"tak masuk seketul"),(2.7,"MAZA masuk 10 LAYER!"),(5.4,"Risk dah kira siap-siap")])
     V['hits']=[((1.88,1.66,1.65)[i],2)];V['tmap']=M;V['dur']=dur+N
     V['clicks']=[V['hook'][2][0]]+[T(q) for q in V['clicks']]+[q['a']+.02+(q['b']-q['a'])*j/9 for q in V['lapis'] for j in range(10)]
+    if os.environ.get('MT5_ORGANIK'):   # versi post biasa: tiada klip CTA, header akhir ajak link di bio
+        V['HD']=V['HD'][:-1]+[(V['HD'][-1][0],"LINK DI BIO: 7 EBOOK + 7 E-VIDEO",(200,95,0))];V['foot']=__import__('ui').FOOT;V['name']+='_organik'
+        if V.get('klip'):V['hook']=(V['hook'][0],V['hook'][1][:2]+('',),V['hook'][2])
     V['dings']=[T(q) for q in V['dings']]+[V['sisip']['a']+q[0] for q in V['sisip']['kad'][1:]];return V
 BKB=(15,15,15)
 COM=dict(cy=1200,py=930,pad=8.4,top=6.4,tm0=915,cta=(999,),hits=[],symn="Gold Spot (simulasi)",disc="SIMULASI. Tak semua setup jadi. Trading berisiko.",foot="Pendidikan sahaja, bukan nasihat kewangan   |   @asyrafmazaofficial")
@@ -41,14 +44,14 @@ def sharp():
         if x.on(15.7,22.2):x.txt(z-1,3659.6,"PUNCA",36,G2,'rm')
         if x.on(20.9,23.6):x.rect(y,en,3660.0,3657.6,RED)
         if x.on(20.9,22.2):x.txt(y+.5,3660.6,"ENGULFING MERAH",30,RD,'mm',-34)
-    V=dict(COM,topb=6.0,name='sharp',au=0,hook=(6.0,('NAK TAHU RAHSIA MAZA DAPATKAN','SHARP ENTRY GOLD?','Setup RSS'),(3.70,4.16,4.70)),dur=0,C=C,under=under,over=over,tsave=27.58,
+    import glob
+    V=dict(COM,topb=6.0,klip=sorted(glob.glob('/tmp/real/k/*.jpg')),name='sharp',au=0,hook=(6.0,('NAK TAHU RAHSIA MAZA DAPATKAN','SHARP ENTRY GOLD?','Setup RSS'),(3.70,4.16,4.70)),dur=0,C=C,under=under,over=over,tsave=27.58,
      P=[(0,en+.3),(.55,en+.97),(2.5,E),(3.0,E),(3.35,en+.3),(4.2,en+.98),(6.3,en+1.1),(8.6,E),(11.6,E),(12.05,z+1),(13.2,z+1.2),(14.3,e+.95),(18.4,e+1.6),(20.3,y+.6),(21.6,en+.98),(23.6,en+1.05),(26.9,E),(99,E)],
      pos=[],
      HD=[(0,"NAK SHARP ENTRY DEKAT GOLD?",G2),(3.8,"SL NIPIS. DIA JALAN.",BKB),(9.0,"BUKAN TUAH. ADA 3 BENDA",BKB),(12.14,"1. PECAH 2 SUPPORT",PU),(14.7,"2. CARI PUNCA",G2),(17.86,"3. TUNGGU DIA BALIK",G2),(23.7,"SHARP ENTRY SETUP RSS",BKB),(27.58,"SAVE SETUP RSS NI",BKB),(28.5,"NAK MAZA AJAR STEP BY STEP?",(200,95,0))],
      steps=[("Market pecah 2 support",27.58),("Cari punca",27.75),("Tunggu balik + engulfing merah",27.95)],
      CAP=[(0,"Nak tahu macam mana"),(1.16,"nak dapat SHARP ENTRY"),(2.14,"dekat GOLD?"),(2.94,"Tengok ni"),(3.8,"Masuk kat sini"),(4.96,"SL nipis je"),(6.34,"Pastu tengok dia jalan"),(7.9,"Cantik kan?"),(9.0,"Bukan tuah tau"),(10.18,"Ada 3 benda je"),(11.28,"yang MAZA tunggu"),(12.14,"1. Market terus pecah"),(13.94,"2 support"),(14.7,"2. MAZA cari PUNCA"),(16.28,"Candle mana yang start jatuh"),(17.86,"3. MAZA tunggu dia"),(19.36,"naik balik kat situ"),(20.42,"keluar engulfing merah"),(21.82,"Ha, situ"),(22.72,"baru MAZA layan"),(23.72,"Tu la SHARP ENTRY"),(24.9,"Kau tak kejar market"),(26.02,"Market yang datang kat kau"),(27.58,"Save dulu yang ni"),(28.5,"Nak MAZA ajar kau"),(29.38,"step by step, LIVE?"),(30.86,"Meh")],
      hot=("MAZA","LAYER","SHARP","GOLD","PUNCA","Save","LIVE","datang"),clicks=[4.2,13.7,14.0,22.2,27.58],dings=[15.7,23.72])
-    import glob;V['klip']=sorted(glob.glob('/tmp/real/k/*.jpg'))
     V['EM']=(ema(C,14,-1.8),ema(C,40,-3));
     V['sisip']=dict(a=17.2,b=24.6,beku=11.0,hd=[(0,"SETUP MAZA",BKB),(2.3,"NAMA DIA: RSS",RD)],
      kad=[(0,("NI SETUP","MAZA","")),(2.3,("SETUP MAZA","R S S","")),(3.65,("SETUP MAZA","R S S","Resistance pecah > Support > Support"))],
