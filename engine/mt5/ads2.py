@@ -1,6 +1,11 @@
 """Ads webinar versi DESIRE (arahan Asyraf 26 Dis 2026): jual apa yang trader NAK (sharp entry, setup 100 pips), bukan masalah.
 Chart + suara di sini, lepas tu gabung.sh sambung klip CTA muka Asyraf."""
 from eng import *
+import json,os
+MASA=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'masa_ads2.json')))
+def siap(V,i,dur,lama=()):
+    # tukar SFX dan had masa ke rentak suara baru
+    M=MASA[i];V['tmap']=M;V['dur']=dur;V['clicks']=[V['hook'][2][0]]+[ke_baru(M,q) for q in V['clicks']];V['dings']=[ke_baru(M,q) for q in V['dings']];return V
 BKB=(15,15,15)
 COM=dict(cy=1200,py=930,pad=8.4,top=6.4,tm0=915,cta=(999,),hits=[],disc="Chart contoh. Tak semua setup jadi. Trading berisiko.",foot="Pendidikan sahaja, bukan nasihat kewangan   |   @asyrafmazaofficial")
 def bar(x,k,a,b,c,q,z=30):
@@ -30,14 +35,14 @@ def sharp():
         if x.on(15.7,22.2):x.txt(z-1,3659.6,"PUNCA",36,G2,'rm')
         if x.on(20.9,23.6):x.rect(y,en,3660.0,3657.6,RED)
         if x.on(20.9,22.2):x.txt(y+.5,3660.6,"ENGULFING MERAH",30,RD,'mm',-34)
-    V=dict(COM,name='sharp',au=0,map=(3.43,2.88),hook=(3.43,('NAK TAHU CARA DAPAT','SHARP ENTRY GOLD?',''),2.2),dur=31.9,C=C,under=under,over=over,tsave=27.58,
+    V=dict(COM,name='sharp',au=0,hook=(5.25,('NAK TAHU RAHSIA MAZA DAPATKAN','SHARP ENTRY GOLD?',''),(3.04,3.48,4.06)),dur=0,C=C,under=under,over=over,tsave=27.58,
      P=[(0,en+.97),(.35,en+1.1),(2.5,E),(3.0,E),(3.35,en+.3),(4.2,en+.98),(6.3,en+1.1),(8.6,E),(11.6,E),(12.05,z+1),(13.2,z+1.2),(14.3,e+.95),(18.4,e+1.6),(20.3,y+.6),(21.6,en+.98),(23.6,en+1.05),(26.9,E),(99,E)],
      pos=[dict(dir='SELL',en=3657.9,sl=3660.9,tp=None,win=0,nopl=1,p0=p0,p1=999,k=en,ay=3660.4,lx=0,ly=0)],
      HD=[(0,"NAK SHARP ENTRY DEKAT GOLD?",G2),(3.8,"SL NIPIS. DIA JALAN.",BKB),(9.0,"BUKAN TUAH. ADA 3 BENDA",BKB),(12.14,"1. PECAH 2 SUPPORT",PU),(14.7,"2. CARI PUNCA",G2),(17.86,"3. TUNGGU DIA BALIK",G2),(23.7,"NI BARU SHARP ENTRY",BKB),(27.58,"SAVE. SHARE KAT MEMBER",BKB),(28.5,"NAK AKU AJAR STEP BY STEP?",(200,95,0))],
      steps=[("Market pecah 2 support",27.58),("Cari punca",27.75),("Tunggu balik + engulfing merah",27.95)],
      CAP=[(0,"Nak tahu macam mana"),(1.16,"nak dapat SHARP ENTRY"),(2.14,"dekat GOLD?"),(2.94,"Tengok ni"),(3.8,"Masuk kat sini"),(4.96,"SL nipis je"),(6.34,"Pastu tengok dia jalan"),(7.9,"Cantik kan?"),(9.0,"Bukan tuah tau"),(10.18,"Ada 3 benda je"),(11.28,"yang aku tunggu"),(12.14,"1. Market terus pecah"),(13.94,"2 support"),(14.7,"2. Aku cari PUNCA"),(16.28,"Candle mana yang start jatuh"),(17.86,"3. Aku tunggu dia"),(19.36,"naik balik kat situ"),(20.42,"keluar engulfing merah"),(21.82,"Ha, situ"),(22.72,"baru aku layan"),(23.72,"Tu la SHARP ENTRY"),(24.9,"Kau tak kejar market"),(26.02,"Market yang datang kat kau"),(27.58,"Save dulu yang ni"),(28.5,"Nak aku ajar kau"),(29.38,"step by step, LIVE?"),(30.86,"Meh")],
-     hot=("SHARP","GOLD","PUNCA","Save","LIVE","datang"),clicks=[2.2]+[q+.55 for q in(4.2,13.7,14.0,22.2,27.58)],dings=[16.25,24.27])
-    V['EM']=(ema(C,14,-1.8),ema(C,40,-3));return V
+     hot=("SHARP","GOLD","PUNCA","Save","LIVE","datang"),clicks=[4.2,13.7,14.0,22.2,27.58],dings=[15.7,23.72])
+    V['EM']=(ema(C,14,-1.8),ema(C,40,-3));return siap(V,0,41.0)
 def lilin():
     g=Gen(8);S0,R1,R2,TG=3635.8,3639.0,3640.8,3645.6
     g.leg(3640.2,4,3639.8,TG,a=3645.2,j=.4);g.C[0][1]=TG
@@ -67,13 +72,13 @@ def seratus():
             u=min(1,(x.t-19.2)/2.2);v=ENT+(TG-ENT)*u;q=x.X(e+4);y0,y1=x.Y(ENT),x.Y(v);x.d.line([q,y0,q,y1+18],fill=BLU,width=9);x.d.polygon([(q-22,y1+22),(q+22,y1+22),(q,y1-8)],fill=BLU)
             if x.t>21.19:x.txt(e+5.2,3643.4,"JALAN KOSONG",34,BLU,'lm')
         if x.on(25.7,29.65):x.line(z,None,3632.7,RD);x.txt(z-1,3632.7,"SL BAWAH ZONE",28,RD,'rm')
-    V=dict({**COM,'py':970},name='seratus',au=1,map=(3.823,3.51),hook=(3.823,('INI RAHSIA MAZA CARI','100 PIPS DEKAT GOLD',''),2.69),dur=34.9,C=C,under=under,over=over,tsave=29.65,
+    V=dict({**COM,'py':970},name='seratus',au=1,hook=(5.42,('NAK TAHU RAHSIA MAZA CARI','100 PIPS DEKAT GOLD?',''),(3.12,3.58,4.18)),dur=0,C=C,under=under,over=over,tsave=29.65,
      P=[(0,y+.6),(.4,y+1),(2.6,E),(3.2,E),(3.55,y+.8),(6.2,y+1),(8.0,E),(10.4,E),(10.9,z+.9),(11.6,z+1),(13.6,e+.95),(22.7,e+1.6),(25.0,y+.7),(28.2,y+1),(29.6,E),(99,E)],
      pos=[],HD=[(0,"NAK CARI SETUP 100 PIPS DEKAT GOLD?",G2),(3.57,"ZONE NIPIS, JALAN JAUH",BKB),(8.29,"CHECK 3 BENDA NI DULU",BKB),(10.93,"1. PECAH 2 RESISTANCE",PU),(14.25,"2. ENGULFING FRESH",G2),(18.53,"3. JALAN KOSONG",BLU),(22.67,"TIGA-TIGA ADA? TUNGGU",G2),(27.53,"RISK KECIK, ROOM BESAR",BKB),(29.65,"SAVE. SHARE KAT MEMBER",BKB),(32.41,"NAK BELAJAR FULL SETUP?",(200,95,0))],
      steps=[("Biru pecah 2 resistance",29.65),("Engulfing fresh kat punca",29.85),("Jalan kosong sampai target",30.05)],
      CAP=[(0,"Nak tahu macam mana"),(1.25,"aku cari setup"),(1.99,"100 PIPS dekat GOLD?"),(3.57,"Tengok zone ni"),(4.55,"Nipis je kan?"),(5.81,"Tapi tengok dia boleh"),(7.01,"pergi sampai mana"),(8.29,"Yang macam ni"),(9.15,"aku check 3 benda dulu"),(10.93,"1. Candle biru"),(12.31,"terus pecah 2 resistance"),(14.25,"2. Kat punca dia"),(15.69,"ada ENGULFING yang fresh"),(17.23,"belum kena sentuh"),(18.53,"3. Dari zone tu"),(20.03,"sampai ke target"),(21.19,"jalan dia KOSONG"),(22.67,"Tiga-tiga ada"),(23.75,"baru aku tunggu"),(24.57,"dia turun balik"),(25.69,"SL letak bawah zone je"),(27.53,"Risk kecik"),(28.37,"room dia BESAR"),(29.65,"Save yang ni"),(30.41,"malam ni cuba cari"),(31.53,"kat chart kau"),(32.41,"Nak belajar full setup dia?"),(33.81,"Dengar ni")],
-     hot=("100 PIPS","ENGULFING","KOSONG","BESAR","Save"),clicks=[2.69]+[q+.313 for q in(12.75,13.1,25.69,29.65)],dings=[15.2,21.5])
-    V['EM']=(ema(C,14,1.8),ema(C,40,3));return V
+     hot=("100 PIPS","ENGULFING","KOSONG","BESAR","Save"),clicks=[12.75,13.1,25.69,29.65],dings=[14.9,21.19])
+    V['EM']=(ema(C,14,1.8),ema(C,40,3));return siap(V,1,41.65)
 def nombor3():
     # carta 1: gold serabut, tiada setup
     g=Gen(5);p=3652.0
@@ -87,7 +92,7 @@ def nombor3():
     V1=dict(COM,pad=9.5,C=G,under=u1,over=o1,tsave=99,pos=[],steps=[],P=[(3.8,n*.55),(8.2,n-6),(12,n-.001),(99,n-.001)],
      HD=[(0,"AKU TAK TRADE GOLD PUN",BKB),(6.5,"PELIK KAN?",(200,95,0)),(7.4,"MASA TU GOLD SERABUT",BKB),(10.9,"AKU TAK PAKSA",RD),(12.39,"AKU TRADE XRP. SITU ADA SETUP",G2)],
      CAP=[(0,"RAHSIA dia"),(4.93,"aku tak trade gold pun"),(6.51,"Pelik kan?"),(7.45,"Masa tu gold"),(8.39,"takde setup aku"),(9.63,"Serabut macam ni"),(10.95,"So aku TAK PAKSA"),(12.39,"Aku pergi trade XRP"),(13.97,"sebab kat situ"),(14.93,"ada SETUP")],hot=("RAHSIA","TAK PAKSA","SETUP"))
-    V1['EM']=(ema(G,14,.6),ema(G,40,1))
+    V1['tmap']=MASA[2];V1['EM']=(ema(G,14,.6),ema(G,40,1))
     # carta 2: setup yang ditunggu
     C,(S0,R1,R2,TG),(a,b,c,z,r1,e,y)=lilin();N=len(C);E=N-.001
     def under(x):
@@ -102,12 +107,12 @@ def nombor3():
         if x.on(24.1):x.txt(z-1,3634.3,"PUNCA",36,G2,'rm')
         if x.on(27.33):
             q=x.X(y);v=x.Y(3633.4);x.d.polygon([(q-16,v+24),(q+16,v+24),(q,v)],fill=G2);x.d.rectangle([q-5,v+24,q+5,v+46],fill=G2)
-    V=dict({**COM,'py':970},name='nombor3',au=2,dur=36.15,C=C,under=under,over=over,tsave=31.55,sym="CONTOH SETUP",symn="Bukan trade sebenar",selit=(3.8,15.87,V1),pos=[],
-     hook=(3.8,('RAHSIA MAZA DAPAT NO. 3','WORLD TRADING TOURNAMENT','Sarawak 2026'),2.69),
+    V=dict({**COM,'py':970},name='nombor3',au=2,dur=36.15,C=C,under=under,over=over,tsave=31.55,sym="CONTOH SETUP",symn="Bukan trade sebenar",selit=(6.05,ke_baru(MASA[2],15.87),V1),pos=[],
+     hook=(6.05,('RAHSIA MAZA DAPAT NO. 3','WORLD TRADING TOURNAMENT','Sarawak 2026'),(3.67,4.17,4.71)),
      P=[(0,y+.8),(3.4,E),(3.8,E),(15.8,c+.9),(18.0,c+2.2),(19.9,z+.95),(20.9,z+1),(23.1,e+.95),(24.6,e+1.6),(26.5,y+.6),(28.0,y+1),(30.6,E),(99,E)],
      HD=[(0,"SETUP APA? TENGOK NI",BKB),(17.53,"1. SUPPORT PECAH DULU",(200,95,0)),(20.81,"2. PECAH 2 RESISTANCE",PU),(24.15,"3. TUNGGU KAT PUNCA",G2),(28.89,"TAKDE 3 NI? DUDUK DIAM",RD),(31.55,"SAVE. SHARE KAT MEMBER",BKB),(32.45,"NAK AKU AJAR STEP BY STEP?",(200,95,0))],
      steps=[("Support pecah, buat low baru",31.55),("Biru pecah 2 resistance",31.75),("Tunggu dia balik kat punca",31.95)],
      CAP=[(0,"Setup apa?"),(16.71,"Tengok ni"),(17.53,"1. Support pecah dulu"),(19.55,"buat low baru"),(20.81,"2. Candle biru"),(22.13,"terus pecah 2 resistance"),(24.15,"3. Tunggu dia"),(25.45,"turun balik kat PUNCA"),(26.81,"Ha, situ"),(27.79,"baru aku layan"),(28.89,"Takde 3 benda ni?"),(30.09,"Aku DUDUK DIAM je"),(31.55,"Save yang ni"),(32.45,"Nak aku ajar kau"),(33.21,"cari setup ni"),(33.95,"step by step, LIVE?"),(35.71,"Meh")],
-     hot=("PUNCA","DUDUK","Save","LIVE"),clicks=[2.69,11.0,18.69,22.6,22.95,27.33,31.55],dings=[3.85,14.93,24.2])
-    V['EM']=(ema(C,14,1.8),ema(C,40,3));return V
+     hot=("PUNCA","DUDUK","Save","LIVE"),clicks=[11.0,18.69,22.6,22.95,27.33,31.55],dings=[3.85,14.93,24.2])
+    V['EM']=(ema(C,14,1.8),ema(C,40,3));return siap(V,2,42.4)
 ALL=[sharp,seratus,nombor3]

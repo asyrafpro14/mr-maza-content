@@ -233,3 +233,6 @@
 
 ## 2026-12-26 (22:58)
 - Hook semua video: bawah 3 saat, sharp, curiosity ("Nak tahu cara...", "Ini rahsia Maza...") + "Tonton sampai habis". Formula di strategi/bahasa-skrip.md.
+
+## 2026-12-26 (23:08)
+- Suara semua video: JANGAN laju, hook pun sama. Vibe Asyraf tengah mengajar, natural. Tiada atempo lebih 1.0. Hook guna ayat penuh "Tonton video ni sampai habis". Butiran di strategi/bahasa-skrip.md.

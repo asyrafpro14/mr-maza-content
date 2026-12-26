@@ -78,7 +78,14 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 
 ## Formula hook 3 saat (Asyraf 26 Dis 2026, 22:58), WAJIB semua video
 "Hook mestilah dalam 3 saat, tak boleh melalut, kena sharp, kena ada curiosity."
-- Formula: [Nak tahu cara / Ini rahsia Maza] + [apa yang trader NAK] + "Tonton sampai habis". Ayat curiosity habis bawah 3 saat; terus masuk isi lepas tu.
+- Formula: [Nak tahu cara / Ini rahsia Maza] + [apa yang trader NAK] + "Tonton video ni sampai habis" (ayat penuh ni, ada rentak). Ayat curiosity habis sekitar 3 saat; terus masuk isi lepas tu.
 - Contoh: "Nak tahu cara dapat sharp entry dekat gold? Tonton sampai habis." / "Ini rahsia Maza cari 100 pips dekat gold." / "Nak tahu rahsia Maza dapat nombor 3 World Trading Tournament?"
-- Skrin: `V['hook']` dalam `engine/mt5/eng.py` (kad besar, penuh dari frame pertama). Suara hook dijana berasingan dan dilajukan (atempo 1.2 hingga 1.25).
+- Skrin: `V['hook']` dalam `engine/mt5/eng.py` (kad besar, penuh dari frame pertama). Suara hook dijana berasingan dan TIDAK dilajukan.
 - Rahsia mesti betul-betul dijawab dalam video, dan fakta mesti benar. Jangan janji untung.
+
+## Rentak suara: vibe Asyraf tengah mengajar (26 Dis 2026, 23:08), WAJIB
+"Jangan terlalu laju. Aku nak orang tahu ini aura Asyraf Mazhar tengah mengajar. Nanti orang ingat suara AI."
+- JANGAN guna atempo lebih 1.0 untuk hook atau isi (mengatasi atempo 1.06 hingga 1.1 dalam sandbox_suara.sh). Isi mengajar 0.93 hingga 1.0, lebih kurang 120 hingga 135 perkataan seminit.
+- Tag eleven_v4: hook `[natural, curious, talking to a friend, relaxed pace]`; isi `[calm, relaxed, teaching a friend, unhurried]`; langkah `[explaining slowly and clearly]` dengan "Satu..." "Dua..." supaya ada nafas.
+- Contoh hook dari Asyraf sendiri: "Nak tahu rahsia Maza dapatkan sharp entry dekat gold? Tonton video ni sampai habis."
+- Tukar rentak pada skrip sama: `engine/mt5/padan_masa.py` padankan masa chart dan kapsyen automatik.

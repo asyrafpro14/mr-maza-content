@@ -2,6 +2,7 @@ import random
 import m
 from m import *
 import ui
+from padan_masa import ke_lama,ke_baru
 from ui import toolbar,bottom
 FOOT0=ui.FOOT
 RD=(215,30,20);G2=(20,140,70);PU=(120,40,160);OR=(200,95,0)
@@ -67,13 +68,15 @@ def hookcard(d,T,L,t2):
     d.rounded_rectangle([40,984,1040,984+h],24,fill=(10,12,18),outline=GD,width=6)
     tx(d,540,1036,a,fit(a,56),(255,255,255),'mm');tx(d,540,1120,b,fit(b,int(96*k)),GD,'mm')
     if n:tx(d,540,1179,n,fit(n,28),(170,175,185),'mm')
-    if T>=t2:
-        g=1.12-.12*min(1,(T-t2)/.15);d.rounded_rectangle([540-330*g,1236-34*g,540+330*g,1236+34*g],16,fill=RD);tx(d,540,1236,"TONTON SAMPAI HABIS",F(int(44*g),1),(255,255,255),'mm')
+    q=[x for a_,x in zip(t2,("TONTON","TONTON VIDEO NI","TONTON VIDEO NI SAMPAI HABIS")) if T>=a_]
+    if q:
+        l=[a_ for a_ in t2 if T>=a_][-1];g=1.1-.1*min(1,(T-l)/.15);w=F(int(44*g),1).getlength(q[-1])/2+36
+        d.rounded_rectangle([540-w,1236-34*g,540+w,1236+34*g],16,fill=RD);tx(d,540,1236,q[-1],F(int(44*g),1),(255,255,255),'mm')
 def frame(t,V):
-    # V['selit']=(a,b,V1): guna carta V1 antara saat a dan b. V['map']=(baru,lama): panjang hook baru lawan masa asal. V['hook']=(tamat,L,t2)
+    # V['selit']=(a,b,V1): guna carta V1 antara saat a dan b. V['tmap']: masa suara baru -> masa skrip asal (padan_masa.py). V['hook']=(tamat,L,t2)
     if 'selit' in V and V['selit'][0]<=t<V['selit'][1]:V=V['selit'][2]
     T=t
-    if 'map' in V:a_,b_=V['map'];t=t*b_/a_ if t<a_ else t-a_+b_
+    if 'tmap' in V:t=ke_lama(V['tmap'],t)
     hk=V.get('hook') if T<V.get('hook',(0,))[0] else None
     C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+V.get('top',4.6));sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
