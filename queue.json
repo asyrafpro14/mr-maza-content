@@ -800,10 +800,16 @@
    "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
-   "tiktok_dihantar": false,
+   "tiktok_dihantar": true,
    "batch": "batch-4",
    "ai_label": false,
-   "nota": "v61, seeding Disember. Tiada CTA jualan."
+   "nota": "v61, seeding Disember. Tiada CTA jualan.",
+   "tiktok_posted_at": "2026-12-26T15:56+08:00",
+   "tiktok_status": "metricool",
+   "tiktok_dihantar_at": "2026-12-26T15:50+08:00",
+   "tiktok_caption": "Level kau tak pernah ngam? Mungkin sebab kau tanda guna Heikin Ashi.\n\nHeikin Ashi ialah candle purata, bukan harga sebenar. Open dan close dia dikira semula, jadi level yang kau tanda lari dari harga betul. Guna dia untuk baca arah trend, tanda level guna candle biasa.\n\nSave dulu, esok buka chart semak level kau. Share kat kawan yang tanda support guna Heikin Ashi.\n\nNak belajar lebih detail? Klik link di bio, claim 7 ebook + 7 e-video percuma.\n\nPendidikan sahaja, bukan nasihat kewangan.\n\n#xauusd #tradermalaysia #tradelikemaza #mrmaza #heikinashi #indicator",
+   "tiktok_title": "Heikin Ashi: kenapa level kau tak pernah ngam",
+   "metricool_id": 486461213
   },
   {
    "slug": "mr-maza-supertrend",
