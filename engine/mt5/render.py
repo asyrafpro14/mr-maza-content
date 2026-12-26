@@ -44,5 +44,5 @@ if __name__=='__main__':
         with Pool(os.cpu_count(),maxtasksperchild=1) as p:assert not any(p.map(enc,jobs,chunksize=1))
         for v in pick:
             V=ALL[v]();d=V['dur'];o=sum(D[:V['au']]);open(f'{OUT}/l.txt','w').write(f"file 'r{v}_0.mp4'\nfile 'r{v}_1.mp4'\n")
-            fx(f'{OUT}/fx.wav',d,V['clicks'],V['dings'],V['hits']);nm=f"{OUT}/{V['name']}.mp4"
+            fx(f'{OUT}/fx.wav',d,V['clicks'],V['dings'],[(q,0 if w==2 else w) for q,w in V['hits']]);nm=f"{OUT}/{V['name']}.mp4"
             subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-i',f'{OUT}/l.txt','-i',vo,'-i',f'{OUT}/fx.wav','-filter_complex',f"[1:a]atrim={o}:{o+d},asetpts=PTS-STARTPTS,aresample=44100,apad[v];[v][2:a]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.89[a]",'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','160k','-ac','2','-t',str(d),'-movflags','+faststart',nm],check=True);print(nm,os.path.getsize(nm))

@@ -134,11 +134,12 @@ def frame(t,V):
             if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],o.get('lab') or ("TP  +50 pips" if win else "SL  -25 pips"),32 if win else 29,c,(255,255,255),pad=12)
     ui.FOOT=V.get('foot',FOOT0);V['over'](x);bottom(d,px,ask)
     z=1
-    for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],t))
+    th=T if 'tmap' in V else t
+    for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],th))
     if z>1.002:
         w,h=W/z,H/z;y0=(H-h)*.35;im=im.resize((W,H),Image.BICUBIC,box=(W-w,y0,W,y0+h));d=ImageDraw.Draw(im,'RGBA')
     for q,win in V['hits']:
-        if q<=t<q+.3:d.rectangle([0,0,W,H],fill=(*((30,190,90) if win else (235,30,30)),int(100*(1-(t-q)/.3))))
+        if q<=th<q+.3:d.rectangle([0,0,W,H],fill=(*(GD if win==2 else (30,190,90) if win else (235,30,30)),int(110*(1-(th-q)/.3))))
     if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
     if si:
         for a_,k_,v_,q_,c_ in si['huruf']:

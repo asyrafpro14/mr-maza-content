@@ -96,3 +96,12 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 - Chart mesti betul: pecahan pertama (R untuk RSS, S untuk SRR) mesti nampak. Jangan panggil RSS kalau cuma pecah 2 support.
 - Tajuk hujung: "SAVE SETUP RSS NI" / "SAVE SETUP SRR NI". Skrin: `V['sisip']` dalam `engine/mt5/eng.py`, contoh dalam `ads2.py`. Teks ElevenLabs tulis "R S S" dan "S R R".
 - Rentak dan hook versi ini diluluskan Asyraf ("dah perfect dah"). Jadikan rujukan.
+
+## Kata ganti: "Maza", BUKAN "aku" (Asyraf 26 Dis 2026, 23:22), WAJIB semua video
+"Aku tak nak kau bahasakan diri aku tu aku. Bahasakan Maza, lebih professional, dan bila diulang banyak kali jadi branding."
+- Suara, kapsyen skrin dan caption: "Maza cari punca", "baru Maza layan", "Nak Maza ajar kau?". Penonton kekal "kau". Ini mengatasi peraturan lama "suara Mr Maza (aku/kau)" dan contoh "aku" di atas.
+- Kapsyen yang ada nama MAZA keluar warna emas (masukkan "MAZA" dalam `hot`).
+
+## Hook: hype, bukan laju (23:23)
+- Tag: `[hyped, high energy, excited, strong voice, natural pace]` + kata kunci HURUF BESAR + "?!". Jangan atempo. Hentaman visual dan bunyi pada kata kunci: `V['hits']=[(saat,2)]`.
+- Isi mengajar kekal tenang (120 hingga 135 perkataan seminit).

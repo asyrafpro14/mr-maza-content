@@ -11,7 +11,7 @@ Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Lik
 - `engine/lama/`: rujukan video terdahulu (Bollinger, SNR, Livermore, Fibo).
 
 ## Peraturan kandungan (wajib)
-- Bahasa Melayu santai, suara Mr Maza (aku/kau). Tiada em dash.
+- Bahasa Melayu santai, suara Mr Maza. Bahasakan diri "Maza", bukan "aku"; penonton "kau" (arahan 26 Dis 2026). Tiada em dash.
 - Hook 3 saat pertama: curiosity + catchy + masalah + desire. Mula dari SAKIT trader (blow akaun, kena SL, rasa nak berhenti), bukan sejarah kering.
 - Mesti ada nilai yang orang nak SAVE (langkah, cheat sheet). Fokus teknikal & indicator.
 - Fakta legenda/indicator mesti disemak dengan WebSearch sebelum skrip.

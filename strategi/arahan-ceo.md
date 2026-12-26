@@ -239,3 +239,6 @@
 
 ## 2026-12-26 (23:14)
 - Rentak dan hook ads versi mengajar LULUS ("dah perfect dah"). Semua video yang guna setup ni WAJIB sebut dan tunjuk nama SRR / RSS sebagai jenama Maza. Butiran di strategi/bahasa-skrip.md.
+
+## 2026-12-26 (23:22)
+- Semua video: Asyraf bahasakan diri "Maza", BUKAN "aku" (suara, skrin, caption). Mengatasi CLAUDE.md. Hook mesti ada energy hype tapi tidak dilajukan. Butiran di strategi/bahasa-skrip.md.
