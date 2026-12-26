@@ -1,7 +1,9 @@
 import random
 import m
 from m import *
+import ui
 from ui import toolbar,bottom
+FOOT0=ui.FOOT
 RD=(215,30,20);G2=(20,140,70);PU=(120,40,160);OR=(200,95,0)
 class Gen:
     def __init__(s,seed):s.C=[];s.r=random.Random(seed);s.p=None
@@ -37,10 +39,10 @@ class Ctx:
     def circ(s,k,v,c,r=24):x,y=s.X(k),s.Y(v);s.d.ellipse([x-r,y-r,x+r,y+r],outline=c,width=5)
     def rect(s,k0,k1,a,b,c):s.d.rounded_rectangle([s.X(k0)-12,s.Y(max(a,b))-8,s.X(k1)+12,s.Y(min(a,b))+8],8,outline=c,width=5)
     def tag(s,k,v,q,c,z=26,dx=0,dy=0):box(s.d,s.X(k)+dx,s.Y(v)+dy,q,z,c,(255,255,255),pad=10)
-def panel(d,t,steps):
-    d.rounded_rectangle([24,1046,790,1226],14,fill=(255,255,255,248),outline=BK,width=4)
+def panel(d,t,steps,py=1046):
+    d.rounded_rectangle([24,py,790,py+180],14,fill=(255,255,255,248),outline=BK,width=4)
     for j,(s,t0) in enumerate(steps):
-        y=1080+j*56;on=t>=t0
+        y=py+34+j*56;on=t>=t0
         d.ellipse([42,y-22,86,y+22],fill=G2 if on else (215,215,215));tx(d,64,y,str(j+1),F(32,1),(255,255,255),'mm')
         if on:tx(d,104,y,s,F(36,1),BK)
 def cta(d,t,tm):
@@ -53,11 +55,11 @@ def cta(d,t,tm):
             k=1.18-.18*min(1,(t-t0)/.15);cx=x+w/2
             d.rounded_rectangle([cx-w/2*k,338-38*k,cx+w/2*k,338+38*k],16,fill=c);tx(d,cx,338,s,F(int(44*k),1),(255,255,255),'mm')
         x+=w+16
-def caption(d,t,CAP,hots,low):
+def caption(d,t,CAP,hots,low,cy=None):
     c=[q for q in CAP if q[0]<=t][-1];hot=any(h in c[1] for h in hots)
-    z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,1290 if low else 1262,c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
+    z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
 def frame(t,V):
-    C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-5.7;HI=max(LO+19.8,max(c[1] for c in C)+4.6);sp=V.get('sp',18.1)
+    C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+4.6);sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
     Y=lambda v:YB-(v-LO)/(HI-LO)*(YB-YT)
     im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im,'RGBA')
@@ -90,13 +92,13 @@ def frame(t,V):
     d.rectangle([XR+5,Y(px)-17,1078,Y(px)+17],fill=(62,98,150));tx(d,XR+13,Y(px),f"{px:.2f}",F(27),(255,255,255))
     d.text((10,184),"XAUUSD",font=F(28,1),fill=BK);q=10+F(28,1).getlength("XAUUSD")+10
     d.polygon([(q,195),(q+14,195),(q+7,207)],fill=BK);d.text((q+24,184)," M5, "+" ".join(f"{z:.2f}" for z in cc),font=F(28),fill=BK)
-    d.text((10,219),"Gold Spot",font=F(28),fill=BK);d.text((10,254),"Chart contoh (simulasi), untuk pendidikan",font=F(23),fill=(120,120,120))
+    d.text((10,219),"Gold Spot",font=F(28),fill=BK);d.text((10,254),V.get("disc","Chart contoh (simulasi), untuk pendidikan"),font=F(23),fill=(120,120,120))
     hide=any(a<=t<b for a,b in V.get('hide',()))
     for o in V['pos']:
         if hide or pr<o['p0']:continue
         s=o['dir'];en=o['en'];win=o['win'];c=G2 if win else RD;ex=o['tp'] if win else o['sl']
         if pr<o['p1']:
-            pl=(en-px)*10*(1 if s=='SELL' else -1);dash(d,0,XR,Y(en),GN,3,14,7);q=f"{s} 0.1   {pl:+.2f}";w=F(27,1).getlength(q)
+            pl=(en-px)*10*(1 if s=='SELL' else -1);dash(d,0,XR,Y(en),GN,3,14,7);q=s if o.get('nopl') else f"{s} 0.1   {pl:+.2f}";w=F(27,1).getlength(q)
             dy=21 if s=='SELL' else -21
             d.rectangle([4,Y(en)+dy-17,w+20,Y(en)+dy+17],fill=(255,255,255,230));tx(d,12,Y(en)+dy,q,F(27,1),GN if pl>=0 else RD)
             for v,n,cl in((o['sl'],"SL",RD),(o.get('tp'),"TP",G2)):
@@ -107,16 +109,16 @@ def frame(t,V):
         d.polygon([(q-12,y-16*g),(q+12,y-16*g),(q,y)],fill=c);ys=sorted((y-32*g,y-15*g));d.rectangle([q-4,ys[0],q+4,ys[1]],fill=c)
         if pr>=o['p1']:
             a=(X(int(o['p0'])),Y(en));b=(X(int(o['p1'])),Y(ex));d.line([a,b],fill=c,width=3);d.ellipse([b[0]-9,b[1]-9,b[0]+9,b[1]+9],fill=(255,255,255),outline=c,width=4)
-            if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],"TP  +50 pips" if win else "SL  -25 pips",32 if win else 29,c,(255,255,255),pad=12)
-    V['over'](x);bottom(d,px,ask)
+            if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],o.get('lab') or ("TP  +50 pips" if win else "SL  -25 pips"),32 if win else 29,c,(255,255,255),pad=12)
+    ui.FOOT=V.get('foot',FOOT0);V['over'](x);bottom(d,px,ask)
     z=1
     for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],t))
     if z>1.002:
         w,h=W/z,H/z;y0=(H-h)*.35;im=im.resize((W,H),Image.BICUBIC,box=(W-w,y0,W,y0+h));d=ImageDraw.Draw(im,'RGBA')
     for q,win in V['hits']:
         if q<=t<q+.3:d.rectangle([0,0,W,H],fill=(*((30,190,90) if win else (235,30,30)),int(100*(1-(t-q)/.3))))
-    if low:panel(d,t,V['steps'])
-    if t>=V['cta'][0]:cta(d,t,V['cta'])
+    if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
+    if t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:
         g=[q for q in V['HD'] if q[0]<=t][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
-    caption(d,t,V['CAP'],V['hot'],low);return im
+    caption(d,t,V['CAP'],V['hot'],low,V.get('cy'));return im

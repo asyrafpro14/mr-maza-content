@@ -26,10 +26,16 @@ Struktur SRR/RSS ikut `engine/srr/README.md` tepat. Bahasa ikut `strategi/bahasa
 
 ## Aliran satu batch
 1. Skrip, semakan Firdaus (`strategi/semakan-srr.md`, tetapi ikut had di atas untuk SL/TP dan CTA).
-2. Suara: `creative_generate_speech` SATU panggilan setiap skrip, eleven_v4, voice_id `NQWjxoF0WXfCkwUkwYjb` (Maza), generations_count 1, flow yang sama. Lebih kurang 360 kredit setiap video.
+2. Suara: `creative_generate_speech` SATU panggilan setiap skrip, eleven_v4, voice_id `89udcnkwuOGIua9TeWUe` (Maza 01, suara rasmi sejak 26 Dis 2026), generations_count 1, flow yang sama. Lebih kurang 360 kredit setiap video.
 3. `creative_execute_sandbox` dengan inputs node setiap skrip (filename w0.mp3, w1.mp3 ...) dan kandungan `sandbox_suara.sh`. Catat SAIZ, MD5, BAHAGIAN, durasi, session_id.
 4. `creative_transcribe_audio` pada node `suara_batch.ogg`, kemudian `creative_get_flow_run_status` dengan `_save_result_to_file: true`.
 5. Untuk k = 0 hingga BAHAGIAN-1: `creative_execute_sandbox` (session_id sama) `python3 g2.py k` dengan `_save_result_to_file: true`. Kemudian `python3 tarik_suara.py <saiz> <md5> <d0,d1,...>`. MD5 mesti sepadan. Ia cetak masa setiap perkataan.
 6. Tulis `batchN.py`, `python3 render.py sheet batchN n t1 t2 ...`, LIHAT, betulkan label bertindih atau terpotong.
 7. `MT5_TARIKH=<tarikh siaran> python3 render.py video batchN /tmp/mt5/all.ogg /tmp/mt5/durasi.json`.
 8. Salin ke `docs/videos/<slug>.mp4`, tambah ke queue (gaya `mt5`, status `sedia`).
+
+## Versi IKLAN Meta (contoh `ads1.py`)
+- Tiada angka pips, profit atau "untung". Label SL sahaja (`lab="KENA SL"`, `nopl=1`). Hook soalan umum, bukan tentang penonton ("Kau dah blow akaun?" tak boleh).
+- `disc` = "Chart contoh. Trading berisiko, tiada jaminan keuntungan." Tiada butang palsu dalam video, guna teks + anak panah.
+- Zon selamat: caption `cy=1200`, panel `py=930`, kad daftar dari `tkad`. CTA: save, share, kemudian daftar webinar (link iklan), bukan link di bio.
+- Jangan letak video iklan dalam queue organik.
