@@ -53,3 +53,17 @@ Dua support dah pecah. Kau pun yakin, terus sell. Tup tup dia naik balik. Weh, a
 ### mr-maza-rss-palsu
 Skrin: RSS KAU ASYIK GAGAL? / Cuba Check Huruf R
 Kau kata kau trade RSS, tapi asyik kena je. Meh aku check. Kau tengok dua support pecah, terus kau panggil RSS. Betul tak? Bro, huruf R tu kau campak mana? R tu resistance pecah. Dia kena naik dulu, pecah resistance, buat high baru. Kalau tak ada benda ni, aku tak kira. Lepas dia buat high baru, baru kau tengok dia jatuh. Merah satu warna, pecah support pertama, pecah support kedua, close dengan body. R pecah, S pecah, S pecah. Ha, baru cukup. Pastu jangan pulak kau sell kat support yang pecah tu. Haram entry zone. Tempat kita kat atas, kat punca breakout, kat engulf yang fresh. Tunggu dia datang balik. SRR pun sama, terbalikkan je. Save ni, pastu buka balik semua RSS yang kau pernah tanda. Check satu-satu, ada R tak?
+
+## Tambahan Asyraf 26 Dis 2026: jangan terlalu profesional
+"Kau tak boleh cakap harga sapu SL dulu. Kau kena cakap why harga kena SL dulu baru jalan. Dia lebih dekat dengan hati trader. Jangan pakai bahasa baku."
+Contoh rasmi: `engine/mt5/ads1.py` (versi borak). Suara, tajuk skrin dan caption semua kena ikut.
+| Bunyi cikgu / iklan | Cakap macam ni |
+|---|---|
+| Kenapa harga selalu sapu stop loss dulu, lepas tu baru dia jatuh? | Bro, why kena SL dulu, baru market nak jalan? |
+| Harga sampai resistance, dua kali dia tak lepas | Dua kali sampai atas, dua-dua kali tak lepas |
+| Harga naik sekejap, sapu semua stop loss | Sekali dia naik kejap. Habis, kena SL. |
+| Arah dah betul. Yang salah, tempat masuk. | Arah dah betul dah. Masuk je tak kena tempat. |
+| Candle merah tu, mula jatuh dari mana? | Merah ni start jatuh dari mana? |
+| Share dengan kawan yang tengah belajar trading | Share kat member yang asyik kena SL dulu |
+| belajar dari kosong, daftar webinar aku sekarang | belajar dari zero, join webinar aku |
+Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi huruf; di skrin tulis "SL".
