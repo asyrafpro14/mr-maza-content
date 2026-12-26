@@ -230,3 +230,6 @@
 
 ## 2026-12-26 (22:45)
 - Semua video MT5 dan ads: jual DESIRE, jangan banyak jual problem. Hook mula dari apa trader NAK (sharp entry, setup 100 pips), 3 saat pertama tunjuk hasil cantik atas chart. Butiran di strategi/bahasa-skrip.md. Mengatasi peraturan "mula dari SAKIT trader". Tiada janji untung kekal.
+
+## 2026-12-26 (22:58)
+- Hook semua video: bawah 3 saat, sharp, curiosity ("Nak tahu cara...", "Ini rahsia Maza...") + "Tonton sampai habis". Formula di strategi/bahasa-skrip.md.

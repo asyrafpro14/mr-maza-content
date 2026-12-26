@@ -58,7 +58,23 @@ def cta(d,t,tm):
 def caption(d,t,CAP,hots,low,cy=None):
     c=[q for q in CAP if q[0]<=t][-1];hot=any(h in c[1] for h in hots)
     z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
+def hookcard(d,T,L,t2):
+    """Hook 3 saat: L=(baris kecil, baris BESAR, nota). Penuh dari frame pertama; 'TONTON SAMPAI HABIS' masuk saat t2."""
+    def fit(q,z):
+        while F(z,1).getlength(q)>880:z-=2
+        return F(z,1)
+    k=1+.05*max(0,1-T/.18);a,b,n=L;h=300
+    d.rounded_rectangle([40,984,1040,984+h],24,fill=(10,12,18),outline=GD,width=6)
+    tx(d,540,1036,a,fit(a,56),(255,255,255),'mm');tx(d,540,1120,b,fit(b,int(96*k)),GD,'mm')
+    if n:tx(d,540,1179,n,fit(n,28),(170,175,185),'mm')
+    if T>=t2:
+        g=1.12-.12*min(1,(T-t2)/.15);d.rounded_rectangle([540-330*g,1236-34*g,540+330*g,1236+34*g],16,fill=RD);tx(d,540,1236,"TONTON SAMPAI HABIS",F(int(44*g),1),(255,255,255),'mm')
 def frame(t,V):
+    # V['selit']=(a,b,V1): guna carta V1 antara saat a dan b. V['map']=(baru,lama): panjang hook baru lawan masa asal. V['hook']=(tamat,L,t2)
+    if 'selit' in V and V['selit'][0]<=t<V['selit'][1]:V=V['selit'][2]
+    T=t
+    if 'map' in V:a_,b_=V['map'];t=t*b_/a_ if t<a_ else t-a_+b_
+    hk=V.get('hook') if T<V.get('hook',(0,))[0] else None
     C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+V.get('top',4.6));sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
     Y=lambda v:YB-(v-LO)/(HI-LO)*(YB-YT)
@@ -90,9 +106,9 @@ def frame(t,V):
     ask=px+.16;dash(d,0,XR,Y(ask),RED,2);dash(d,0,XR,Y(px),(62,98,150),2)
     d.rectangle([XR+5,Y(ask)-17,1076,Y(ask)+17],fill=(233,51,35));tx(d,XR+13,Y(ask),f"{ask:.2f}",F(27),(255,255,255))
     d.rectangle([XR+5,Y(px)-17,1078,Y(px)+17],fill=(62,98,150));tx(d,XR+13,Y(px),f"{px:.2f}",F(27),(255,255,255))
-    d.text((10,184),"XAUUSD",font=F(28,1),fill=BK);q=10+F(28,1).getlength("XAUUSD")+10
+    d.text((10,184),V.get('sym','XAUUSD'),font=F(28,1),fill=BK);q=10+F(28,1).getlength(V.get('sym','XAUUSD'))+10
     d.polygon([(q,195),(q+14,195),(q+7,207)],fill=BK);d.text((q+24,184)," M5, "+" ".join(f"{z:.2f}" for z in cc),font=F(28),fill=BK)
-    d.text((10,219),"Gold Spot",font=F(28),fill=BK);d.text((10,254),V.get("disc","Chart contoh (simulasi), untuk pendidikan"),font=F(23),fill=(120,120,120))
+    d.text((10,219),V.get('symn','Gold Spot'),font=F(28),fill=BK);d.text((10,254),V.get("disc","Chart contoh (simulasi), untuk pendidikan"),font=F(23),fill=(120,120,120))
     hide=any(a<=t<b for a,b in V.get('hide',()))
     for o in V['pos']:
         if hide or pr<o['p0']:continue
@@ -118,6 +134,7 @@ def frame(t,V):
     for q,win in V['hits']:
         if q<=t<q+.3:d.rectangle([0,0,W,H],fill=(*((30,190,90) if win else (235,30,30)),int(100*(1-(t-q)/.3))))
     if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
+    if hk:hookcard(d,T,hk[1],hk[2]);return im
     if t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:
         g=[q for q in V['HD'] if q[0]<=t][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)

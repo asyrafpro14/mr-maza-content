@@ -75,3 +75,10 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 - Problem boleh sebut sikit je, jangan jadi hook. Ini mengatasi peraturan lama "mula dari SAKIT trader".
 - Kekal: tiada janji untung, ada ayat risiko, "Tak semua setup jadi".
 - Contoh: `engine/mt5/ads2.py`. Sambung klip CTA muka Asyraf dengan `engine/mt5/gabung.sh` (fail CTA asal jangan masuk repo).
+
+## Formula hook 3 saat (Asyraf 26 Dis 2026, 22:58), WAJIB semua video
+"Hook mestilah dalam 3 saat, tak boleh melalut, kena sharp, kena ada curiosity."
+- Formula: [Nak tahu cara / Ini rahsia Maza] + [apa yang trader NAK] + "Tonton sampai habis". Ayat curiosity habis bawah 3 saat; terus masuk isi lepas tu.
+- Contoh: "Nak tahu cara dapat sharp entry dekat gold? Tonton sampai habis." / "Ini rahsia Maza cari 100 pips dekat gold." / "Nak tahu rahsia Maza dapat nombor 3 World Trading Tournament?"
+- Skrin: `V['hook']` dalam `engine/mt5/eng.py` (kad besar, penuh dari frame pertama). Suara hook dijana berasingan dan dilajukan (atempo 1.2 hingga 1.25).
+- Rahsia mesti betul-betul dijawab dalam video, dan fakta mesti benar. Jangan janji untung.
