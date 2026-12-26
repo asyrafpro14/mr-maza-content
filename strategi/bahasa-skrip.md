@@ -67,3 +67,11 @@ Contoh rasmi: `engine/mt5/ads1.py` (versi borak). Suara, tajuk skrin dan caption
 | Share dengan kawan yang tengah belajar trading | Share kat member yang asyik kena SL dulu |
 | belajar dari kosong, daftar webinar aku sekarang | belajar dari zero, join webinar aku |
 Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi huruf; di skrin tulis "SL".
+
+## Tambahan Asyraf 26 Dis 2026 (22:45): jual DESIRE, jangan banyak jual problem
+"Kalau kita jual problem, kita attract problem punya trader. Kita nak tarik trader yang ada desire."
+- Hook mula dari apa trader NAK: "Nak tahu macam mana nak dapat sharp entry dekat gold?", "Nak tahu macam mana aku cari setup 100 pips dekat gold?"
+- 3 saat pertama tunjuk hasil cantik atas chart (entry kemas, harga jalan), bukan kena SL. Lepas tu baru cara: 3 benda yang dicari.
+- Problem boleh sebut sikit je, jangan jadi hook. Ini mengatasi peraturan lama "mula dari SAKIT trader".
+- Kekal: tiada janji untung, ada ayat risiko, "Tak semua setup jadi".
+- Contoh: `engine/mt5/ads2.py`. Sambung klip CTA muka Asyraf dengan `engine/mt5/gabung.sh` (fail CTA asal jangan masuk repo).

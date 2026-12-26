@@ -227,3 +227,6 @@
 ## 2026-12-26 (22:34): Suara baru "Maza 01"
 - Asyraf rakam semula suaranya dan pilih "Maza 01" (voice_id `89udcnkwuOGIua9TeWUe`). SEMUA video Mr Maza yang dijana selepas ini guna Maza 01, menggantikan `NQWjxoF0WXfCkwUkwYjb` ("Maza") walaupun prompt tugas masih sebut ID lama. Video yang sudah siap tidak perlu dibuat semula.
 - Video gaya MT5 akan diuji sebagai iklan Meta untuk kempen webinar Januari 2027. Versi iklan ikut bahagian "Versi IKLAN Meta" dalam `engine/mt5/README.md`. Contoh pertama: `engine/mt5/ads1.py`. Tarikh dan harga webinar Januari BELUM disahkan; jangan sebut.
+
+## 2026-12-26 (22:45)
+- Semua video MT5 dan ads: jual DESIRE, jangan banyak jual problem. Hook mula dari apa trader NAK (sharp entry, setup 100 pips), 3 saat pertama tunjuk hasil cantik atas chart. Butiran di strategi/bahasa-skrip.md. Mengatasi peraturan "mula dari SAKIT trader". Tiada janji untung kekal.

@@ -59,7 +59,7 @@ def caption(d,t,CAP,hots,low,cy=None):
     c=[q for q in CAP if q[0]<=t][-1];hot=any(h in c[1] for h in hots)
     z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
 def frame(t,V):
-    C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+4.6);sp=V.get('sp',18.1)
+    C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+V.get('top',4.6));sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
     Y=lambda v:YB-(v-LO)/(HI-LO)*(YB-YT)
     im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im,'RGBA')
