@@ -245,3 +245,6 @@
 
 ## 2026-12-26 (23:32)
 - Demo chart mesti tunjuk entry betul-betul, 10 layer x 0.1, bukan satu entry. Label DEMO, SL nampak, tiada angka untung. Butiran di strategi/bahasa-skrip.md.
+
+## 2026-12-27 (00:05)
+- Demo entry mesti nampak macam MT5 sebenar (split chart + jadual Trade), ikut rakaman Asyraf. Butiran di strategi/bahasa-skrip.md.

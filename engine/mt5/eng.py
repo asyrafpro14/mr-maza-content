@@ -1,4 +1,5 @@
 import random
+from PIL import ImageFilter
 import m
 from m import *
 import ui
@@ -66,24 +67,27 @@ def lapis_aktif(V,T):
             q=len(l['h']);return l,min(q,1+int((T-l['a'])/max(.01,l['b']-l['a'])*(q-1)+1e-6))
     return None,0
 def lapis_chart(d,T,l,n,X,Y):
-    jual=l['dir']=='SELL';y=Y(l['sl']);dash(d,0,XR,y,RD,3,14,7);g=-21 if jual else 21
-    d.rectangle([4,y+g-17,176,y+g+17],fill=(255,255,255,230));tx(d,12,y+g,f"SL {l['sl']:.2f}",F(27,1),RD)
+    """Gaya MT5 sebenar (rujukan rakaman Asyraf 15 Sep): garisan putus-putus rapat, label bertindih, kotak harga di paksi."""
+    jual=l['dir']=='SELL';c=(196,44,36) if jual else (0,100,220);y=Y(l['sl']);g=19
+    dash(d,0,XR,y,(225,60,50),2,12,8);d.rectangle([4,y+g-15,166,y+g+15],fill=(255,255,255,220));tx(d,10,y+g,f"SL {l['sl']:.2f}",F(25),(215,50,40))
+    for h in l['h'][:n]:
+        y=Y(h);dash(d,0,XR,y,c,3,7,6);tx(d,10,y-13,f"{l['dir']} 0.10",F(25),c)
+        d.rectangle([XR+5,y-15,1076,y+15],fill=(255,255,255),outline=c,width=2);tx(d,XR+13,y,f"{h:.2f}",F(25),c)
+def lapis_senarai(d,l,n,px,y0):
+    # jadual Trade MT5. Simulasi: tiada lajur untung, tiada balance/equity
+    d.rectangle([0,y0,W,1556],fill=(255,255,255));q=(16,196,392,520,690,870,1064)
+    for x,a,k in zip(q,("Symbol","Time","Type","Volume","Price","S/L","Price"),"lrrrrrr"):tx(d,x+(0 if k=='l' else 0),y0+24,a,F(24),(135,135,135),k+'m')
+    b=(1552-y0-48)/10
     for j,h in enumerate(l['h'][:n]):
-        y=Y(h);baru=T<l['a']+(l['b']-l['a'])*j/(len(l['h'])-1)+.1;d.line([0,y,XR,y],fill=(*GN,255 if baru else 190),width=5 if baru else 2)
-        q=X(l['k'])+14+j*15;r=9 if baru else 6;d.ellipse([q-r,y-r,q+r,y+r],fill=GN,outline=(255,255,255),width=2)
-def lapis_atas(d,T,l,n):
-    # butang SELL/BUY menyala setiap kali tekan, dan kaunter besar
-    q=len(l['h']);f=(T-l['a'])/max(.01,l['b']-l['a'])*(q-1)%1;jual=l['dir']=='SELL';c=RD if jual else (40,110,235)
-    if T<l['b']+1.1:
-        k=1.16-.16*min(1,f/.5) if T<l['b'] else 1;t=f"{l['dir']} 0.1   x {n} LAYER";z=int(62*k);w=F(z,1).getlength(t)/2+30
-        d.rounded_rectangle([540-w,338-52*k,540+w,338+52*k],18,fill=c);tx(d,540,338,t,F(z,1),(255,255,255),'mm');return True
-def lapis_senarai(d,l,n,px,py):
-    # senarai position macam tab Trade MT5: harga masuk -> harga sekarang, tiada angka untung
-    d.rounded_rectangle([20,py,1000,1150],14,fill=(255,255,255,250),outline=BK,width=4);d.rounded_rectangle([20,py,1000,py+42],14,fill=BK)
-    tx(d,40,py+21,"DEMO TRADE",F(27,1),GD);tx(d,980,py+21,f"{n} x 0.1 = {n/10:.2f} LOT",F(27,1),(255,255,255),'rm')
-    b=(1150-py-50)/5
-    for j,h in enumerate(l['h'][:n]):
-        x=40+(j//5)*488;y=py+46+b*(j%5+.5);tx(d,x,y,f"{l['dir'].lower()} 0.1",F(27,1),RD if l['dir']=='SELL' else (40,110,235));tx(d,x+135,y,f"{h:.2f}  \u2192  {px:.2f}",F(27),BK)
+        y=y0+48+b*(j+.5);jual=l['dir']=='SELL'
+        if j%2:d.rectangle([0,y-b/2,W,y+b/2],fill=(249,250,252))
+        for x,a,k,c in zip(q,("xauusd",l['jam'],l['dir'].lower(),"0.10",f"{h:.2f}",f"{l['sl']:.2f}",f"{px:.2f}"),"lrrrrrr",(BK,BK,(196,44,36) if jual else (0,100,220),BK,BK,BK,BK)):tx(d,x,y,a,F(27),c,k+'m')
+def belah(V,T):
+    # 0..1: skrin split semasa position terbuka (kecuali hook)
+    for l in V.get('lapis',()):
+        if l.get('belah') and l['a']-.45<=T<l['z']:
+            u=max(0,min(1,(T-l['a']+.45)/.35,(l['z']-T)/.3));return u*u*(3-2*u)
+    return 0
 def hookcard(d,T,L,t2):
     """Hook 3 saat: L=(baris kecil, baris BESAR, nota). Penuh dari frame pertama; 'TONTON SAMPAI HABIS' masuk saat t2."""
     def fit(q,z):
@@ -108,38 +112,44 @@ def frame(t,V):
     hk=V.get('hook') if T<V.get('hook',(0,))[0] else None
     C=V['C'];m.C=C;P=V['P'];LO=min(c[2] for c in C)-V.get('pad',5.7);HI=max(LO+19.8,max(c[1] for c in C)+V.get('top',4.6));sp=V.get('sp',18.1)
     X=lambda k:14+k*sp
-    Y=lambda v:YB-(v-LO)/(HI-LO)*(YB-YT)
+    Y=lambda v:yb-(v-LO)/(HI-LO)*(yb-YT)
+    if hk and V.get('klip'):
+        im=Image.new('RGB',(W,H),(255,255,255));f=V['klip'];q=Image.open(f[min(len(f)-1,int(T*30))]);bg=q.resize((W,H)).filter(ImageFilter.GaussianBlur(30));im.paste(bg);im.paste(q,(0,150));d=ImageDraw.Draw(im,'RGBA')
+        box(d,540,100,"RAKAMAN SKRIN MAZA, 15 SEP 2026",32,(0,0,0),(255,255,255),900,14);hookcard(d,T,hk[1],hk[2]);tx(d,540,1318,"Satu trade sahaja. Tak semua setup jadi. Trading berisiko.",F(28,1),(40,40,40),'mm');return im
+    bl=belah(V,T);dv=int(-500*bl);yb=YB+dv;LO+=(V.get('pad',5.7)-2.5)*bl;HI-=(V.get('top',4.6)-V.get('topb',4.3))*bl
     im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im,'RGBA')
-    pr=ip(P,t);i=int(pr);cc=cur(i,pr-i);px=cc[3]
-    toolbar(d);d.line([0,YT,XR,YT],fill=LN,width=2);d.line([XR,YT,XR,1412],fill=LN,width=2)
+    pr=ip(P,t);i=int(pr);cc=list(cur(i,pr-i));tk=int(T*6);R=lambda n:random.Random(n*7919).uniform(-.13,.13);cc[3]=round(cc[3]+R(tk),2);cc[1]=max(cc[1],cc[3]);cc[2]=min(cc[2],cc[3]);px=cc[3]
+    pb=cur(int(ip(P,max(0,t-.17))),ip(P,max(0,t-.17))%1)[3]+R(tk-1);tick=1 if px>=pb else -1
+    toolbar(d);d.line([0,YT,XR,YT],fill=LN,width=2);d.line([XR,YT,XR,1412+dv],fill=LN,width=2)
     v=int(LO/1.5+1)*1.5
     while v<HI-.3:
         yy=Y(v);dash(d,0,XR,yy,(240,240,240),1,4,6);d.line([XR,yy,XR+6,yy],fill=LN,width=2)
         if abs(v-px)>.5:tx(d,XR+13,yy,f"{v:.2f}",F(27),BK)
         v+=1.5
     for k in range(3,46,12):
-        x=X(k);d.line([x,1412,x,1420],fill=LN,width=2)
-        for q in range(YT,YB,10):d.line([x,q,x,q+4],fill=(242,242,242))
-        mm=V['tm0']+(k-3)*5;tx(d,x+8,1434,f"{mm//60%24:02d}:{mm%60:02d}",F(26),BK)
+        x=X(k);d.line([x,1412+dv,x,1420+dv],fill=LN,width=2)
+        for q in range(YT,yb,10):d.line([x,q,x,q+4],fill=(242,242,242))
+        mm=V['tm0']+(k-3)*5;tx(d,x+8,1434+dv,f"{mm//60%24:02d}:{mm%60:02d}",F(26),BK)
     for E in V['EM']:
         q=[(X(k),Y(E[k])) for k in range(i+1)]
         if len(q)>1:d.line(q,fill=(216,216,216),width=2)
     x=Ctx(d,t,X,Y,pr);low=t>=V['tsave']
-    if not low:tx(d,452,1172,"@asyrafmazaofficial",F(44),(228,228,228),'mm')
+    if bl>.01:tx(d,452,Y(LO)-40,"@asyrafmazaofficial",F(36),(228,228,228),'mm')
+    elif not low:tx(d,452,1172,"@asyrafmazaofficial",F(44),(228,228,228),'mm')
     else:tx(d,452,1030,"@asyrafmazaofficial",F(30),(215,215,215),'mm')
     V['under'](x)
     for k in range(i+1):
         o,h,l,c=C[k] if k<i else cc;q=round(X(k));col=BLU if c>o else RED if c<o else BK
         d.line([q,Y(h),q,Y(l)],fill=col,width=2);a,b=sorted((Y(o),Y(c)));d.rectangle([q-5,a,q+5,max(b,a+1)],fill=col)
-        f=1 if k<i else pr-i;vh=min(66,(22+abs(C[k][3]-C[k][0])*13+k*7%17))*f;d.rectangle([q-4,1410-vh,q+4,1410],fill=(38,84,200) if c>=o else (236,85,50))
-    d.line([0,YB,W,YB],fill=LN,width=2);d.line([0,1412,W,1412],fill=LN,width=2)
-    tx(d,10,1348,"Volumes",F(25),BK);tx(d,XR+13,1348,"1450",F(27),BK);tx(d,XR+13,1396,"0",F(27),BK)
+        f=1 if k<i else pr-i;vh=min(66,(22+abs(C[k][3]-C[k][0])*13+k*7%17))*f;d.rectangle([q-4,1410+dv-vh,q+4,1410+dv],fill=(38,84,200) if c>=o else (236,85,50))
+    d.line([0,yb,W,yb],fill=LN,width=2);d.line([0,1412+dv,W,1412+dv],fill=LN,width=2)
+    tx(d,10,1348+dv,"Volumes",F(25),BK);tx(d,XR+13,1348+dv,"1450",F(27),BK);tx(d,XR+13,1396+dv,"0",F(27),BK)
     ask=px+.16;dash(d,0,XR,Y(ask),RED,2);dash(d,0,XR,Y(px),(62,98,150),2)
     d.rectangle([XR+5,Y(ask)-17,1076,Y(ask)+17],fill=(233,51,35));tx(d,XR+13,Y(ask),f"{ask:.2f}",F(27),(255,255,255))
     d.rectangle([XR+5,Y(px)-17,1078,Y(px)+17],fill=(62,98,150));tx(d,XR+13,Y(px),f"{px:.2f}",F(27),(255,255,255))
     d.text((10,184),V.get('sym','XAUUSD'),font=F(28,1),fill=BK);q=10+F(28,1).getlength(V.get('sym','XAUUSD'))+10
     d.polygon([(q,195),(q+14,195),(q+7,207)],fill=BK);d.text((q+24,184)," M5, "+" ".join(f"{z:.2f}" for z in cc),font=F(28),fill=BK)
-    d.text((10,219),V.get('symn','Gold Spot'),font=F(28),fill=BK);d.text((10,254),V.get("disc","Chart contoh (simulasi), untuk pendidikan"),font=F(23),fill=(120,120,120))
+    d.text((10,219),V.get('symn','Gold Spot'),font=F(28),fill=BK);d.text((10,254),V.get("disc","Chart contoh (simulasi), untuk pendidikan"),font=F(25,1),fill=(95,95,95))
     hide=any(a<=t<b for a,b in V.get('hide',()))
     for o in V['pos']:
         if hide or pr<o['p0']:continue
@@ -159,9 +169,14 @@ def frame(t,V):
             if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],o.get('lab') or ("TP  +50 pips" if win else "SL  -25 pips"),32 if win else 29,c,(255,255,255),pad=12)
     ui.FOOT=V.get('foot',FOOT0);V['over'](x);lp,ln=lapis_aktif(V,T)
     if lp:lapis_chart(d,T,lp,ln,X,Y)
-    bottom(d,px,ask)
-    if lp and T<lp['b']+.12:
-        f_=(T-lp['a'])/max(.01,lp['b']-lp['a'])*(len(lp['h'])-1)%1;j_=lp['dir']=='SELL';d.rectangle([0,1456,325,1552] if j_ else [755,1456,W,1552],fill=(*(RD if j_ else (40,110,235)),int(190*(1-f_))))
+    tk_=None
+    if lp and T<lp['b']+.1:
+        f_=(T-lp['a'])/max(.01,lp['b']-lp['a'])*(len(lp['h'])-1)%1;tk_=lp['dir'] if f_<.5 else None
+    if bl>.01:d.rectangle([0,1556+dv,W,1556],fill=(255,255,255))
+    if lp and bl>.6:lapis_senarai(d,lp,ln,px,1562+dv)
+    bottom(d,px,ask,dv,tick if 'tmap' in V else None,2 if bl>.5 else 1,tk_)
+    if lp and T<lp['b']+.25:
+        x_=170 if lp['dir']=='SELL' else 915;y_=1508+dv;r_=40 if tk_ else 50;d.ellipse([x_-r_,y_-r_,x_+r_,y_+r_],fill=(60,60,60,120),outline=(255,255,255,200),width=5)
     z=1
     th=T if 'tmap' in V else t
     for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],th))
@@ -176,15 +191,14 @@ def frame(t,V):
                 g=1.5-.5*min(1,(U-a_)/.18);x_,y_=X(k_),Y(v_);R_=27*g;d.ellipse([x_-R_,y_-R_,x_+R_,y_+R_],fill=c_,outline=(255,255,255),width=3);tx(d,x_,y_,q_,F(int(36*g),1),(255,255,255),'mm')
         g=[q for q in si['hd'] if q[0]<=U][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
         g=[q for q in si['kad'] if q[0]<=U][-1];hookcard(d,U-g[0],g[1],());return im
-    kira=lapis_atas(d,T,lp,ln) if lp else None
+    kira=bl>.05
     if hk:hookcard(d,T,hk[1],hk[2]);return im
     sl=V.get('sela');sl=sl if sl and sl['a']<=T<sl['b'] else None
-    if lp and not low:lapis_senarai(d,lp,ln,px,V.get('py',930))
     if kira:pass
     elif sl:g=[q for q in sl['hd'] if q[0]<=T-sl['a']][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
     elif t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:
         g=[q for q in V['HD'] if q[0]<=t][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
-    if sl:caption(d,T-sl['a'],sl['cap'],V['hot'],low,V.get('cy'))
-    else:caption(d,t,V['CAP'],V['hot'],low,V.get('cy'))
+    if sl:caption(d,T-sl['a'],sl['cap'],V['hot'],low,1330 if bl>.5 else V.get('cy'))
+    else:caption(d,t,V['CAP'],V['hot'],low,1330 if bl>.5 else V.get('cy'))
     return im

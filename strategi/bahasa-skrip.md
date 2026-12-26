@@ -110,3 +110,9 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 "Dia tak nampak wow sebab kau tak entry betul-betul. Jangan entry satu layer, sama je macam trader newbie. Letak 10 layer."
 - Tunjuk 10 x 0.1 masuk satu-satu dalam zone: butang SELL/BUY menyala, kaunter "x 1" sampai "x 10 LAYER", garisan entry, senarai position macam MT5. Mula dari hook (saat 0 hingga 1.1) dan ulang selepas langkah 3. Enjin: `V['lapis']` dalam `engine/mt5/eng.py`.
 - WAJIB: label "DEMO TRADE", garisan SL kelihatan, satu ayat "risk dah kira siap-siap". Chart simulasi: JANGAN tunjuk angka untung USD/RM, jangan sebut "full margin", jangan suruh penonton ikut saiz lot.
+
+## Entry mesti nampak macam MT5 sebenar (Asyraf 27 Dis 2026, 00:05, rujukan rakaman skrin dia)
+- Skrin SPLIT masa position terbuka: chart atas, jadual Trade bawah (Symbol, Time, Type, Volume, Price, S/L, Price). Garisan entry putus-putus (sell merah, buy biru), harga rapat dan TAK sekata, label bertindih, kotak harga di paksi. Butang SELL/BUY merah atau biru ikut tick. Harga sentiasa bergerak. Jari tekan butang.
+- JANGAN: kaunter besar "x LAYER", garisan hijau sama jarak, butang menyala, zoom masa entry (menggantikan contoh 23:32).
+- Enjin: `lapis_chart`, `lapis_senarai`, `belah` dalam `engine/mt5/eng.py`; `V['klip']` untuk hook guna rakaman skrin sebenar Asyraf.
+- WAJIB sebab dah nampak real: tulisan "SIMULASI" mesti boleh dibaca, tiada lajur Profit, tiada balance/equity. Rakaman sebenar: label tarikh, potong lajur Profit dan balance, dan jangan simpan failnya dalam repo.
