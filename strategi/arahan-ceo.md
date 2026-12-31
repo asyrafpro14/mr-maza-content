@@ -350,5 +350,5 @@
 - Jika playbook bercanggah dengan arahan-ceo.md, CLAUDE.md, engine README atau semakan-srr.md, playbook KALAH. Playbook tidak meluluskan belanja, iklan, mesej kepada orang luar atau teknik trading baru.
 - Belajar terus: bila data sendiri buktikan satu peraturan salah, tulis satu baris dalam log "Playbook <nama>: <peraturan>, <data>". CEO kemas kini playbook, bukan staff.
 - Contoh dalam playbook ialah draf, bukan bahan sedia siar.
-- PERKATAAN "LIVE": sehingga Asyraf sahkan format kelas, jangan tulis atau sebut "belajar live dengan Maza" dalam bahan BARU. Guna "belajar dengan Maza".
+- PERKATAAN "LIVE" (format disahkan Asyraf dalam HQ, 1 Jan 03:34): jangan tulis atau sebut "belajar live dengan Maza". Guna "belajar dengan Maza". "Live" hanya untuk bahagian yang Maza sendiri hadir.
 - TAHAN `rahsia-tournament-rss` (mt5-7): skrip kata RSS ialah rahsia Maza masa World Trading Tournament, tetapi caption queue sedia ada kata Maza tak trade gold masa tu sebab tiada setup. Rizal: selepas render, status `menunggu-semakan`. Jangan siar di IG atau TikTok sehingga Asyraf sahkan.
