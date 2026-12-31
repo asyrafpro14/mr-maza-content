@@ -65,4 +65,4 @@ for i,x in enumerate(V):
     SUARA.append('\n\n'.join(q[0] for q in B))
     n1=5+(i*3)%5 if x['cor']!='fl' else 7
     KD={'channel-turun-low-terakhir':2,'trendline-turun-pecah-sabar':3}.get(x['slug'],x['gaya'])
-    N.append(dict(kad=KD,slug=x['slug'],seed=SEED[i],gaya=x['gaya'],n1=n1,n2=7+(i*5)%5,buy=b,hook=(x['h1'],x['h2']),steps=st,tajuk=x['h1']+' '+x['h2'],B=[(_papar(q[0]),*q[1:]) for q in B],corak=CR.get(x['slug'],{'hs':'ls hd rs nl','ge':'punca','tr':'tl R'}.get(x['cor'],g)),papar=x['slug']=='falling-wedge-tiga-langkah',**f))
+    N.append(dict(kad=KD,mula={'srr-dari-bawah':1.5,'sell-lepas-high-baru':1.5,'trendline-naik-jangan-buy-lagi':2.5}.get(x['slug'],0),slug=x['slug'],seed=SEED[i],gaya=x['gaya'],n1=n1,n2=7+(i*5)%5,buy=b,hook=(x['h1'],x['h2']),steps=st,tajuk=x['h1']+' '+x['h2'],B=[(_papar(q[0]),*q[1:]) for q in B],corak=CR.get(x['slug'],{'hs':'ls hd rs nl','ge':'punca','tr':'tl R'}.get(x['cor'],g)),papar=x['slug']=='falling-wedge-tiga-langkah',**f))

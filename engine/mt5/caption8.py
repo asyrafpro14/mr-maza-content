@@ -24,6 +24,6 @@ if __name__=='__main__':
         if 'semak' in sys.argv:print(tt,'|',cap.split('\n')[0]);continue
         slug='mr-maza-mt5-'+x['slug'];f=f'docs/videos/{slug}.mp4'
         if slug in ada or not os.path.exists(f):continue
-        q['videos'].append(dict(slug=slug,fail=f,kategori='srr-rss',caption=cap,status='sedia',ig_media_id=None,ig_posted_at=None,batch='mt5-8',ai_label=False,
-            nota='Gaya MT5, batch mt5-8 (stok autopilot Jan 2027). Skrip dan chart disemak Firdaus 1 Jan. CTA webinar 20 hingga 22 Jan.',tiktok_status='sedia',tiktok_caption=cap,gaya='mt5',tiktok_title=tt));print('tambah',slug)
+        q['videos'].append(dict(slug=slug,fail=f,kategori='srr-rss',caption=cap,status='menunggu-semakan',ig_media_id=None,ig_posted_at=None,batch='mt5-8',ai_label=False,
+            nota='Gaya MT5, batch mt5-8 (stok autopilot Jan 2027). Skrip dan chart disemak Firdaus 1 Jan. CTA webinar 20 hingga 22 Jan.',tiktok_status='menunggu-semakan',tiktok_caption=cap,gaya='mt5',tiktok_title=tt));print('tambah',slug)
     if 'semak' not in sys.argv:open('queue.json','w').write(json.dumps(q,ensure_ascii=False,indent=1)+'\n')

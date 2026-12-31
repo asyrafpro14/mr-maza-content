@@ -166,7 +166,7 @@ def buat(i):
             P+=[(a,pr),(W0,p0),(hb,K.E+.999),(dur+9,K.E+.999)];tsave=a;lk=[W0+(hb-W0)*(q_-p0)/(K.E+.999-p0) for q_ in(K.z+.9,K.e+.9,K.en+.9)]   # ulang kaji: 3 langkah keluar ikut candle
             HD+=[(a,f'SAVE SETUP {nama} NI',BKB)]
             k=next((x for x,w in enumerate(kata[j]) if x>0 and w in('Nak','Join')),len(kata[j])-3);HD.append((T[j][k],os.environ.get('HUJUNG',('WEBINAR 20-22 JAN: LINK DI BIO' if '2027-01-01'<=os.environ.get('MT5_TARIKH','')<='2027-01-22' else 'LINK DI BIO: 7 EBOOK + 7 E-VIDEO')),AM));ada.append((a,99,['punca','R','S12']));continue
-        k,fr=q[2][:2];un=q[2][2] if len(q[2])>2 else 3;tg=(K.E+.999) if k=='E' else K[k]+fr;m=.45 if tg<pr-.5 else 0
+        k,fr=q[2][:2];un=q[2][2] if len(q[2])>2 else 3;tg=(K.E+.999) if k=='E' else K[k]+fr;m=.45 if tg<pr+.6 else 0
         if m:P+=[(a,pr),(a+m*.8,min(tg,max(0,tg-un)))];pr=min(tg,max(0,tg-un))
         P+=[(a+m,pr),(a+m+(z-a-m)*.72,tg),(z,tg)];pr=tg
         if j==1 and k=='E':
@@ -196,7 +196,7 @@ def buat(i):
             for q_,k_,p_ in(('1',K.z,R0),('2',K.e-1,K.S1),('3',K.e,S2)):
                 if x.p>k_+.8:X_1=x.X(k_)-46;Y_1=x.Y(M(p_));d.ellipse([X_1-27,Y_1-27,X_1+27,Y_1+27],fill=RD,outline=(255,255,255),width=4);tx(d,X_1,Y_1,q_,F(38,1),(255,255,255),'mm')
         if 'dua' in o:
-            if x.p>K.en+1.6:x.circ(K.en+1,M(3656.9),(90,90,90),24);tg(K.en+5.2,3655.2,'1: PECAH',(90,90,90),0,27)
+            if x.p>K.en+1.1:x.circ(K.en+1,M(3656.9),(90,90,90),24);tg(K.en+5.2,3655.2,'1: PECAH',(90,90,90),0,27)
             if x.p>K.z+.5:tg(K.z+4,RT,'2: PUNCA',G2,-38,30)
         if 'dt2' in o:
             for q_,k_,p_ in(('1',K.rt,bw(K.rt)),('2',K.en,ZL)):
@@ -217,7 +217,8 @@ def buat(i):
         if 'S!' in o:
             if x.p>K.e-.4:tg(K.e+3.3,K.S1,'PECAH',PU,0,25)
             if x.p>K.e+.6:tg(K.e+3.3,S2,'PECAH',PU,0,25)
-        if 'punca' in o and 'ab' not in o and 'dua' not in o and K.z+.5<x.p<K.y-1:x.txt(K.z+4.5,M((ZL+RT)/2),'PUNCA',36,G2,'lm')
+        if 'punca' in o and 'ab' not in o and 'dua' not in o and x.p>=K.y-1 and not('haram' in o and 'eng' not in o):tx(x.d,XR-18,x.Y(M((ZL+RT)/2)),'PUNCA',F(34,1),G2,'rm',5)
+        elif 'punca' in o and 'ab' not in o and 'dua' not in o and K.z+.5<x.p<K.y-1:x.txt(K.z+4.5,M((ZL+RT)/2),'PUNCA',36,G2,'lm')
         if 'asal' in o:kotak(K.z,K.b1,RT,3657.4,G2);tg(K.z-3,3657.0 if 0 else RT,'FRESH',G2,-30,28)
         if 'eng' in o and x.p>K.en+.6:kotak(K.y,K.en,3660.0,3657.6,wr);tg(K.y-1.5,RT,'ENGULFING FRESH',wr,-32,27)
         if 'mid' in o and x.p>K.mid+.6:kotak(K.midb,K.mid,3655.4,3653.7,(110,110,110));(tg(K.mid+1.2,3655.4,('RETEST' if 'midr' in o else 'TENGAH JALAN'),(110,110,110),-34,26) if 'haram' not in o else None)
@@ -272,7 +273,8 @@ def buat(i):
         if g==2:V['P']=[(0,K.e+.9),(1.5,K.en+.95),(hk-1,K.E+.999)]+w;l0.update(a=1.45,b=2.6)
         elif g==3:V['P']=[(0,K.en+1.3),(hk*.62,K.E+.999)]+w;l0.update(a=0,b=.02)
         elif g==4:V['P']=[(0,K.e+.9),(1.9,K.en+.95),(hk-.9,K.E+.999)]+w;l0.update(a=1.85,b=2.9)
-        V['clicks']=[q for q in V['clicks'] if q>=2.05 or g==1]
+        if v.get('mula'):V['P']=[(0,K.z-v['mula']),(1.4 if v['mula']<2 else 2.2,K.z+.95),(hk-.5,K.E+.999)]+w;l0.update(a=-2,b=-1.9,z=-1)   # hook ikut suara: high/low baru terbentuk depan mata
+        V['clicks']=[q for q in V['clicks'] if q>=2.05 or (g==1 and not v.get('mula'))]
         V['kilat']=[]   # Maza AI 1 Jan 2027: tiada flash kuning penuh skrin dan tiada zoom yang memotong label SIMULASI
     V['EM']=(ema(C,14,-1.8*s),ema(C,40,-3*s));return V
 ALL=[(lambda i=i:buat(i)) for i in range(len(N))]
