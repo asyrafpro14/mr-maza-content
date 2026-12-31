@@ -43,12 +43,12 @@ class Ctx:
     def circ(s,k,v,c,r=24):x,y=s.X(k),s.Y(v);s.d.ellipse([x-r,y-r,x+r,y+r],outline=c,width=5)
     def rect(s,k0,k1,a,b,c):s.d.rounded_rectangle([s.X(k0)-12,s.Y(max(a,b))-8,s.X(k1)+12,s.Y(min(a,b))+8],8,outline=c,width=5)
     def tag(s,k,v,q,c,z=26,dx=0,dy=0):box(s.d,s.X(k)+dx,s.Y(v)+dy,q,z,c,(255,255,255),pad=10)
-def panel(d,t,steps,py=1046):
+def panel(d,t,steps,py=1046,lembut=0):
     d.rounded_rectangle([24,py,790,py+180],14,fill=(255,255,255,248),outline=BK,width=4)
     for j,(s,t0) in enumerate(steps):
         y=py+34+j*56;on=t>=t0
         d.ellipse([42,y-22,86,y+22],fill=G2 if on else (215,215,215));tx(d,64,y,str(j+1),F(32,1),(255,255,255),'mm')
-        if on:tx(d,104,y,s,F(36,1),BK)
+        if on or lembut:tx(d,104,y,s,F(36,1),BK if on else (185,185,185))
 def cta(d,t,tm):
     # tm: save, like, share, tag, link
     if t>=tm[4]:box(d,540,338,"LINK DI BIO: 7 EBOOK + 7 E-VIDEO PERCUMA",54,GD,BK,900,22);return
@@ -76,9 +76,11 @@ def lapis_aktif(V,T):
 def lapis_chart(d,T,l,n,X,Y):
     """Gaya MT5 sebenar (rujukan rakaman Asyraf 15 Sep): garisan putus-putus rapat, label bertindih, kotak harga di paksi."""
     jual=l['dir']=='SELL';c=(196,44,36) if jual else (0,100,220);y=Y(l['sl']);g=19
-    dash(d,0,XR,y,(225,60,50),2,12,8);d.rectangle([4,y+g-15,166,y+g+15],fill=(255,255,255,220));tx(d,10,y+g,f"SL {l['sl']:.2f}",F(25),(215,50,40))
+    dash(d,0,XR,y,(225,60,50),2,12,8);sy=l.get('senyap')
+    if not sy:d.rectangle([4,y+g-15,166,y+g+15],fill=(255,255,255,220));tx(d,10,y+g,f"SL {l['sl']:.2f}",F(25),(215,50,40))
     for h in l['h'][:n]:
-        y=Y(h);dash(d,0,XR,y,c,3,7,6);tx(d,10,y-13,f"{l['dir']} 0.10",F(25),c)
+        y=Y(h);dash(d,0,XR,y,c,3,7,6)
+        if not sy:tx(d,10,y-13,f"{l['dir']} 0.10",F(25),c)
         d.rectangle([XR+5,y-15,1076,y+15],fill=(255,255,255),outline=c,width=2);tx(d,XR+13,y,f"{h:.2f}",F(25),c)
 def lapis_senarai(d,l,n,px,y0):
     # jadual Trade MT5. Simulasi: tiada lajur untung, tiada balance/equity
@@ -127,7 +129,7 @@ def frame(t,V):
         box(d,540,100,"RAKAMAN SKRIN MAZA, 15 SEP 2026",32,(0,0,0),(255,255,255),900,14);hookcard(d,T,hk[1],hk[2]);tx(d,540,1318,"Satu trade sahaja. Tak semua setup jadi. Trading berisiko.",F(28,1),(40,40,40),'mm');return im
     bl=belah(V,T);dv=int(-500*bl);yb=YB+dv;LO+=(V.get('pad',5.7)-2.5)*bl;HI-=(V.get('top',4.6)-V.get('topb',4.3))*bl
     im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im,'RGBA')
-    pr=ip(P,t);i=int(pr);cc=list(cur(i,pr-i));tk=int(T*6);R=lambda n:random.Random(n*7919).uniform(-.13,.13);cc[3]=round(cc[3]+R(tk),2);cc[1]=max(cc[1],cc[3]);cc[2]=min(cc[2],cc[3]);px=cc[3]
+    pr=si['p'] if si and 'p' in si else ip(P,t);i=int(pr);cc=list(cur(i,pr-i));tk=int(T*6);R=lambda n:random.Random(n*7919).uniform(-.13,.13);cc[3]=round(cc[3]+R(tk),2);cc[1]=max(cc[1],cc[3]);cc[2]=min(cc[2],cc[3]);px=cc[3]
     pb=cur(int(ip(P,max(0,t-.17))),ip(P,max(0,t-.17))%1)[3]+R(tk-1);tick=1 if px>=pb else -1
     toolbar(d);d.line([0,YT,XR,YT],fill=LN,width=2);d.line([XR,YT,XR,1412+dv],fill=LN,width=2)
     v=int(LO/1.5+1)*1.5
@@ -176,8 +178,9 @@ def frame(t,V):
         if pr>=o['p1']:
             a=(X(int(o['p0'])),Y(en));b=(X(int(o['p1'])),Y(ex));d.line([a,b],fill=c,width=3);d.ellipse([b[0]-9,b[1]-9,b[0]+9,b[1]+9],fill=(255,255,255),outline=c,width=4)
             if not (low and not win) and not any(a_<=t<b_ for a_,b_ in o.get('nolab',())):box(d,b[0]+o['lx'],b[1]+o['ly'],o.get('lab') or ("TP  +50 pips" if win else "SL  -25 pips"),32 if win else 29,c,(255,255,255),pad=12)
-    ui.FOOT=V.get('foot',FOOT0);V['over'](x);lp,ln=lapis_aktif(V,T)
-    if lp:lapis_chart(d,T,lp,ln,X,Y)
+    ui.FOOT=V.get('foot',FOOT0);lp,ln=lapis_aktif(V,T)
+    if lp:lapis_chart(d,T,lp,ln,X,Y)   # garisan dahulu, label pattern paling atas
+    V['over'](x)
     tk_=None
     if lp and T<lp['b']+.1:
         f_=(T-lp['a'])/max(.01,lp['b']-lp['a'])*(len(lp['h'])-1)%1;tk_=lp['dir'] if f_<.5 else None
@@ -193,7 +196,7 @@ def frame(t,V):
         w,h=W/z,H/z;y0=(H-h)*.35;im=im.resize((W,H),Image.BICUBIC,box=(W-w,y0,W,y0+h));d=ImageDraw.Draw(im,'RGBA')
     for q,win in V.get('kilat',V['hits']):
         if q<=th<q+.3:d.rectangle([0,0,W,H],fill=(*(GD if win==2 else (30,190,90) if win else (235,30,30)),int(110*(1-(th-q)/.3))))
-    if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
+    if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046),'cys' in V)
     if si:
         for a_,k_,v_,q_,c_ in si['huruf']:
             if a_<=U<si.get('hurufhabis',99):

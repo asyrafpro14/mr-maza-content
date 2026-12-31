@@ -162,11 +162,15 @@ def buat(i):
         if q[1]=='ENTRY':
             je=j;hp=K.en+1.05;P+=[(a,pr),(z,hp)];pr=hp;HD.append((a,'MASUK',BKB));ada.append((a,z,['punca']+(['haram'] if 'haram' in B[j-1][3] else [])));continue
         if q[1]=='SAVE':
-            P+=[(a,K.E+.999),(dur+9,K.E+.999)];tsave=a;HD+=[(a,f'SAVE SETUP {nama} NI',BKB)]
+            k=next((x for x,w in enumerate(kata[j]) if x>0 and w in('Nak','Join')),len(kata[j])-3);hb=T[j][k]-.3;p0=K.z-2.0;W0=a+.5
+            P+=[(a,pr),(W0,p0),(hb,K.E+.999),(dur+9,K.E+.999)];tsave=a;lk=[W0+(hb-W0)*(q_-p0)/(K.E+.999-p0) for q_ in(K.z+.9,K.e+.9,K.en+.9)]   # ulang kaji: 3 langkah keluar ikut candle
+            HD+=[(a,f'SAVE SETUP {nama} NI',BKB)]
             k=next((x for x,w in enumerate(kata[j]) if x>0 and w in('Nak','Join')),len(kata[j])-3);HD.append((T[j][k],os.environ.get('HUJUNG',('WEBINAR 20-22 JAN: LINK DI BIO' if '2027-01-01'<=os.environ.get('MT5_TARIKH','')<='2027-01-22' else 'LINK DI BIO: 7 EBOOK + 7 E-VIDEO')),AM));ada.append((a,99,['punca','R','S12']));continue
         k,fr=q[2][:2];un=q[2][2] if len(q[2])>2 else 3;tg=(K.E+.999) if k=='E' else K[k]+fr;m=.45 if tg<pr-.5 else 0
         if m:P+=[(a,pr),(a+m*.8,min(tg,max(0,tg-un)))];pr=min(tg,max(0,tg-un))
         P+=[(a+m,pr),(a+m+(z-a-m)*.72,tg),(z,tg)];pr=tg
+        if j==1 and k=='E':
+            P=P[:-2];P+=[(a,K.E+.999),(a+.5,max(7.0,K.z-6.0)),(a+.5+(z-a-.5)*.9,tg),(z,tg)]   # Maza AI pusingan 3: replay, bukan beku
         HD.append((a,q[1],(PU if 'S!' in q[3] else G2 if 'eng' in q[3] else AM if 'R!' in q[3] else BKB)));ada.append((a,z,q[3].split()))
     # susun P supaya masa sentiasa naik
     P2=[P[0]]
@@ -177,7 +181,7 @@ def buat(i):
         if x.t<hk and abs(x.t-(hk-.1))>.0005:o=v.get('corak','').split()   # hook: pattern dilukis terus dari saat 0
         x.o=o
         if 'haram' in o:x.d.rectangle([x.X(K.e-2),min(x.Y(M(K.S1+.5)),x.Y(M(S2-.1))),XR,max(x.Y(M(K.S1+.5)),x.Y(M(S2-.1)))],fill=(120,120,120,60),outline=(110,110,110),width=3);tx(x.d,XR-16,x.Y(M((K.S1+S2)/2+.2)),'HARAM ZONE',F(34,1),(95,95,95),'rm',5)
-        if 'punca' in o:x.zone(K.z,M(ZL),M(RT),G2)
+        if 'punca' in o and x.p>K.z+.5:x.zone(K.z,M(ZL),M(RT),G2)
         if 'side' in o:x.d.rectangle([x.X(0)-4,min(x.Y(M(R0+.2)),x.Y(M(S2-.2))),x.X(K.z-1),max(x.Y(M(R0+.2)),x.Y(M(S2-.2)))],fill=(40,110,235,28),outline=BLU,width=4)
         if 'R' in o:x.line(K.r,None,M(R0),AM,w=4)
         if 'S12' in o:x.line(K.l1,None,M(K.S1),PU,w=4);x.line(max(3,K.l2),None,M(S2),PU,w=4)
@@ -190,11 +194,16 @@ def buat(i):
         for q_,p_,c_ in([(R_,R0,AM)] if 'R' in o else [])+([(S_+'1',K.S1,PU),(S_+'2',S2,PU)] if 'S12' in o else []):box(d,XR-34,x.Y(M(p_)),q_,24,c_,(255,255,255),pad=9)
         if 'n123' in o:
             for q_,k_,p_ in(('1',K.z,R0),('2',K.e-1,K.S1),('3',K.e,S2)):
-                if x.p>k_+.25:X_1=x.X(k_)-46;Y_1=x.Y(M(p_));d.ellipse([X_1-27,Y_1-27,X_1+27,Y_1+27],fill=RD,outline=(255,255,255),width=4);tx(d,X_1,Y_1,q_,F(38,1),(255,255,255),'mm')
+                if x.p>k_+.8:X_1=x.X(k_)-46;Y_1=x.Y(M(p_));d.ellipse([X_1-27,Y_1-27,X_1+27,Y_1+27],fill=RD,outline=(255,255,255),width=4);tx(d,X_1,Y_1,q_,F(38,1),(255,255,255),'mm')
         if 'dua' in o:
-            tg(39.5,3652.6,'1: FLAG PECAH',(90,90,90),0,30)
-            if x.p>K.en:tg(min(K.en+5.5,38),(ZL+RT)/2,'2: PUNCA',G2,0,34)
-        if 'ab' in o:tg(K.e+1,3651.0,'ATAS?' if b else 'BAWAH?',RD,30,34);tg(K.z+3,RT,'BAWAH?' if b else 'ATAS?',G2,-40,34)
+            if x.p>K.en+1.6:x.circ(K.en+1,M(3656.9),(90,90,90),24);tg(K.en+5.2,3655.2,'1: PECAH',(90,90,90),0,27)
+            if x.p>K.z+.5:tg(K.z+4,RT,'2: PUNCA',G2,-38,30)
+        if 'dt2' in o:
+            for q_,k_,p_ in(('1',K.rt,bw(K.rt)),('2',K.en,ZL)):
+                if x.p<(K.rt if q_=='1' else K.y):continue
+                X_1=x.X(k_)+(-44 if q_=='1' else 48);Y_1=x.Y(M(p_))+(-8 if q_=='1' else 26);d.ellipse([X_1-25,Y_1-25,X_1+25,Y_1+25],fill=RD if q_=='1' else G2,outline=(255,255,255),width=4);tx(d,X_1,Y_1,q_,F(36,1),(255,255,255),'mm')
+        if 'lt' in o and x.p>K.z+.5:x.circ(K.z,M(RT),RD,26);tg(K.z,RT,'LOW TERAKHIR',RD,-50,27)
+        if 'ab' in o and x.p>K.e+.5:tg(K.e+1,3651.0,'ATAS?' if b else 'BAWAH?',RD,30,34);tg(K.z+3,RT,'BAWAH?' if b else 'ATAS?',G2,-40,34)
         if 'tlc' in o:
             for k in(1,7,K.l1):
                 if x.p>k+.8:x.circ(k,M(bw(k)),AM,20)
@@ -208,7 +217,7 @@ def buat(i):
         if 'S!' in o:
             if x.p>K.e-.4:tg(K.e+3.3,K.S1,'PECAH',PU,0,25)
             if x.p>K.e+.6:tg(K.e+3.3,S2,'PECAH',PU,0,25)
-        if 'punca' in o and 'ab' not in o and x.p<K.y-1:x.txt(K.z+4.5,M((ZL+RT)/2),'PUNCA',36,G2,'lm')
+        if 'punca' in o and 'ab' not in o and 'dua' not in o and K.z+.5<x.p<K.y-1:x.txt(K.z+4.5,M((ZL+RT)/2),'PUNCA',36,G2,'lm')
         if 'asal' in o:kotak(K.z,K.b1,RT,3657.4,G2);tg(K.z-3,3657.0 if 0 else RT,'FRESH',G2,-30,28)
         if 'eng' in o and x.p>K.en+.6:kotak(K.y,K.en,3660.0,3657.6,wr);tg(K.y-1.5,RT,'ENGULFING FRESH',wr,-32,27)
         if 'mid' in o and x.p>K.mid+.6:kotak(K.midb,K.mid,3655.4,3653.7,(110,110,110));(tg(K.mid+1.2,3655.4,('RETEST' if 'midr' in o else 'TENGAH JALAN'),(110,110,110),-34,26) if 'haram' not in o else None)
@@ -247,12 +256,12 @@ def buat(i):
     a,z=mula[ks],mula[ks+1];kk=[w.strip('.,') for w in kata[ks]];tn=T[ks][kk.index(nama)]-a if nama in kk else .8;jd='Support pecah > Resistance > Resistance' if b else 'Resistance pecah > Support > Support';bs=' '.join(nama)
     ent=T[je][next((x for x,w in enumerate(kata[je]) if w.lower().startswith('masuk')),0)];hr=[round(M(3658.1)+q*s,2) for q in (.34,.31,.36,.33,.02,0,.05,-.13,-.09,-.16)];mn=tm0+(K.en-3)*5;L=dict(dir=arah,h=hr,sl=M(3660.9),k=K.en,jam=f"{mn//60:02d}:{mn%60:02d}")
     kunci=lambda w:tt[next(x for x,q in enumerate(semua) if q.lower().startswith(w))]
-    V=dict(name='mr-maza-mt5-'+v['slug'],au=i,dur=round(dur-.03,2),C=C,under=under,over=over,tsave=tsave,cy=1200,wm=1110,cys=1200 if b else 1280,py=956 if b else 1042,papar=(mula[1],mula[2]) if v.get('papar') else None,pad=(12 if b else 8.4)*rg,top=(9.2 if not b and f in('dtop','hns') else 6.4)*rg,topb=(4.3 if b else 6.0)*rg,tm0=tm0,sp=min(18.1,840/len(C)),cta=(9999,),pos=[],P=P2,HD=HD,CAP=[],steps=[(q,tsave+k*.2) for k,q in enumerate(v['steps'])],
+    V=dict(name='mr-maza-mt5-'+v['slug'],au=i,dur=round(dur-.03,2),C=C,under=under,over=over,tsave=tsave,cy=1200,wm=1110,cys=1200 if b else 1280,py=956 if b else 1042,papar=(mula[1],mula[2]) if v.get('papar') else None,pad=(12 if b else 8.4)*rg,top=(9.2 if not b and f in('dtop','hns') else 6.4)*rg,topb=(4.3 if b else 6.0)*rg,tm0=tm0,sp=min(18.1,840/len(C)),cta=(9999,),pos=[],P=P2,HD=HD,CAP=[],steps=list(zip(v['steps'],lk)),
      symn='Gold Spot (simulasi)',disc='SIMULASI. Tak semua setup jadi. Trading berisiko.',foot='Pendidikan sahaja, bukan nasihat kewangan   |   @asyrafmazaofficial',
-     hook=(hk,(*v['hook'],'Setup '+nama,g),(kunci('tonton'),kunci('video'),kunci('sampai'))),tmap=[[0,0],[1000,1000]],
-     lapis=[dict(L,a=0,b=1.6,z=hk),dict(L,belah=1,a=ent,b=ent+2,z=tsave)],
-     sisip=dict(a=a,b=z,beku=hk-.1,hd=[(0,'SETUP MAZA',BKB)],kad=[(0,('SETUP MAZA',bs,'',g)),(max(.35,tn),('SETUP MAZA',bs,jd,g))],huruf=[(max(.35,tn),K.z-2.4,M(3659.7),R_,AM),(max(.35,tn)+.3,K.z-.4,M(3654.3 if f!='side' else 3653.6),S_,PU),(max(.35,tn)+.6,K.z+.8,M(3652.3),S_,PU)]),
-     hot=('MAZA','LAYER','PUNCA','Save','SRR','RSS','live'),hits=[(tt[max(3,len(v['hook'][0].split())-1)],2)],clicks=[kunci('tonton')]+[l+q*.2 for l in(0,ent) for q in range(10)]+[tsave],dings=[a+max(.35,tn),mula[je-1]+.6])
+     hook=(hk,(*v['hook'],'Setup '+nama,v.get('kad',g)),(kunci('tonton'),kunci('video'),kunci('sampai'))),tmap=[[0,0],[1000,1000]],
+     lapis=[dict(L,a=.6,b=2.0,z=hk,senyap=1),dict(L,belah=1,a=ent,b=ent+2,z=tsave)],
+     sisip=dict(a=a,b=z,beku=hk-.1,p=K.en+.95,hd=[(0,'SETUP MAZA',BKB)],kad=[(0,('SETUP MAZA',bs,'',g)),(max(.35,tn),('SETUP MAZA',bs,jd,g))],huruf=[(max(.35,tn),K.z-2.4,M(3659.7),R_,AM),(max(.35,tn)+.3,K.z-.4,M(3654.3 if f!='side' else 3653.6),S_,PU),(max(.35,tn)+.6,K.z+.8,M(3652.3),S_,PU)]),
+     hot=('MAZA','LAYER','PUNCA','Save','SRR','RSS','live'),hits=[(tt[max(3,len(v['hook'][0].split())-1)],2)],clicks=[kunci('tonton')]+[l+q*.2 for l in(.6,ent) for q in range(10)]+[tsave],dings=[a+max(.35,tn),mula[je-1]+.6])
     cp=[]
     for q,w in zip(kata,T):cp+=kapsyen(q,w)
     V['CAP']=[(0,' ')]+cp if cp[0][0]>0 else cp
@@ -260,9 +269,9 @@ def buat(i):
         # hentaman ikut permulaan ayat; pembukaan 3 saat berbeza ikut gaya
         V['hits']=V['hits'][:1]+[(round(mula[j]+.14,2),2) for j in range(1,je+1) if j!=ks]
         l0=V['lapis'][0];w=[p for p in V['P'] if p[0]>=hk-.06]
-        if g==2:V['P']=[(0,K.e+.3),(1.5,K.en+.95),(hk-1,K.E+.999)]+w;l0.update(a=1.45,b=2.6)
+        if g==2:V['P']=[(0,K.e+.9),(1.5,K.en+.95),(hk-1,K.E+.999)]+w;l0.update(a=1.45,b=2.6)
         elif g==3:V['P']=[(0,K.en+1.3),(hk*.62,K.E+.999)]+w;l0.update(a=0,b=.02)
-        elif g==4:V['P']=[(0,K.e+.6),(1.9,K.en+.95),(hk-.9,K.E+.999)]+w;l0.update(a=1.85,b=2.9)
+        elif g==4:V['P']=[(0,K.e+.9),(1.9,K.en+.95),(hk-.9,K.E+.999)]+w;l0.update(a=1.85,b=2.9)
         V['clicks']=[q for q in V['clicks'] if q>=2.05 or g==1]
         V['kilat']=[]   # Maza AI 1 Jan 2027: tiada flash kuning penuh skrin dan tiada zoom yang memotong label SIMULASI
     V['EM']=(ema(C,14,-1.8*s),ema(C,40,-3*s));return V
