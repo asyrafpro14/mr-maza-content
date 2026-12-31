@@ -325,3 +325,7 @@
 - 50/50 video seeding Blueprint Top Trader siap: format engulfing yang Asyraf luluskan (hook, desire, setup SRR/RSS, CTA webinar 20 hingga 22 Jan). Skrip: `engine/mt5/naskhah_ads1.py`, `naskhah_seed2.py`, `naskhah_seed3.py`.
 - Idea NOOB vs PRO (reel yang Asyraf hantar): 8 video guna sudut ini atas chart MT5. Pengajaran reel: 50 sudut berbeza, bukan satu ad ditukar warna; semak juga page destinasi, bukan salahkan algoritma.
 - Teknik suara jimat: 3 skrip satu rakaman ElevenLabs, dipotong ikut masa perkataan. Masa perkataan PERTAMA selepas tag tidak boleh dipercayai (lari hingga 0.96 s): cari titik mula sebenar dari bunyi sebelum potong.
+
+## 2026-12-31 (22:30): mp3 batch mt5-7 sudah diterima
+- Asyraf attach suara_batch_mt5-7b.mp3 dalam sesi GM (265.4 s, sepadan dengan engine/mt5/durasi7.json). Disimpan di `skrip/2026-12-31-suara_batch_mt5-7b.mp3`.
+- Video Editor (Rizal), run 1 Jan 1:22 petang: render batch mt5-7 DAHULU walaupun stok 15 atau lebih (jangan log "stok cukup" sebelum batch ini siap): `MT5_TARIKH=2027-01-01 KILANG=masa7.json python3 render.py video batch7 ../../skrip/2026-12-31-suara_batch_mt5-7b.mp3 durasi7.json`, kemudian `python3 caption7.py`. Semak fail siap seperti biasa, tambah ke queue sebagai sedia, kemudian teruskan produksi biasa jika stok masih bawah sasaran.
