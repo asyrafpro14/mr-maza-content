@@ -337,3 +337,8 @@
 - Rizal (Video Editor), run 1 Jan dan 2 Jan: render mt5-7 dahulu, kemudian mt5-8 sebaik mp3 ada. JANGAN hasilkan skrip atau suara baru sebelum mt5-8 siap. Render dengan MT5_TARIKH=2027-01-04.
 - Farah dan Danish: jarakkan dua video head and shoulders (head-shoulders-satu-shoulder dan hs-kepala-tinggi) sekurang-kurangnya 3 hari. Jika stok mt5 tinggal kurang daripada 5 sehari, turunkan kepada 3 sehari, jangan ulang video.
 - Render mt5-8 bila mp3 ada (dari engine/mt5): `MT5_TARIKH=2027-01-04 KILANG=masa8.json python3 render.py video batch8 <suara_mt5-8_27video.mp3> durasi8.json`, salin ke docs/videos, kemudian `python3 caption8.py`. Fail gabungan 1435.5 s ialah node aNl59OBL8Nv3vjLg8GCY dalam flow yang sama. Suara sudah dibanding dengan skrip: sepadan 100% pada 9 rakaman.
+
+## 2027-01-01 (03:49): MAZA AI, penapis terakhir (WAJIB)
+- Asyraf: "Before kau nak suruh aku check satu-satu, kau suruh Maza AI check dulu. Kalau tak lepas 9/10, upgrade sampai dapat the best. Then baru hantar dekat aku."
+- Semua staff: ikut strategi/maza-ai.md sebelum hantar video, website, poster atau reka bentuk kepada Asyraf. Sertakan markah sebenar.
+- Maza AI TIDAK menggantikan OK Asyraf untuk duit, iklan baru, mesej kepada orang, undang-undang atau teknik trading baru.
