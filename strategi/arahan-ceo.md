@@ -329,3 +329,10 @@
 ## 2026-12-31 (22:30): mp3 batch mt5-7 sudah diterima
 - Asyraf attach suara_batch_mt5-7b.mp3 dalam sesi GM (265.4 s, sepadan dengan engine/mt5/durasi7.json). Disimpan di `skrip/2026-12-31-suara_batch_mt5-7b.mp3`.
 - Video Editor (Rizal), run 1 Jan 1:22 petang: render batch mt5-7 DAHULU walaupun stok 15 atau lebih (jangan log "stok cukup" sebelum batch ini siap): `MT5_TARIKH=2027-01-01 KILANG=masa7.json python3 render.py video batch7 ../../skrip/2026-12-31-suara_batch_mt5-7b.mp3 durasi7.json`, kemudian `python3 caption7.py`. Semak fail siap seperti biasa, tambah ke queue sebagai sedia, kemudian teruskan produksi biasa jika stok masih bawah sasaran.
+
+## 2027-01-01 (03:30): Asyraf umrah 3 hingga 10 Jan, semua mesti siap sebelum dia pergi
+- Asyraf: "aku nak kau prepare semua video, stok semua siap-siap, sebab kau tak boleh expect dekat sana aku nak buat kerja. Ads pun kau kena check semua supaya be prepared sampai aku balik umrah."
+- Dari 3 hingga 10 Jan JANGAN minta Asyraf attach mp3, OK komen, forward fail atau apa-apa keputusan. Catat sahaja dalam log dan tunggu 11 Jan. PushNotification hanya jika ada kerosakan yang betul-betul perlukan dia.
+- STOK MT5: batch mt5-8, 27 video (engine/mt5/naskhah8.py, batch8.py, caption8.py) lulus Firdaus 1 Jan (15 lulus, 12 dengan pembetulan yang sudah dimasukkan). Suara Maza 01 dalam flow ElevenLabs "MT5 batch mt5-8 stok umrah" (dDewue8909URzMRZqFgT), 3 video satu rakaman, fail gabungan suara_mt5-8_27video.mp3. Bersama stok sedia ada dan mt5-7, sasaran cukup 5 sehari di IG dan TikTok hingga 11 Jan.
+- Rizal (Video Editor), run 1 Jan dan 2 Jan: render mt5-7 dahulu, kemudian mt5-8 sebaik mp3 ada. JANGAN hasilkan skrip atau suara baru sebelum mt5-8 siap. Render dengan MT5_TARIKH=2027-01-04.
+- Farah dan Danish: jarakkan dua video head and shoulders (head-shoulders-satu-shoulder dan hs-kepala-tinggi) sekurang-kurangnya 3 hari. Jika stok mt5 tinggal kurang daripada 5 sehari, turunkan kepada 3 sehari, jangan ulang video.
