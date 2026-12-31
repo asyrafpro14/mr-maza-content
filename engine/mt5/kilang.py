@@ -210,7 +210,7 @@ def buat(i):
         if 'tuc' in o:
             for k in(4,11):
                 if x.p>k+.8:x.circ(k,M(at(k)),AM,20)
-        if 'tl!' in o and x.p>K.b1+1:tg(min(K.e+5.5,36),3657.6,'TRENDLINE PECAH',RD,0,27)
+        if 'tl!' in o and x.p>next((k for k in range(K.b1,K.e+1) if Cr[k][3]<bw(k)),K.e)+.85:tg(min(K.e+5.5,36),3657.6,'TRENDLINE PECAH',RD,0,27)
         if 'tu!' in o and x.p>K.z+.5:tg(K.z-1,RT,'KENA TEMBUS',RD,-34,27)
         if 'R!' in o and 'top1' not in o and x.p>K.z+.6:tg(K.z-2.6,RT,('LOW BARU' if b else 'HIGH BARU'),AM,-30,27)
         if 'moment' in o and x.p>K.b1+.5:kotak(K.b1,min(int(x.p),K.e),3660.1,min(3659,max(3651.3,3660-2.4*(x.p-K.b1))),RD if not b else BLU)

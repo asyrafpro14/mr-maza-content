@@ -58,6 +58,8 @@ Asas: 24 video mt5, 27 hingga 31 Dis, dibaca 31 Dis malam. Umur berbeza, jadi in
 - **Nilai terlalu awal.** Video 3 hingga 12 jam tak boleh dibanding dengan video 4 hari.
 - **Instagram: skip 3 saat 75%** pada minggu 20 hingga 26 Dis (gaya lama). Prestasi IG untuk mt5 belum dilaporkan; jangan anggap sama dengan TikTok.
 
+- **Batch mt5-8 tersekat 8/10 (Maza AI, 1 Jan).** Gambar sudah dibaiki lima kali, tetapi skripnya satu acuan. Batch seterusnya WAJIB: (a) susun atur 3 saat pertama berbeza antara video, bukan warna kad sahaja; kad hook maksimum 3 saat; (b) sekurang-kurangnya 1 daripada 5 video tunjuk SL kena atau setup tak jadi, dan kenapa; (c) bahagian tengah sekurang-kurangnya 8 variasi ayat; (d) "Maza percaya" maksimum 1 daripada 3 video; (e) chart tak boleh beku lebih 3 saat (ukur dengan ffmpeg freezedetect); (f) nilai 2 video contoh dengan Maza AI SEBELUM rakam suara satu batch.
+
 ## 5. Contoh kerja: trendline + RSS
 **Biasa:** "Nak tahu cara Maza guna trendline? Tonton sampai habis." Chart rangka sama, terang definisi, hujungnya "Like, share, tag kawan".
 Masalah: tiada pertembungan, rupa sama macam semalam, tiada sebab untuk hantar kepada sesiapa.

@@ -352,3 +352,4 @@
 - Contoh dalam playbook ialah draf, bukan bahan sedia siar.
 - PERKATAAN "LIVE" (format disahkan Asyraf dalam HQ, 1 Jan 03:34): jangan tulis atau sebut "belajar live dengan Maza". Guna "belajar dengan Maza". "Live" hanya untuk bahagian yang Maza sendiri hadir.
 - TAHAN `rahsia-tournament-rss` (mt5-7): skrip kata RSS ialah rahsia Maza masa World Trading Tournament, tetapi caption queue sedia ada kata Maza tak trade gold masa tu sebab tiada setup. Rizal: selepas render, status `menunggu-semakan`. Jangan siar di IG atau TikTok sehingga Asyraf sahkan.
+- MT5-8 (27 video): status `menunggu-semakan`. Struktur dan padanan suara disemak Firdaus, markah Maza AI 8/10. JANGAN siar dan jangan tukar status sehingga Asyraf balas OK. Bila OK: tukar status dan tiktok_status kepada `sedia`, jangan siar dua video dengan warna kad hook sama berturut-turut.
