@@ -330,15 +330,25 @@
 - Asyraf attach suara_batch_mt5-7b.mp3 dalam sesi GM (265.4 s, sepadan dengan engine/mt5/durasi7.json). Disimpan di `skrip/2026-12-31-suara_batch_mt5-7b.mp3`.
 - Video Editor (Rizal), run 1 Jan 1:22 petang: render batch mt5-7 DAHULU walaupun stok 15 atau lebih (jangan log "stok cukup" sebelum batch ini siap): `MT5_TARIKH=2027-01-01 KILANG=masa7.json python3 render.py video batch7 ../../skrip/2026-12-31-suara_batch_mt5-7b.mp3 durasi7.json`, kemudian `python3 caption7.py`. Semak fail siap seperti biasa, tambah ke queue sebagai sedia, kemudian teruskan produksi biasa jika stok masih bawah sasaran.
 
-## 2027-01-01 (03:30): Asyraf umrah 3 hingga 10 Jan, semua mesti siap sebelum dia pergi
-- Asyraf: "aku nak kau prepare semua video, stok semua siap-siap, sebab kau tak boleh expect dekat sana aku nak buat kerja. Ads pun kau kena check semua supaya be prepared sampai aku balik umrah."
+## 2027-01-01 (03:30): Mod autopilot 3 hingga 10 Jan, semua mesti siap awal
+- Asyraf minta semua video, stok dan semakan ads siap sebelum tempoh ini, supaya kerja berjalan sendiri.
 - Dari 3 hingga 10 Jan JANGAN minta Asyraf attach mp3, OK komen, forward fail atau apa-apa keputusan. Catat sahaja dalam log dan tunggu 11 Jan. PushNotification hanya jika ada kerosakan yang betul-betul perlukan dia.
-- STOK MT5: batch mt5-8, 27 video (engine/mt5/naskhah8.py, batch8.py, caption8.py) lulus Firdaus 1 Jan (15 lulus, 12 dengan pembetulan yang sudah dimasukkan). Suara Maza 01 dalam flow ElevenLabs "MT5 batch mt5-8 stok umrah" (dDewue8909URzMRZqFgT), 3 video satu rakaman, fail gabungan suara_mt5-8_27video.mp3. Bersama stok sedia ada dan mt5-7, sasaran cukup 5 sehari di IG dan TikTok hingga 11 Jan.
+- STOK MT5: batch mt5-8, 27 video (engine/mt5/naskhah8.py, batch8.py, caption8.py) lulus Firdaus 1 Jan (15 lulus, 12 dengan pembetulan yang sudah dimasukkan). Suara Maza 01 dalam flow ElevenLabs "MT5 batch mt5-8" (dDewue8909URzMRZqFgT), 3 video satu rakaman, fail gabungan suara_mt5-8_27video.mp3. Bersama stok sedia ada dan mt5-7, sasaran cukup 5 sehari di IG dan TikTok hingga 11 Jan.
 - Rizal (Video Editor), run 1 Jan dan 2 Jan: render mt5-7 dahulu, kemudian mt5-8 sebaik mp3 ada. JANGAN hasilkan skrip atau suara baru sebelum mt5-8 siap. Render dengan MT5_TARIKH=2027-01-04.
 - Farah dan Danish: jarakkan dua video head and shoulders (head-shoulders-satu-shoulder dan hs-kepala-tinggi) sekurang-kurangnya 3 hari. Jika stok mt5 tinggal kurang daripada 5 sehari, turunkan kepada 3 sehari, jangan ulang video.
-- Render mt5-8 bila mp3 ada (dari engine/mt5): `MT5_TARIKH=2027-01-04 KILANG=masa8.json python3 render.py video batch8 <suara_mt5-8_27video.mp3> durasi8.json`, salin ke docs/videos, kemudian `python3 caption8.py`. Fail gabungan 1435.5 s ialah node aNl59OBL8Nv3vjLg8GCY dalam flow yang sama. Suara sudah dibanding dengan skrip: sepadan 100% pada 9 rakaman.
+- Render mt5-8 SELESAI dalam sesi CEO 1 Jan. Rizal: jangan render semula mt5-8. Suara sudah dipotong (ayat "belajar LIVE" dibuang), jadi masa8.json dan durasi8.json tidak lagi sepadan dengan mp3 asal.
 
 ## 2027-01-01 (03:49): MAZA AI, penapis terakhir (WAJIB)
 - Asyraf: "Before kau nak suruh aku check satu-satu, kau suruh Maza AI check dulu. Kalau tak lepas 9/10, upgrade sampai dapat the best. Then baru hantar dekat aku."
 - Semua staff: ikut strategi/maza-ai.md sebelum hantar video, website, poster atau reka bentuk kepada Asyraf. Sertakan markah sebenar.
 - Maza AI TIDAK menggantikan OK Asyraf untuk duit, iklan baru, mesej kepada orang, undang-undang atau teknik trading baru.
+
+## 2027-01-01 (04:28): LATIHAN STAFF, baca playbook sebelum kerja (WAJIB)
+- Asyraf: "semua staff yang ada ni, aku nak kau pergi hantar diorang pergi training untuk upgrade ilmu yang paling tinggi."
+- Setiap staff baca SATU playbook bidangnya dalam `strategi/latihan/` sebelum mula kerja, dan jawab senarai semaknya sebelum hantar:
+  - video.md: Rizal, Danish, Farah, Firdaus. iklan.md: Kamal, Farah. jualan.md: Zara. content.md: Nadia, Aina. ib-pengurusan.md: Hakim, Syafiq, semua GM. app-website.md: Imran, Faris, Luqman.
+- Jika playbook bercanggah dengan arahan-ceo.md, CLAUDE.md, engine README atau semakan-srr.md, playbook KALAH. Playbook tidak meluluskan belanja, iklan, mesej kepada orang luar atau teknik trading baru.
+- Belajar terus: bila data sendiri buktikan satu peraturan salah, tulis satu baris dalam log "Playbook <nama>: <peraturan>, <data>". CEO kemas kini playbook, bukan staff.
+- Contoh dalam playbook ialah draf, bukan bahan sedia siar.
+- PERKATAAN "LIVE": sehingga Asyraf sahkan format kelas, jangan tulis atau sebut "belajar live dengan Maza" dalam bahan BARU. Guna "belajar dengan Maza".
+- TAHAN `rahsia-tournament-rss` (mt5-7): skrip kata RSS ialah rahsia Maza masa World Trading Tournament, tetapi caption queue sedia ada kata Maza tak trade gold masa tu sebab tiada setup. Rizal: selepas render, status `menunggu-semakan`. Jangan siar di IG atau TikTok sehingga Asyraf sahkan.

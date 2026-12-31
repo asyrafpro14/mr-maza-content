@@ -28,7 +28,7 @@ def fx(fn,dur,clicks,dings,hits):
     w=wave.open(fn,'wb');w.setparams((1,2,sr,0,'NONE',''));w.writeframes((np.clip(x,-1,1)*32767).astype('<i2').tobytes());w.close()
 def enc(a):
     b,v,j,f0,f1=a;V=importlib.import_module(b).ALL[v]()
-    q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','22','-preset','fast','-threads','1','-pix_fmt','yuv420p',f'{OUT}/r{v}_{j}.mp4'],stdin=subprocess.PIPE)
+    q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-b:v','1200k','-maxrate','2400k','-bufsize','4800k','-preset','fast','-threads','1','-pix_fmt','yuv420p',f'{OUT}/r{v}_{j}.mp4'],stdin=subprocess.PIPE)
     for k in range(f0,f1):q.stdin.write(frame(k/30,V).tobytes())
     q.stdin.close();return q.wait()
 if __name__=='__main__':

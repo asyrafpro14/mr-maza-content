@@ -33,7 +33,9 @@ class Ctx:
     def on(s,a,b=999):return a<=s.t<b
     def line(s,k0,k1,v,c,lab=None,side='l',w=3):
         s.d.line([s.X(k0),s.Y(v),s.X(k1) if k1 is not None else XR,s.Y(v)],fill=c,width=w)
-        if lab:tx(s.d,s.X(k0)-8 if side=='l' else XR-10,s.Y(v)+(0 if side=='l' else -19),lab,F(28,1),c,'rm',4)
+        if lab:
+            if side=='l':a=s.X(k0)-8;w_=F(28,1).getlength(lab);s.d.rectangle([a-w_-4,s.Y(v)-16,a+4,s.Y(v)+16],fill=(255,255,255,235))
+            tx(s.d,s.X(k0)-8 if side=='l' else XR-10,s.Y(v)+(0 if side=='l' else -19),lab,F(28,1),c,'rm',4)
     def zone(s,k0,a,b,c,lab=None,z=29):
         s.d.rectangle([s.X(k0)-9,s.Y(max(a,b)),XR,s.Y(min(a,b))],fill=(*c,44),outline=c,width=3)
         if lab:tx(s.d,XR-10,s.Y((a+b)/2),lab,F(z,1),c,'rm',4)
@@ -57,9 +59,14 @@ def cta(d,t,tm):
             k=1.18-.18*min(1,(t-t0)/.15);cx=x+w/2
             d.rounded_rectangle([cx-w/2*k,338-38*k,cx+w/2*k,338+38*k],16,fill=c);tx(d,cx,338,s,F(int(44*k),1),(255,255,255),'mm')
         x+=w+16
+def tajuk(d,q,c,u=9):
+    # header duduk atas chart sahaja, tak masuk paksi harga; besar sekejap bila bertukar
+    z=54
+    while F(z,1).getlength(q)>842:z-=2
+    box(d,466,338,q,int(z*(1+.09*max(0,1-u/.22))),c,(255,255,255),905,22)
 def caption(d,t,CAP,hots,low,cy=None):
     c=[q for q in CAP if q[0]<=t][-1];hot=any(h in c[1] for h in hots)
-    z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,540,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),860,22)
+    z=int(60*(.88+.12*min(1,(t-c[0])/.12)));box(d,466,cy or (1290 if low else 1262),c[1],z,(0,0,0,235),GD if hot else (255,255,255),850,22)
 def lapis_aktif(V,T):
     """V['lapis']: entry berlapis gaya demo. dict(a,b=mula/habis tekan, z=tamat, dir, h=[harga], sl, k=candle entry)."""
     for l in V.get('lapis',()):
@@ -99,9 +106,9 @@ def hookcard(d,T,L,t2):
     d.rounded_rectangle([40,984,1040,984+h],24 if g!=4 else 4,fill=lt,outline=bk,width=6 if g!=4 else 12)
     tx(d,540,1036,a,fit(a,56),c1,'mm');tx(d,540,1120,b,fit(b,int(96*k)),c2,'mm')
     if n:tx(d,540,1179 if t2 else 1222,n,fit(n,30 if t2 else 40),c3,'mm')
-    q=[x for a_,x in zip(t2,("TONTON","TONTON VIDEO NI","TONTON VIDEO NI SAMPAI HABIS")) if T>=a_]
+    q=["TONTON VIDEO NI SAMPAI HABIS"] if t2 else []
     if q:
-        l=[a_ for a_ in t2 if T>=a_][-1];z_=1.1-.1*min(1,(T-l)/.15);w=F(int(44*z_),1).getlength(q[-1])/2+36
+        l=t2[0];z_=1+(.12*max(0,1-(T-l)/.3) if T>=l else 0);w=F(int(44*z_),1).getlength(q[-1])/2+36
         d.rounded_rectangle([540-w,1236-34*z_,540+w,1236+34*z_],16,fill=pl);tx(d,540,1236,q[-1],F(int(44*z_),1),(255,255,255),'mm')
 def frame(t,V):
     # V['selit']=(a,b,V1): guna carta V1 antara saat a dan b. V['tmap']: masa suara baru -> masa skrip asal (padan_masa.py). V['hook']=(tamat,L,t2)
@@ -137,8 +144,8 @@ def frame(t,V):
         if len(q)>1:d.line(q,fill=(216,216,216),width=2)
     x=Ctx(d,t,X,Y,pr);low=t>=V['tsave']
     if bl>.01:tx(d,452,Y(LO)-40,"@asyrafmazaofficial",F(36),(228,228,228),'mm')
-    elif not low:tx(d,452,1172,"@asyrafmazaofficial",F(44),(228,228,228),'mm')
-    else:tx(d,452,1030,"@asyrafmazaofficial",F(30),(215,215,215),'mm')
+    elif not low:tx(d,452,V.get('wm',1172),"@asyrafmazaofficial",F(44),(228,228,228),'mm')
+    else:tx(d,452,V['py']-40 if 'cys' in V else 1030,"@asyrafmazaofficial",F(30),(215,215,215),'mm')
     V['under'](x)
     for k in range(i+1):
         o,h,l,c=C[k] if k<i else cc;q=round(X(k));col=BLU if c>o else RED if c<o else BK
@@ -181,26 +188,28 @@ def frame(t,V):
         x_=170 if lp['dir']=='SELL' else 915;y_=1508+dv;r_=40 if tk_ else 50;d.ellipse([x_-r_,y_-r_,x_+r_,y_+r_],fill=(60,60,60,120),outline=(255,255,255,200),width=5)
     z=1
     th=T if 'tmap' in V else t
-    for q,win in V['hits']:z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],th))
+    for q,win in V.get('kilat',V['hits']):z=max(z,es([(q-.35,1),(q+.05,1.13),(q+.6,1.13),(q+1.1,1)],th))
     if z>1.002:
         w,h=W/z,H/z;y0=(H-h)*.35;im=im.resize((W,H),Image.BICUBIC,box=(W-w,y0,W,y0+h));d=ImageDraw.Draw(im,'RGBA')
-    for q,win in V['hits']:
+    for q,win in V.get('kilat',V['hits']):
         if q<=th<q+.3:d.rectangle([0,0,W,H],fill=(*(GD if win==2 else (30,190,90) if win else (235,30,30)),int(110*(1-(th-q)/.3))))
     if low and t<V.get('tkad',999):panel(d,t,V['steps'],V.get('py',1046))
     if si:
         for a_,k_,v_,q_,c_ in si['huruf']:
             if a_<=U<si.get('hurufhabis',99):
                 g=1.5-.5*min(1,(U-a_)/.18);x_,y_=X(k_),Y(v_);R_=27*g;d.ellipse([x_-R_,y_-R_,x_+R_,y_+R_],fill=c_,outline=(255,255,255),width=3);tx(d,x_,y_,q_,F(int(36*g),1),(255,255,255),'mm')
-        g=[q for q in si['hd'] if q[0]<=U][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
+        g=[q for q in si['hd'] if q[0]<=U][-1];tajuk(d,g[1],g[2])
         g=[q for q in si['kad'] if q[0]<=U][-1];hookcard(d,U-g[0],g[1],());return im
+    pp=V.get('papar')
+    if pp and pp[0]<=T<pp[1]:panel(d,T,[(q,pp[0]+.25+k*.35) for k,(q,_) in enumerate(V['steps'])],V['py'])
     kira=bl>.05
     if hk:hookcard(d,T,hk[1],hk[2]);return im
     sl=V.get('sela');sl=sl if sl and sl['a']<=T<sl['b'] else None
     if kira:pass
-    elif sl:g=[q for q in sl['hd'] if q[0]<=T-sl['a']][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
+    elif sl:g=[q for q in sl['hd'] if q[0]<=T-sl['a']][-1];tajuk(d,g[1],g[2])
     elif t>=V['cta'][0]:V.get('ctafn',cta)(d,t,V['cta'])
     else:
-        g=[q for q in V['HD'] if q[0]<=t][-1];box(d,540,338,g[1],54,g[2],(255,255,255),900,22)
-    if sl:caption(d,T-sl['a'],sl['cap'],V['hot'],low,1330 if bl>.5 else V.get('cy'))
-    else:caption(d,t,V['CAP'],V['hot'],low,1330 if bl>.5 else V.get('cy'))
+        g=[q for q in V['HD'] if q[0]<=t][-1];tajuk(d,g[1],g[2],t-g[0])
+    if sl:caption(d,T-sl['a'],sl['cap'],V['hot'],low,874 if bl>.5 else V.get('cys') if low and 'cys' in V else V.get('cy'))
+    else:caption(d,t,V['CAP'],V['hot'],low,874 if bl>.5 else V.get('cys') if low and 'cys' in V else V.get('cy'))
     return im

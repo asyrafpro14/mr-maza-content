@@ -2,6 +2,8 @@
 
 Repo ini ialah "pejabat" staff Claude untuk Mr Maza (Asyraf), pengasas Trade Like Maza (komuniti trading XAUUSD, Malaysia). Ia **public**: jangan simpan data client, link IB, token, password atau apa-apa maklumat sulit di sini.
 
+**Sebelum mula apa-apa kerja: baca playbook bidang kau dalam `strategi/latihan/`** (video, iklan, jualan, content, ib-pengurusan, app-website). Senarai siapa baca apa: strategi/arahan-ceo.md, 1 Jan 2027 04:28. Arahan CEO mengatasi playbook.
+
 ## Struktur
 - `queue.json`: giliran video. `status`: `menunggu-semakan` (belum lulus), `sedia` (boleh post), `posted`.
 - `docs/videos/*.mp4`: video awam, dihos oleh GitHub Pages di `https://asyrafpro14.github.io/mr-maza-content/videos/<slug>.mp4` (URL ini yang diberi kepada Instagram).
