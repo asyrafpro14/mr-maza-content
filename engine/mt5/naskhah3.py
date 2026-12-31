@@ -1,0 +1,95 @@
+"""Batch mt5-3 (stok ke 30, 28 Dis 2026): momentum, huruf R, falling wedge, channel turun, 3 soalan buy, cari punca, kejar candle biru.
+Bentuk sama dengan naskhah2.py. Lihat kilang.py (dijana melalui batch3.py)."""
+H="[hyped, high energy, excited, strong voice, natural pace] "
+T="[calm, relaxed, teaching a friend, unhurried] "
+P="[explaining slowly and clearly] "
+C="[confident] "
+Z="Tonton video ni sampai habis!"
+E=('E',0)
+CTA=" Like, share, tag member {}. Link kat bio, claim tujuh ebook dengan tujuh e-video percuma."
+N=[
+dict(slug='momentum-satu-warna',buy=0,front='gen',hook=("NAK TAHU CARA MAZA BACA","MOMENTUM YANG KUAT?"),steps=("R pecah, high baru","Merah SATU WARNA pecah 2 support","Sell kat punca je"),
+ tajuk="Cara Maza baca momentum yang kuat",B=[
+ (H+"Nak tahu cara Maza baca momentum yang betul-betul kuat?! "+Z,),
+ (T+"Masa dua support ni pecah, cuba kau kira warna candle dia.","KIRA WARNA CANDLE",('e',.98),'S12 moment'),
+ ("Merah, merah, merah. Satu warna je, tak bagi can langsung. Tu momentum yang Maza nak.","SATU WARNA = MOMENTUM",('e',.98),'S12 S! moment'),
+ ("Kalau merah, biru, merah, biru, tersekat-sekat, Maza skip je. Yang Maza layan, momentum dalam setup R S S.",),
+ (P+"Tapi momentum je tak cukup. Mula-mula resistance kena pecah dulu. High baru.","RESISTANCE PECAH DULU",('z',1),'R R!'),
+ ("Support yang pecah tu pulak, haram zone. Jangan gatal tangan sell kat situ.","HARAM ZONE",('e',1.5),'haram S! moment'),
+ ("Maza tunggu dia naik balik sampai punca. Engulfing fresh keluar kat situ...","TUNGGU KAT PUNCA",('en',.98),'haram punca eng'),
+ (C+"baru Maza masuk. Sepuluh layer, risk dah kira siap-siap.",'ENTRY'),
+ (T+"Lepas ni sebelum tekan sell, kira warna candle dulu.","KIRA WARNA DULU",E,'S12 punca'),
+ ("Save setup R S S ni."+CTA.format("yang suka sell market merangkak"),'SAVE')]),
+dict(slug='huruf-r-dalam-rss',buy=0,front='gen',hook=("NAK TAHU HURUF YANG RAMAI","TERTINGGAL DALAM RSS?"),steps=("R: resistance pecah, high baru","S, S: merah pecah 2 support","Sell kat punca, bukan level pecah"),
+ tajuk="Huruf yang ramai tertinggal dalam RSS",B=[
+ (H+"Nak tahu huruf yang ramai tertinggal dalam setup R S S?! "+Z,),
+ (T+"Ramai nampak dua support pecah, terus panggil R S S. Terus sell.","2 SUPPORT PECAH = RSS?",('e',.98),'S12 moment'),
+ ("Bro, mana R dia?","MANA R DIA?",('e',.98),'S12'),
+ ("R tu resistance pecah. Kalau tak ada, Maza tak kira.",),
+ (P+"Harga kena naik dulu, pecah resistance, buat high baru.","R: RESISTANCE PECAH",('z',1),'R R!'),
+ ("Pastu merah je, pecah support satu, pecah support dua. R, S, S. Baru cukup.","S, S: 2 SUPPORT PECAH",('e',.98),'S12 S! moment'),
+ ("Support yang pecah tu haram zone. Maza tunggu dia naik balik kat punca.","HARAM ZONE. TUNGGU",('en',.98),'haram punca eng'),
+ (C+"Engulfing fresh keluar, Maza masuk. Sepuluh layer, risk dah kira dulu.",'ENTRY'),
+ (T+"Malam ni buka balik semua R S S kau. Check satu-satu, ada R tak?","ADA R TAK?",E,'S12 punca'),
+ ("Save setup R S S ni."+CTA.format("yang R S S dia tak ada R"),'SAVE')]),
+dict(slug='falling-wedge-srr',buy=1,front='wedge',h1=3657.6,hook=("NAK TAHU CARA MAZA BUY","FALLING WEDGE?"),steps=("Tembus bawah wedge, low baru","Biru pecah 2 resistance","Buy kat punca"),
+ tajuk="Cara Maza buy falling wedge",B=[
+ (H+"Nak tahu cara Maza buy falling wedge?! "+Z,),
+ (T+"Ni wedge turun. Dua garisan, makin lama makin sempit.","MAKIN SEMPIT",('z',.05),'tl tu'),
+ ("Ramai buy terus bila dia pecah garisan atas. Maza tak. Maza cari S R R dulu.","MAZA CARI SRR DULU",('e',.6),'tl tu tl!'),
+ ("Dalam wedge ni sebenarnya ada S R R.",),
+ (P+"Kat bawah ni dia tembus kejap. Low baru, support pecah.","SUPPORT PECAH",('z',1),'tl tu R R!'),
+ ("Pastu biru satu warna, terus pecah dua resistance.","2 RESISTANCE PECAH",('e',.98),'tl S12 S! moment'),
+ ("Wedge pecah tu amaran je. Resistance yang pecah tu haram zone. Maza tunggu dia turun balik kat punca.","AMARAN JE. TUNGGU",('en',.98),'tl haram punca eng'),
+ (C+"Engulfing fresh keluar, Maza masuk. Sepuluh layer, risk dah kira siap-siap.",'ENTRY'),
+ (T+"Pattern bagi hint. S R R bagi tempat masuk.","PATTERN HINT, SRR ENTRY",E,'tl punca'),
+ ("Save setup S R R ni."+CTA.format("yang suka kejar wedge pecah"),'SAVE')]),
+dict(slug='channel-turun-srr',buy=1,front='channel',h1=3656.7,hook=("NAK TAHU CARA MAZA BUY","BILA CHANNEL TURUN PECAH?"),steps=("Tembus bawah, low baru","Naik pecah 2 resistance","Buy kat punca"),
+ tajuk="Cara Maza buy bila channel turun pecah",B=[
+ (H+"Nak tahu cara Maza buy bila channel turun pecah?! "+Z,),
+ (T+"Ni channel turun. Garisan atas dengan bawah, harga main kat tengah.","CHANNEL TURUN",('z',.05),'tl tu'),
+ ("Lepas tu dia tembus bawah kejap, pastu terus naik, keluar ikut atas.","TEMBUS BAWAH, NAIK ATAS",('e',.6),'tl tu tl!'),
+ ("Ha, dalam ni ada S R R.",),
+ (P+"Masa dia tembus bawah tu, support pecah. Low baru.","SUPPORT PECAH",('z',1),'tl tu R R!'),
+ ("Masa dia naik, biru je, dua resistance pecah.","2 RESISTANCE PECAH",('e',.98),'tl S12 S! moment'),
+ ("Garisan atas channel dengan resistance yang pecah tu haram zone. Maza tak buy situ. Maza tunggu dia turun balik kat punca.","HARAM ZONE. TUNGGU PUNCA",('en',.98),'tl haram punca eng'),
+ (C+"Engulfing keluar, baru Maza masuk. Sepuluh layer, risk dah kira dulu.",'ENTRY'),
+ (T+"Channel tu cerita dia. S R R tu tempat dia.","CHANNEL: CERITA. SRR: TEMPAT",E,'tl punca'),
+ ("Save setup S R R ni."+CTA.format("yang buy kat atas channel"),'SAVE')]),
+dict(slug='tiga-soalan-sebelum-buy',buy=1,front='gen',hook=("NAK TAHU 3 SOALAN MAZA","SEBELUM TEKAN BUY?"),steps=("Support dah pecah? Low baru?","Biru pecah 2 resistance?","Dah sampai punca?"),
+ tajuk="3 soalan Maza sebelum tekan buy",B=[
+ (H+"Nak tahu tiga soalan yang Maza tanya sebelum tekan buy?! "+Z,),
+ (T+"Tengok chart ni. Dia jatuh laju. Ramai dah gatal nak tangkap bawah, terus buy.","GATAL NAK BUY?",('z',.5),''),
+ ("Tahan dulu. Maza tanya tiga soalan. Semua jawab ya, baru Maza layan.","3 SOALAN DULU",('z',.9),''),
+ ("Ni semua soalan S R R.",),
+ (P+"Soalan satu. Support dah pecah? Dah ada low baru?","1. LOW BARU DAH ADA?",('z',1),'R R!'),
+ ("Soalan dua. Biru satu warna, pecah dua resistance?","2. PECAH 2 RESISTANCE?",('e',.98),'S12 S! moment'),
+ ("Soalan tiga. Dah turun balik sampai punca? Bukan kat resistance yang pecah tu. Tu haram zone.","3. DAH SAMPAI PUNCA?",('en',.98),'haram punca eng'),
+ (C+"Tiga-tiga ya, engulfing fresh keluar, baru Maza masuk. Sepuluh layer, risk dah kira.",'ENTRY'),
+ (T+"Satu je jawab tak, Maza duduk diam.","SATU TAK? DUDUK DIAM",E,'S12 punca'),
+ ("Save tiga soalan S R R ni."+CTA.format("yang jari dia laju tekan buy"),'SAVE')]),
+dict(slug='cara-cari-punca',buy=0,front='gen',hook=("NAK TAHU CARA MAZA","CARI PUNCA BREAKOUT?"),steps=("Cari merah yang mula tolak dia jatuh","Tu punca breakout","Tunggu engulfing fresh kat situ"),
+ tajuk="Cara Maza cari punca breakout",B=[
+ (H+"Nak tahu cara Maza cari punca breakout?! "+Z,),
+ (T+"Dua support dah pecah. Ramai tanya, Maza sell kat mana? Bukan kat bawah ni.","BUKAN KAT BAWAH NI",('e',.98),'S12 moment'),
+ ("Support yang pecah tu haram zone. Maza naik atas, cari tempat dia mula jatuh.","NAIK ATAS. CARI PUNCA",('e',1.5),'haram S!'),
+ ("Tapi kena ada R S S dulu.",),
+ (P+"Resistance pecah dulu. Harga buat high baru.","RESISTANCE PECAH DULU",('z',1),'R R!'),
+ ("Pastu tengok candle merah yang mula-mula tolak dia jatuh, sampai dua support pecah. Situ la punca.","MERAH PERTAMA = PUNCA",('e',.98),'haram S12 S! moment punca'),
+ ("Maza tunggu dia naik balik sampai situ. Kena kali pertama, engulfing fresh keluar...","TUNGGU KAT PUNCA",('en',.98),'haram punca eng'),
+ (C+"baru Maza masuk. Sepuluh layer, risk dah kira siap-siap.",'ENTRY'),
+ (T+"Tempat dia mula jatuh. Tu je yang Maza cari.","TEMPAT DIA MULA JATUH",E,'haram punca'),
+ ("Save setup R S S ni."+CTA.format("yang tak jumpa punca"),'SAVE')]),
+dict(slug='kejar-candle-biru-besar',buy=1,front='gen',hook=("NAK TAHU KENAPA MAZA TAK KEJAR","CANDLE BIRU BESAR?"),steps=("Support pecah, low baru","Biru besar pecah 2 resistance","Tunggu dia turun ke punca"),
+ tajuk="Kenapa Maza tak kejar candle biru besar",B=[
+ (H+"Nak tahu kenapa Maza tak kejar candle biru yang besar?! "+Z,),
+ (T+"Candle biru besar-besar keluar berderet, tembus dua resistance. Semua orang terus buy.","SEMUA ORANG TERUS BUY",('e',.98),'S12 moment'),
+ ("Maza tak. Resistance yang baru pecah tu, haram zone.","MAZA TAK KEJAR",('e',1.5),'haram S!'),
+ ("Candle besar tu cuma satu bahagian dalam S R R.",),
+ (P+"Sebelum dia, support pecah dulu. Low baru.","SUPPORT PECAH DULU",('z',1),'R R!'),
+ ("Pastu biru je, satu warna, body close atas dua resistance. Tu la candle besar tadi.","2 RESISTANCE PECAH",('e',.98),'haram S12 S! moment'),
+ ("Maza tunggu dia turun balik, sampai kat punca dia mula naik. Engulfing fresh keluar kat situ...","TUNGGU KAT PUNCA",('en',.98),'haram punca eng'),
+ (C+"baru Maza masuk. Sepuluh layer, risk dah kira siap-siap.",'ENTRY'),
+ (T+"Orang kejar kat atas. Maza tunggu kat punca.","ORANG KEJAR, MAZA TUNGGU",E,'S12 punca'),
+ ("Save setup S R R ni."+CTA.format("yang asyik kejar candle biru"),'SAVE')]),
+]
