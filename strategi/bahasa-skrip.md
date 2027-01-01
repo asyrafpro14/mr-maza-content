@@ -125,3 +125,8 @@ Dalam teks untuk ElevenLabs tulis "S L" (berjarak) supaya disebut huruf demi hur
 - Visual: hentaman (`V['hits']`) pada kata kunci, dan jambatan desire tunjuk hasil cantik atas chart.
 - Jangan sebut "full margin" atau "mesti dapat"; guna "Maza percaya" dan "sharp entry".
 - Contoh: `engine/mt5/naskhah_ads1.py` + `ads_seed1.py`.
+
+## Tambahan Asyraf, 1 Jan 2027 (format CHAT)
+- "Direction dah betul", bukan "arah dah betul". "Kenapa SL dulu?", bukan "kenapa SL kena juga". "Tempat entry kau je yang salah", bukan "tempat masuk".
+- Suara mesti hype dan bertenaga, ikut rentak asli Maza (~2.9 perkataan sesaat, jeda pendek). Jangan lembut atau perlahan.
+- Contoh: engine/mt5/chat2.py (tag suara: [energetic, rapid, street hype coach], jeda dipadatkan, tempo 1.04).
