@@ -53,7 +53,7 @@ for i,x in enumerate(V):
     if x['cor']=='hs':jt='ls hd rs nl punca'
     B=[(H+x['hook']+' '+Z,),(D+x['jam'],x['jhd'],E,jt),(Q+x['pan'],x['phd'],x['ptar'],x['ptok']),(C+x['setup'],),
        (T+L[0],L[1],z,t1),(L[2],L[3],e,t2),(L[4],L[5],en,k3),(M+L[7],'ENTRY'),(P+x['akhir'],x['ahd'],E,'S12 punca'),
-       (S+f"Save setup {nm} ni! Like, share, tag member {x['tag']}! Nak belajar LIVE dengan Maza? Join webinar dua puluh hingga dua puluh dua Januari! Link kat bio!",'SAVE')]
+       (S+f"Save setup {nm} ni! Like, share, tag member {x['tag']}! Nak belajar dengan Maza? Join webinar dua puluh hingga dua puluh dua Januari! Link kat bio!",'SAVE')]
     SUARA.append('\n\n'.join(q[0] for q in B))
     n1=5+(i*3)%5 if x['cor']!='fl' else 7
     N.append(dict(slug=x['slug'],seed=9301+i*41,gaya=x['gaya'],n1=n1,n2=7+(i*5)%5,buy=b,hook=(x['h1'],x['h2']),steps=st,tajuk=x['h1']+' '+x['h2'],B=[(_papar(q[0]),*q[1:]) for q in B],**f))
