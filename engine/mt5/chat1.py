@@ -13,7 +13,15 @@ eng.tajuk=lambda d,q,*a,**k:None if not q.strip() else _taj(d,q,*a,**k)
 POP='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 @lru_cache(None)
 def PF(z):return ImageFont.truetype(POP,z)
-DUR=53.9;WIPE=52.0;CHAT=12.15   # suara habis ~52.1; kad webinar 52.5 hingga 53.9
+DUR=54.6;WIPE=52.62;CHAT=12.15   # masa skrip asal
+# Ayat 'kat punca' dirakam semula ('puncanya', sebelum ini kedengaran 'puncak'): peta masa baru <-> asal
+TM=[(0,0),(35.33,35.33),(36.24,37.0),(38.58,39.28),(99,99.70)]   # (asal, baru)
+def _mp(t,a,b):
+    for p,q in zip(TM,TM[1:]):
+        if t<=q[a]:return p[b]+(q[b]-p[b])*(t-p[a])/(q[a]-p[a])
+    return t
+asal=lambda t:_mp(t,1,0)
+baru=lambda t:_mp(t,0,1)
 from PIL import ImageChops
 MASK=Image.new('L',(W,H),255);_m=ImageDraw.Draw(MASK);_m.rectangle([0,0,W,446],fill=0)
 for _y in range(446,476):_m.line([0,_y,W,_y],fill=int(255*(_y-446)/30))
@@ -134,6 +142,7 @@ def buat():
     V['EM']=(ema(C,14,-1.8),ema(C,40,-3));V['K']=K;return V
 V=buat()
 def gambar(t):
+    t=asal(t)
     im=eng.frame(t,V)
     for h in(28.62,):
         if h<=t<h+.3:ImageDraw.Draw(im,'RGBA').rectangle([0,0,W,H],fill=(235,30,30,int(110*(1-(t-h)/.3))))
@@ -161,7 +170,7 @@ if __name__=='__main__':
         M.save('/tmp/mt5/chat.png');print(V['pos'][0]['p0'],V['pos'][0]['p1'],dict(V['K']),len(V['C']))
     else:
         from render import fx
-        n=round(DUR*30)
+        n=round(baru(DUR)*30)
         with Pool(2) as p:assert not any(p.map(enc,[(0,0,n//2),(1,n//2,n)]))
-        fx('/tmp/mt5/cfx.wav',DUR,V['clicks'],V['dings'],[(3.62,0),(28.62,0)]);open('/tmp/mt5/cl.txt','w').write("file 'c0.mp4'\nfile 'c1.mp4'\n")
-        subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-i','/tmp/mt5/cl.txt','-i','/tmp/mt5/cfx.wav','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(DUR),'-movflags','+faststart',sys.argv[2]],check=True);print(os.path.getsize(sys.argv[2]))
+        fx('/tmp/mt5/cfx.wav',baru(DUR),[baru(q) for q in V['clicks']],[baru(q) for q in V['dings']],[(3.62,0),(28.62,0)]);open('/tmp/mt5/cl.txt','w').write("file 'c0.mp4'\nfile 'c1.mp4'\n")
+        subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-i','/tmp/mt5/cl.txt','-i','/tmp/mt5/cfx.wav','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(baru(DUR)),'-movflags','+faststart',sys.argv[2]],check=True);print(os.path.getsize(sys.argv[2]))
