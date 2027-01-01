@@ -24,6 +24,7 @@ def susun(b):
         L[-1].append((w,x,g));x+=g+sp
     lh=int(b[2]*1.24);return L,max(q[1]+q[2] for l in L for q in l),lh*len(L)
 LY=[susun(b) for b in c.CH]
+JWB=3.34;TJ=('KENA SL DULU, BARU JALAN?','JAWAPAN MAZA');GEGAR=[(2.6,2),(2.9,2),(5.7,4)]   # (saat, nombor buih)
 def lewah(u):return .55+.57*min(1,u/.09) if u<.09 else 1.12-.12*min(1,(u-.09)/.09)
 def chat(im,t):
     d=ImageDraw.Draw(im,'RGBA');kl=max(0,(t-(CH_-.26))/.26);k2=kl*kl
@@ -32,7 +33,7 @@ def chat(im,t):
     for b,(L,w,h) in zip(c.CH,LY):
         t0=b[1][0][1];u=1 if t0<=0 else max(0,min(1,(t-t0+.05)/.14));pos.append(y);y+=(h+60+28)*u
     top=490-max(0,y-800)
-    for b,(L,w,h),py in zip(c.CH,LY,pos):
+    for ib,(b,(L,w,h),py) in enumerate(zip(c.CH,LY,pos)):
         t0=b[1][0][1]
         if t<t0-.04:continue
         u=1 if t0<=0 else t-t0+.04;k=1 if t0<=0 else lewah(u);me=b[0]=='m';bw,bh=w+80,h+60
@@ -47,14 +48,14 @@ def chat(im,t):
                 g.text((60+x+gw/2,cy),wd,font=PF(z),fill=(*(cl or (NV if me else M1)),int(255*min(1,q*1.6))),anchor='mm')
         if k!=1:L2=L2.resize((max(1,int(L2.width*k)),max(1,int(L2.height*k))),Image.BICUBIC)
         gx=(W-44-bw+bw+40-L2.width) if me else 24
-        for a in(2.6,2.9,5.7):
-            if a<=t<a+.28 and t0<=a and (a<3)==(b[2]==96 or b[2]!=90) and b[2] in(96,90):gx+=14*math.sin(t*110)*(1-(t-a)/.28)
+        for a,q_ in GEGAR:
+            if a<=t<a+.28 and q_==ib:gx+=14*math.sin(t*110)*(1-(t-a)/.28)
         oy=int(top+py)-10;cr=max(0,-oy);lay.alpha_composite(L2.crop((0,min(cr,L2.height-1),min(L2.width,W),L2.height)),(int(max(0,min(gx,W-min(L2.width,W)))),max(0,oy)))
     a_=ImageChops.multiply(lay.getchannel('A'),MASK);lay.putalpha(a_)
     if k2:lay=geser(lay,int(-1600*k2))
-    im.paste(lay,(0,0),lay);d=ImageDraw.Draw(im,'RGBA');o=int(-500*k2);bt=t>=3.34
-    z=1+.14*max(0,1-(t-3.34)/.16) if bt else 1
-    box(d,540,338+o,"JAWAPAN MAZA" if bt else "KENA SL DULU, BARU JALAN?",int(66*z),(20,140,70) if bt else (215,30,20),(255,255,255),920,24)
+    im.paste(lay,(0,0),lay);d=ImageDraw.Draw(im,'RGBA');o=int(-500*k2);bt=t>=JWB
+    z=1+.14*max(0,1-(t-JWB)/.16) if bt else 1
+    box(d,540,338+o,TJ[1] if bt else TJ[0],int(66*z),(20,140,70) if bt else (215,30,20),(255,255,255),920,24)
     if not bt:tx(d,540,424,"Contoh soalan trader",F(28,1),(190,200,220),'mm')
 HENTAM=[(2.6,.075),(3.96,.05),(5.72,.09),(7.4,.05),(11.74,.05),(15.5,.1),(17.82,.05),(24.58,.05),(28.42,.035),(33.06,.04)]
 def gambar(t):

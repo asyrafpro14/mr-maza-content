@@ -359,3 +359,6 @@
 - Susunan mt5-8 dalam queue diubah supaya warna kad hook (medan `kad_hook`) tidak sama berturut-turut. Kekalkan had 1 engulfing sehari, topik berbeza setiap hari, dan jarak head-shoulders-satu-shoulder dengan hs-kepala-tinggi sekurang-kurangnya 3 hari.
 - rahsia-tournament-rss (mt5-7) MASIH DITAHAN (bukan sebahagian OK ini).
 - Stok TikTok mt5 kini 51 video (cukup 5 sehari hingga lebih 11 Jan).
+
+## 1 Jan 2027, 23:34: format CHAT hype DIKUNCI
+- Asyraf lulus video "Kenapa SL dulu?!" dan minta semua video lain ikut: bahasa borak, intonasi dan energy ikut rentak Maza, hook chat atas skrin. Butiran: strategi/bahasa-skrip.md. Mengatasi arahan 26 Dis tentang suara perlahan.
