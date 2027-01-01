@@ -353,3 +353,9 @@
 - PERKATAAN "LIVE" (format disahkan Asyraf dalam HQ, 1 Jan 03:34): jangan tulis atau sebut "belajar live dengan Maza". Guna "belajar dengan Maza". "Live" hanya untuk bahagian yang Maza sendiri hadir.
 - TAHAN `rahsia-tournament-rss` (mt5-7): skrip kata RSS ialah rahsia Maza masa World Trading Tournament, tetapi caption queue sedia ada kata Maza tak trade gold masa tu sebab tiada setup. Rizal: selepas render, status `menunggu-semakan`. Jangan siar di IG atau TikTok sehingga Asyraf sahkan.
 - MT5-8 (27 video): status `menunggu-semakan`. Struktur dan padanan suara disemak Firdaus, markah Maza AI 8/10. JANGAN siar dan jangan tukar status sehingga Asyraf balas OK. Bila OK: tukar status dan tiktok_status kepada `sedia`, jangan siar dua video dengan warna kad hook sama berturut-turut.
+
+## 2027-01-01 (23:28): MT5-8 DILULUSKAN
+- Asyraf balas "Ok proceed" dalam sesi Danish (selepas diminta OK mt5-8 sebelum autopilot 3 Jan). 27 video mt5-8: status dan tiktok_status kini `sedia` (Farah dan Danish boleh siar).
+- Susunan mt5-8 dalam queue diubah supaya warna kad hook (medan `kad_hook`) tidak sama berturut-turut. Kekalkan had 1 engulfing sehari, topik berbeza setiap hari, dan jarak head-shoulders-satu-shoulder dengan hs-kepala-tinggi sekurang-kurangnya 3 hari.
+- rahsia-tournament-rss (mt5-7) MASIH DITAHAN (bukan sebahagian OK ini).
+- Stok TikTok mt5 kini 51 video (cukup 5 sehari hingga lebih 11 Jan).

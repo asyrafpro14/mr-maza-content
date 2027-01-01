@@ -39,4 +39,4 @@ Yang menang: kredibiliti Maza + angka sebenar, dan format A lawan B. Chart ditul
 3. Rizal: hook 3 saat pertama di SKRIN ikut hook caption (rahsia/problem + angka dalam chart). s4 tak bergerak selagi skrin buka sama.
 
 ## Stok TikTok mt5 selepas 1 Jan
-24 video sedia belum ke TikTok (4 engulfing: engulfing-fresh, solid-vs-blend, engulfing-awal-sangat, sampai-zone-tunggu-engulfing). Dengan had 1 engulfing sehari, cukup lebih kurang 4 hingga 5 hari pada 5 sehari (sampai 5 atau 6 Jan). Mt5-8 (27 video) masih menunggu-semakan, perlu OK Asyraf sebelum mod autopilot 3 Jan; jika tiada, turun ke 3 sehari ikut arahan CEO.
+24 video sedia belum ke TikTok + 27 mt5-8 (diluluskan Asyraf 1 Jan malam) = 51. Cukup 5 sehari sampai selepas 11 Jan. Had engulfing 1 sehari kekal.
