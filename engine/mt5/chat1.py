@@ -127,16 +127,21 @@ def buat():
             tx(d,XR-14 if t<44 else x.X(K.z+3.4),x.Y((ZL+RT)/2),'PUNCA',F(40,1),G2,'rm' if t<44 else 'lm',5)
         if 36.2<=t<38.6:x.rect(K.z,K.b1,RT,3657.4,G2);tg(K.z-1,RT,'MERAH MULA JATUH SINI',G2,-32,27)
         if (39.2<=t<44 or t>50.4) and x.p>K.en+.4:x.rect(K.y,K.en,3660.0,3657.6,RD);tg(K.y-3.0,RT,'ENGULFING FRESH',RD,-34,29)
-    hr=[round(3658.1+q,2) for q in(.34,.31,.36,.33,.02,0,.05,-.13,-.09,-.16)]
+    hr=[round(cur(K.en+1,.05+.25*q/9)[3]-.02*(q%3),2) for q in range(10)]   # harga masa jari tekan
+    _o=over
+    def over(x):
+        _o(x)
+        if 40.9<=x.t<44:
+            d=x.d;y=x.Y(max(hr));d.rectangle([4,y-44,262,y-8],fill=(255,255,255,235));tx(d,12,y-26,'SELL 0.10  x10',F(30,1),(196,44,36));y=x.Y(3660.9);d.rectangle([4,y-40,180,y-6],fill=(255,255,255,235));tx(d,12,y-23,'SL 3660.90',F(28,1),(215,50,40))
     V=dict(name='chat1',au=0,dur=DUR,C=C,under=under,over=over,tsave=44.08,cy=1200,cys=1262,py=1012,wm=1110,pad=9.4,top=6.6,topb=6.0,tm0=915,sp=min(18.1,840/n),
      symn='Gold Spot (simulasi)',disc='SIMULASI. Tak semua setup jadi. Trading berisiko.',foot='Pendidikan sahaja, bukan nasihat kewangan   |   @asyrafmazaofficial',
-     P=[(0,K.mid+.25),(1.4,pA+.02),(3.4,pL-.03),(3.62,pL),(5.0,K.y+.3),(5.9,K.en+.6),(8.4,E),(CHAT-.1,E),(CHAT-.05,K.z-6),(13.2,K.z-3.5),(14.5,K.z+.35),(16.2,K.z+.97),(17.35,K.b1+.3),(19.8,K.e-.1),(20.7,K.e+.97),(21.1,K.e+1.5),(22.6,K.midb+.3),(24.6,K.mid+.25),(26.45,pA),(27.3,pA+.05),(28.62,pL),(32,pL+.5),(35.0,K.y-.5),(38.0,K.y+.4),(39.5,K.en+.45),(40.7,K.en+.97),(43.6,K.en+5.5),(44.05,E),(44.3,K.z-1.5),(46.5,K.z+.95),(48.7,K.mid+.9),(50.5,K.y+.5),(51.3,K.en+.97),(52.1,E),(99,E)],
+     P=[(0,K.mid+.25),(1.4,pA+.02),(3.4,pL-.03),(3.62,pL),(5.0,K.y+.3),(5.9,K.en+.6),(8.4,E),(CHAT-.1,E),(CHAT-.05,K.z-6),(13.2,K.z-3.5),(14.5,K.z+.35),(16.2,K.z+.97),(17.35,K.b1+.3),(19.8,K.e-.1),(20.7,K.e+.97),(21.1,K.e+1.5),(22.6,K.midb+.3),(24.6,K.mid+.25),(26.45,pA),(27.3,pA+.05),(28.62,pL),(32,pL+.5),(35.0,K.y-.5),(38.0,K.y+.4),(39.5,K.en+.45),(40.3,K.en+.985),(40.6,K.en+1.05),(42.45,K.en+1.3),(43.6,K.en+5.5),(44.05,E),(44.3,K.z-1.5),(46.5,K.z+.95),(48.7,K.mid+.9),(49.9,K.y+.5),(50.75,K.en+.97),(51.2,K.en+1),(52.2,E),(99,E)],
      pos=[dict(dir='SELL',en=EA,sl=SA,tp=None,win=0,nopl=1,lab='KENA SL',p0=pA,p1=pL,k=K.mid,ay=3655.4,lx=-104,ly=-30,nolab=[(33.3,99)])],
      hide=[(33.3,DUR+1)],hits=[],kilat=[],tmap=[[0,0],[1000,1000]],cta=(9999,),
      HD=[(0,' ',BKB),(CHAT,'TENGOK NI',BKB),(13.9,'1. RESISTANCE PECAH',OREN),(17.2,'2. MERAH PECAH 2 SUPPORT',PU),(21.1,'HARGA NAIK BALIK',BKB),(25.4,'RAMAI TERUS TEKAN SELL',RD),(28.6,'HABIS. KENA SL.',RD),(30.5,'TEMPAT NI HARAM ZONE',RD),(33.6,'TUNGGU KAT ATAS LAGI',G2),(38.6,'3. ENGULFING FRESH KAT PUNCA',G2),(41.3,'SETUP RSS',BKB),(44.08,'SAVE SETUP RSS NI',BKB)],
-     steps=[('Tunggu resistance pecah',45.1),('Jangan sell kat haram zone',47.2),('Tunggu engulfing fresh kat punca',49.5)],
+     steps=[('Resistance pecah, 2 support pecah',45.1),('Jangan sell kat haram zone',47.2),('Tunggu engulfing fresh kat punca',50.75)],
      hot=('PECAH','SL','HARAM','PUNCA','MASUK','RSS','Save','SELL'),
-     lapis=[dict(dir='SELL',h=hr,sl=3660.9,k=K.en,jam='17:55',belah=1,a=40.6,b=42.4,z=44.0)],
+     lapis=[dict(dir='SELL',h=hr,sl=3660.9,k=K.en,jam='18:00',belah=1,senyap=1,a=40.6,b=42.4,z=44.0)],
      CAP=[(0,' '),(12.3,'Tengok ni'),(13.1,'Mula-mula'),(13.8,'resistance PECAH'),(15.25,'Harga buat high baru'),(16.8,'Lepas tu merah'),(17.88,'merah, MERAH!'),(19.08,'2 support PECAH'),(20.2,'sekali jalan'),(21.1,'Harga pun naik balik'),(22.5,'sentuh support yang dah pecah'),(24.2,'Nampak cantik kan?'),(25.45,'Ramai terus tekan SELL'),(27.15,'Haa, kat situ lah'),(28.6,'SL KENA!'),(29.55,'Tempat tu Maza panggil'),(31.2,'HARAM ZONE'),(32.4,'Maza sabar dulu'),(33.65,'Maza tunggu kat atas lagi'),(35.35,'Kat PUNCA'),(36.2,'tempat candle merah tadi'),(37.65,'mula jatuh'),(38.6,'Engulfing fresh keluar'),(40.1,'baru Maza MASUK'),(41.35,'Setup ni nama dia'),(42.8,'RSS'),(44.05,'Save video ni'),(45.05,'1. Resistance pecah'),(47.2,'2. Jangan sell kat HARAM ZONE'),(49.5,'3. Engulfing fresh kat PUNCA')],
      clicks=[1.4,3.62,7.3,26.45]+[40.6+k*.19 for k in range(10)]+[45.1,47.2,49.5],dings=[9.55,35.35,42.8])
     V['EM']=(ema(C,14,-1.8),ema(C,40,-3));V['K']=K;return V
