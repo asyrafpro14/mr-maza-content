@@ -1,108 +1,81 @@
-# Brief strategi minggu 27 Dis 2026 hingga 2 Jan 2027
-Ditulis: Marketing Director, Sabtu 26 Dis (21:20). Analisis penuh: `strategi/laporan-2026-12-26.md`.
-Hierarki: `strategi/arahan-ceo.md` > `strategi/kempen.md` (webinar Grand Finale 27 hingga 29 Dis, 9 malam, DISAHKAN 25 Dis) > brief ini. CTA webinar dibenarkan sehingga 29 Dis mengikut arahan CEO 25 Dis (harga, silibus, kuota seat: jangan sebut sebagai fakta kecuali tertera di website).
+# Brief strategi minggu 3 hingga 9 Jan 2027
+Ditulis: Marketing Director, Sabtu 2 Jan (21:25). Analisis penuh: `strategi/laporan-2027-01-02.md`.
+Hierarki: `strategi/arahan-ceo.md` > engine/mt5/README.md, strategi/bahasa-skrip.md, strategi/tiktok-angle.md > `strategi/latihan/video.md` > brief ini. Mod autopilot 3 hingga 10 Jan: JANGAN minta Asyraf apa-apa keputusan; catat dalam log dan tunggu 11 Jan. CTA semua post: webinar Blueprint Top Trader 20, 21, 22 Jan (ayat standard arahan 31 Dis, tanpa "live").
 
 ## PERATURAN TETAP (arahan CEO 13 Dis): VIEWS TINGGI
-Semua kandungan BARU mesti ke arah video/post yang mudah viral: ramai orang SAVE, SHARE dan PERLUKAN. Isyarat utama Instagram: watch time, like, share (share paling penting untuk sampai kepada bukan follower). Stok sedia ada tetap dipost.
+Semua kandungan BARU mesti ke arah video/post yang mudah viral: ramai orang SAVE, SHARE dan PERLUKAN. Isyarat utama Instagram: watch time, like, share (share paling penting untuk sampai kepada bukan follower).
 
-### Ujian 4 soalan (dikemas kini 26 Dis; semua mesti YA, kalau tidak tukar topik)
-1. **Asas?** Situasi yang SEMUA trader (termasuk pemula) pernah alami di chart: level, breakout, SL, TP, berita. Bukan indicator niche.
-2. **Share?** Penonton akan hantar kepada kawan ("aku pun pernah", "jangan kena trap macam ni", "kau ikut yang mana?"). Bukti kekal: Reel 1,000+ views Dis majoritinya 8 hingga 18 share (Nombor bulat 18 share, rekod); yang 0 hingga 1 share tersangkut bawah 700. Minggu ini tiada Reel lebih 3 share dan tiada Reel lepas 700.
-3. **Save?** Ada satu skrin checklist/langkah/kira-kira untuk dirujuk semula, dan sebut "Save" pada saat itu.
-4. **Hook satu ayat (maks 12 perkataan) lawan kepercayaan biasa DAN sebut akibat sakit** ("kena SL", "kena trap", "kena sapu", "salah"), frame pertama penuh (teks hook + chart dengan benda yang disebut). **Bukti baru (26 Dis):** IG top 2 edukasi minggu ini sebut akibat sakit (high-semalam "kena trap" 688, segi-tiga "kena sapu" 516). TikTok minggu sama: RSS Engulfing "terus kena SL?" 5,401 views / 194 save / 58 share; Danish dapati hook tanpa sakit kalah di saat 4. Sebaliknya, hipotesis "frame bergerak" 19 Dis tidak disokong (batch 9 ada gerakan tetapi skip 63% hingga 78%). Gerakan kekal digalakkan, tetapi AKIBAT SAKIT dalam hook ialah syarat wajib.
+### Ujian 4 soalan (dikemas kini 2 Jan; semua mesti YA, kalau tidak tukar topik atau angle)
+1. **Asas?** Situasi yang SEMUA trader (termasuk pemula) pernah alami di chart: SL kena sapu, breakout, support/resistance pecah, pattern yang semua orang kenal. Bukan indicator niche. Diselesaikan dengan SRR/RSS (konsep dalam engine/srr/README.md sahaja).
+2. **Share?** Ada PERTEMBUNGAN yang buat orang tanya kawan "kau yang mana?": dua benda sama dua hasil (A lawan B), semua orang buat X Maza buat Y (kontrarian), atau sakit SL yang spesifik. Tulis dahulu "siapa dia akan hantar, dan kenapa", kemudian satu ayat share atas skrin. **Bukti (2 Jan):** 4 Reel yang dapat 60+ share minggu ini (dua-engulfing 157, srr-buy 112, double-top-perangkap 97, dua-trader 66) semuanya ada pertembungan + soalan kepada penonton dalam ayat pertama. Reel "Nak tahu ... Tonton sampai habis" dapat 0 hingga 11 share.
+3. **Save?** Kotak 3 langkah atas chart untuk dirujuk semula, dan sebut "Save" pada saat itu (bukan di awal).
+4. **Hook satu ayat (maks 12 perkataan) yang lawan kepercayaan biasa atau tunjuk pertembungan, frame pertama penuh** (teks hook + chart MT5 dengan benda yang disebut, contoh dua entry nampak terus). Tutup dengan soalan pendek ("Pernah kena?", "Siapa betul?", "Kau yang mana?"). **Bukti baru (2 Jan):** mt5-1 (pertembungan) purata 17,486 views, skip 43%; mt5-2 ("terus kena SL. Kau pun pernah?") 2,215; mt5-3 dan kilang15 (semua "Nak tahu ... Tonton sampai habis") 1,141, skip 51% hingga 54%. Chart kilang yang serupa dan kebaruan hari pertama juga mungkin menyumbang; bukan bukti tunggal. Desire (hasil cantik, angka atas chart, arahan CEO 26 Dis dan 31 Dis) masuk di saat 0 hingga 8 SELEPAS pertembungan, bukan menggantikannya.
 
-## Ringkasan data (20 hingga 26 Dis)
-- 21 Reel. Purata **200 views** (minggu lepas 422 selepas matang, -50%), median 137. Reel 1,000+ views: 0. Views akaun 8,552 (-16%). Bukan follower cuma **47%** (minggu lepas 76%). Follower baru **20** (minggu lepas 33; 0 pada 24 hingga 26 Dis).
-- Save 1.07 setiap 100 views (dari 1.49). Share 0.17 setiap 100 views (dari 0.30). Like/reach 2.0%, share/reach 0.21%, save/reach 1.36%. Skip purata 75%. Komen 0 (minggu keempat).
-- Top 3: **high-semalam 688** (13 save, like/reach 2.3%, share/reach 0.2%), **segi-tiga 516** (like/reach 3.4%, 8 save), **cerita-overtrading 401** (cap masa, skip 66%).
-- Lemah: cerita-entry-ikut-rasa 48 dan cerita-margin-call 60 (kedua-dua skip 92%), macd-vs-rsi 64.
-- Batch 9 (3 matang) purata 126 views. Dilema 4 kali dalam 7 hari (had 2): letih. Cerita 6 matang purata 162 views.
-- Slot: 12:06 purata 267, 16:06 243, 20:06 162.
-- Faktor luar: minggu Krismas. Data tidak boleh pisahkan kesan cuti daripada kesan kandungan, jadi minggu depan (selepas cuti, dengan webinar) ialah ujian sebenar.
-- TikTok (Danish): format SRR/RSS gelap dengan hook "kena SL" ialah juara akaun. IG belum pernah cuba format ini.
-- Threads: 23 post, 0 error, tetapi ~3 sehari (sasaran 6), IB Development tidak keluar minggu ini. Tiada metrik (Threads tidak disambung di Windsor.ai).
+## Ringkasan data (27 Dis hingga 2 Jan)
+- Minggu pertama gaya MT5 5 sehari. Views akaun **129,093** (minggu lepas 18,008, 7x). Bukan follower **82%**. Follower baru **708** (minggu lepas 64). Share akaun 507, save 1,960.
+- Reel matang (29): purata **4,185** views, median 1,565, 20 Reel lepas 1,000. Like/reach 3.03%, save/reach 2.16%, share/reach 0.57%. Skip purata 50% (minggu lepas 65%).
+- Top 3: **dua-engulfing 28,869** (604 save, 157 share), **double-top-perangkap 27,078** (474 save, 97 share), **srr-buy 16,706** (322 save, 112 share). Share/reach tertinggi: dua-trader 1.6%.
+- Lemah: double-bottom-maza 301, double-top-maza 386, kejar-candle-biru-besar 606 (semua hook "Nak tahu").
+- Kejatuhan selepas 27 Dis: purata harian Reel jatuh dari ~17k (mt5-1) ke ~1.1k (hook "Nak tahu", chart kilang serupa).
+- Slot: 09:06 purata 2,658, 12:06 1,628, 15:06 1,547, 18:06 1,550, 21:06 1,191. Kesan slot kecil berbanding hook.
+- Komen: 12 untuk 34 Reel. Reel yang tanya "Siapa betul?" atau "Pernah kena?" sahaja dapat komen.
+- Threads: 35 post 28 Dis hingga 2 Jan (~5.8 sehari), IB Development kembali. Tiada metrik (Windsor Threads belum disambung).
 
 ## Pengajaran utama
-**Penonton berhenti untuk SAKIT mereka sendiri, bukan untuk teori.** Di kedua-dua platform, hook yang menang menyebut apa yang trader rasa ("kena trap", "kena sapu", "kena SL") dalam 2 saat pertama. Hook yang sekadar tanya teori ("MACD kata buy, RSI kata sell"), kira-kira tanpa sakit (risk 1 vs 5) dan cerita tanpa cap masa jatuh bawah 150 views.
+**Orang share bila video tanya "kau yang mana?".** Pertembungan dalam 3 saat pertama (dua trader, dua engulfing, semua sell tapi Maza buy) ialah beza antara 17,000 dan 1,100 views. "Nak tahu ... Tonton sampai habis" bukan hook: ia janji, bukan pertembungan, dan penonton sudah hafal (TikTok pun sama).
 
 ## Arahan minggu depan
-1. **Hook wajib = mitos + akibat sakit (semua staff skrip).** Dua formula: Formula P: "[Aksi biasa]? Ramai kena trap kat situ." / Formula S: "[Aksi biasa], terus kena SL? Ini sebabnya." Kata akibat sakit mesti muncul atas skrin sebelum saat 2. Formula dilema DIREHATKAN seminggu (4 kali minggu ini). Jangan guna struktur hook sama lebih 2 kali berturut dalam giliran.
-2. **Webinar 27 hingga 29 Dis (Farah, Rizal, Nadia):** Reel 16:06 pada 27, 28 dan 29 Dis guna video edukasi terkuat dengan CTA webinar dalam caption baris ketiga (selepas ayat share) + ayat risiko. Jangan jadikan seluruh video iklan; video yang beri nilai dulu, ajakan selepas skrin save. Selepas 29 Dis, buang CTA webinar dari caption.
-3. **Video Editor (Rizal), batch 11:** keutamaan topik #1 hingga #6 di bawah (semua Formula P/S). Sebelum tanda sedia, semakan kendiri baru: (a) kata akibat sakit atas skrin sebelum 2 s, (b) frame 0 ada chart + teks hook, (c) skrin save + satu ayat share khusus. Batch 10 (tunggu mp3): semak semula hook v113 hingga v117 dan tambah kata sakit pada teks skrin frame 0 jika belum ada (tanpa ubah suara).
-4. **Cerita 20:06: hanya format cap masa + aksi + akibat** (contoh overtrading 401, Gaji terus depo 495). Stok cerita tanpa cap masa (cerita-hari-teruk, cerita-mula-semula) letak di hujung giliran. Cadangan kepada Asyraf kekal: kurangkan cerita kepada 3 seminggu (3 minggu berturut paling lemah).
-5. **Ujian silang TikTok ke IG (perlu OK Asyraf):** post 2 video SRR/RSS juara TikTok (RSS Engulfing, Haram entry zone) di IG slot 16:06 sebagai ujian format. Perlu versi tanpa overlay handle TikTok. Jika Asyraf setuju, Marketing Director ukur dalam laporan 2 Jan.
+1. **Farah (IG, 5 sehari dari stok):** baris pertama caption setiap Reel ikut hook angle dalam `strategi/tiktok-angle.md` untuk video yang sama (Danish sudah susun sehingga 12 Jan). Buang "Nak tahu ... Tonton sampai habis" dari baris pertama semua caption. 5 keluarga angle berbeza sehari, PT maksimum 1. Untuk AB / KT / KZ, tambah baris 2 "Kau yang mana? Komen." dan untuk SH tambah ajakan share. Hook mesti benar untuk chart video itu. Catat `ig_angle` dalam queue (kod sama dengan tiktok_angle).
+2. **Angle terkuat ke slot terkuat:** AB atau KT di 09:06 dan 12:06 setiap hari; SN (cheat sheet) di 21:06 (orang save sebelum tidur). Jangan 2 pattern sama berturut, engulfing maksimum 1 sehari, jarak head-shoulders-satu-shoulder dan hs-kepala-tinggi 3 hari, rahsia-tournament-rss kekal DITAHAN.
+3. **Rizal (batch selepas mt5-8, bila stok bawah 30):** ikut acuan mt5-1, bukan kilang. Setiap 5 video = 5 angle di SKRIN (A lawan B, kontrarian, sakit SL, kuiz, cheat sheet). Frame 0: dua entry atau pertembungan nampak terus, chart berbeza setiap video (jarak frame 11 ke atas, video.md). Satu ayat share atas skrin semasa kesilapan berlaku. 1 daripada 5 tunjuk SL kena dan kenapa. Topik dari senarai di bawah. Tiada teknik atau kisah baru tanpa OK Asyraf (selepas 11 Jan).
+4. **Ukur (Marketing Director, laporan 9 Jan):** banding angle pada umur 72 jam (minimum 5 Reel setiap angle). Sasaran minggu depan: purata Reel 3,000+, skip bawah 45%, share/reach 0.8%+. Jika angle baru tidak atasi "Nak tahu" (purata 1,141), tulis dalam log, jangan ubah arah sendiri.
+5. **Jangan ulang video dan jangan kembali ke stok lama** selagi ada MT5. Jika MT5 tinggal kurang 5 sehari, turun ke 3 sehari (arahan 1 Jan), bukan post cerita/indicator lama.
 
-## Susunan IG cadangan (Farah, 27 Dis hingga 2 Jan, dari stok sedia)
-Stok sedia hanya 13 (3 edukasi bukan niche). Batch 10 / batch 11 yang lulus semakan GANTI slot bertanda (*) dahulu, utamakan 16:06. Jika Asyraf OK ujian SRR/RSS (arahan 5), ia ambil 16:06 Isn 28 dan Rab 30.
-| Hari | 12:06 | 16:06 | 20:06 |
-|---|---|---|---|
-| Ahd 27 | flag-pennant | wedge (+CTA webinar malam ni) | cerita-call-group |
-| Isn 28 | cci (*) | morning-star (+CTA webinar) | cerita-tiga-pagi |
-| Sel 29 | donchian (*) | (batch 10 terbaik, +CTA webinar hari akhir) atau heikin-ashi | cerita-hari-teruk (*) |
-| Rab 30 | (batch 10) atau heikin-ashi | (batch 10) | cerita-mula-semula (*) |
-| Kha 31 | (batch 10) atau ichimoku | (batch 10 / 11) | cerita-31-disember |
-| Jum 1 | (batch 10 / 11) | (batch 10 / 11) | cerita-1-januari |
-| Sab 2 | (batch 11) | (batch 11) | (cerita batch 10: v118 Data keluar) |
-Nota: indicator niche (cci, donchian, heikin-ashi, ichimoku) maksimum 2 seminggu bila ada pengganti; hook cci ("itu sebab kau asyik lawan trend kuat") dan donchian dipilih dahulu sebab ada akibat sakit. Jika stok habis sebelum mp3 batch 10 tiba, laporkan slot kosong kepada Asyraf, jangan post semula video lama tanpa arahan.
+## Cadangan topik video (Rizal, batch selepas mt5-8)
+Semua gaya MT5, chart simulasi berlabel, diselesaikan dengan SRR/RSS (lulus Firdaus), tiada janji untung, tiada signal harga semasa, tiada galakan lot. Setiap satu lulus Ujian 4 soalan.
+| # | Angle | Hook (maks 12 perkataan) | 1 Asas | 2 Share (siapa dihantar) | 3 Skrin save |
+|---|---|---|---|---|---|
+| 1 | AB | "2 trader buy breakout sama. Seorang kena SL dulu. Kenapa?" | Semua pernah kejar breakout | Kawan yang selalu terus buy | 3 langkah SRR selepas breakout |
+| 2 | SL | "SL letak bawah low? Situ semua orang letak, situ dia sapu." | Semua letak SL | Kawan yang selalu kena sapu | 3 check letak SL ikut struktur RSS/SRR |
+| 3 | KT | "Resistance pecah, semua buy. Maza tunggu harga turun dulu." | Semua nampak resistance pecah | "Siapa betul?" | 3 tanda punca SRR sebelum buy |
+| 4 | KZ | "Engulfing A atau B, mana Maza masuk? Teka dulu." | Candle paling biasa | Kuiz untuk kawan | 3 syarat engulfing Maza layan (1 engulfing sehari) |
+| 5 | MT | "Support makin kerap sentuh, makin kuat? Itu yang buat kau kena sapu." | Semua lukis support (IG lama 1,300, TikTok mitos share 0.8%) | "Aku pun ingat macam tu" | 3 tanda support dah lemah |
+| 6 | SN | "3 tempat Maza takkan sell gold. Save sebelum trade esok." | Semua pernah sell salah tempat | Cheat sheet untuk group | 3 lokasi jangan sell |
+| 7 | AB | "Noob sell bila trendline pecah. Pro tunggu dua benda ni." | Semua lukis trendline | "Kau noob atau pro?" | 2 check RSS sebelum sell |
+| 8 | SL | "Kena SL, terus masuk balik? Trade kedua lagi mahal." | Revenge trade semua pernah buat | Kawan yang suka cover loss | Peraturan berhenti + tunggu setup SRR/RSS seterusnya |
+| 9 | KZ | "Support pecah atau sapu je? Teka sebelum candle tutup." | Situasi harian | Kuiz | 3 beza pecah sebenar lawan sapu (body close) |
+| 10 | MT | "Double top terus sell? Neckline belum pecah, kau kena sapu." | Pattern asas (double-top-perangkap 27,078) | Mitos | 3 syarat double top + RSS |
+| 11 | AB | "2 double bottom nampak sama. Satu jadi, satu kena SL." | Pattern asas | "Kau nampak beza?" | 3 beza double bottom SRR jadi |
+| 12 | KT | "Gold jatuh laju, semua panik sell. Maza tunggu kat punca." | Semua pernah tengok gold jatuh laju | "Siapa betul?" | 3 langkah tunggu punca RSS |
+| 13 | SL | "Profit dah jalan, tak ambil, akhirnya kena SL juga?" | Semua pernah tengok profit hilang | Kawan yang tamak | 3 cara rancang keluar ikut level (contoh simulasi) |
+| 14 | SH | "Hantar kat kawan yang selalu buy candle hijau paling besar." | Semua pernah kejar candle besar | Share terus | 3 sebab Maza tak kejar + apa dia tunggu |
+| 15 | AB | "Sama-sama sell kat resistance. Seorang kena SL, seorang tunggu RSS." | Semua pernah sell di resistance | "Kau yang mana?" | 3 langkah RSS di resistance |
+| 16 | MT | "Ramai ingat sideway tak boleh trade. Maza tunggu satu benda je." | Sideway harian | "Aku pun ingat" | 3 tanda sideway nak pecah (SRR) |
+Keutamaan: 1, 2, 3, 10, 15 (pertembungan paling jelas, sambung juara minggu ini), kemudian 4 hingga 9. Jangan lebih 2 video dengan pattern sama dalam satu batch. KS (kisah Maza) hanya dengan fakta yang Asyraf sahkan; jangan reka.
 
-## Cadangan topik video (Video Editor, batch 11 dan run Rabu 30 Dis)
-Setiap topik lulus Ujian 4 soalan. Fakta mesti disemak WebSearch sebelum skrip. Konsep sahaja, tiada nombor entry/SL/TP sebenar, tiada galakan lot. Bahasa ikut `strategi/bahasa-skrip.md`.
-| # | Hook (maks 12 perkataan) | 1 Asas | 2 Share | 3 Skrin save |
-|---|---|---|---|---|
-| 1 | "Letak SL bawah low? Situ semua orang letak, situ dia sapu." | Semua letak SL | "Aku pun pernah kena sapu" | 3 cara letak SL ikut struktur + ruang spread |
-| 2 | "Breakout cantik, kau masuk, terus patah balik. Ramai kena trap situ." | Semua pernah kejar breakout (sambung high-semalam 688) | "Jangan kena trap" | 3 syarat breakout sah (tutup luar zon, retest, timeframe besar) |
-| 3 | "Kena SL lima kali seminggu? Masalah bukan entry, masalah lokasi." | Semua pernah losing streak | "Aku pun pernah" | Checklist 3 lokasi jangan entry (tengah range, depan level, minit berita) |
-| 4 | "Market sideways, kau trade macam trend. Situ kena sapu dua belah." | Situasi harian (sambung segi-tiga 516) | Hantar kat kawan yang asyik kena SL | 3 tanda market sideways |
-| 5 | "RSI oversold terus buy? Harga jatuh lagi, kau kena SL." | RSI paling biasa, bukan niche | Mitos (juara lama RSI 70) | 3 syarat guna RSI dalam trend |
-| 6 | "Hold loss tunggu balik modal? Situ akaun mati perlahan-lahan." | Semua pernah hold loss | "Aku pun pernah" | 3 langkah SL bertulis sebelum entry |
-| 7 | "Cut loss awal sebab takut, lepas tu harga terus sampai TP." | Semua pernah tutup awal | "Aku pun pernah" (soalan Threads 18 Dis) | 3 soalan sebelum tutup awal |
-| 8 | "Kena SL, terus masuk balik nak cover? Trade ketiga paling mahal." | Revenge trade (sambung overtrading 401) | Hantar kat kawan yang suka cover | Peraturan berhenti selepas 2 loss |
-| 9 | "Win rate 70%, akaun tetap turun? Kau kena kira RR dulu." | Semua kira win rate | Save kira-kira | Kira-kira win rate x RR (contoh angka rekaan, bukan untung) |
-| 10 | "Lukis level banyak sangat? Itu sebab kau kena trap setiap level." | Semua pemula lukis 10 garis | "Chart aku macam ni" | 3 langkah pilih 2 level utama (D1, H4) |
-| 11 | "Profit dah jalan, kau tak ambil. Akhirnya kena SL juga." | Semua pernah tengok profit hilang | "Aku pun pernah" | 3 cara rancang keluar (level, struktur, separa) |
-| 12 | "Entry masa berita keluar? Spread lebar, SL kena dulu." | Semua pernah trade berita | "Jangan kena trap" | 3 langkah masa berita besar (fakta spread disemak; gugurkan jika sumber tak sokong) |
-| 13 | "Double top terus sell? Neckline belum pecah, kau kena sapu." | Pattern asas (bahu-kanan 259, TikTok Double Top 1,587) | Mitos | 3 syarat double top sah |
-| 14 | "Trendline tembus sikit, kau terus sell. Lepas tu dia naik balik." | Semua lukis trendline (trendline-pecah 3 share) | "Kau pun kena?" | 3 syarat trendline betul-betul pecah |
-| 15 | "Akaun naik 20% seminggu, terus besarkan risiko? Situ dia bocor." | Semua pernah over-yakin | "Aku pun pernah" | Peraturan risiko peratus tetap (tiada galakan lot) |
-| 16 | "Trade gold hari Isnin pagi? Ramai kena gap dulu." | Semua pernah buka Isnin | "Jangan kena trap" | 3 benda semak sebelum trade buka minggu (fakta disemak) |
-Cerita realiti (20:06, hook cap masa + aksi + akibat, skrin "3 langkah elak"):
-| # | Hook | 1 Asas | 2 Share | 3 Skrin save |
-|---|---|---|---|---|
-| C1 | "Pukul 9:30 malam, data keluar. 9:31, SL kena. 9:35, dia masuk balik." | Semua pernah trade berita | "Aku pun pernah" | 3 langkah berhenti selepas loss berita |
-| C2 | "Jumaat pukul 11 malam, dia biar posisi. Isnin pagi, gap." | Semua pernah hold hujung minggu | Hantar kat kawan yang suka hold | 3 semakan sebelum tutup Jumaat |
-| C3 | "2 Januari, pukul 10 malam. Tiga trade, tiga SL. Azam dah langgar." | Semua ada azam tahun baru | "Aku pun pernah" | 3 peraturan bertulis tahun baru |
-Keutamaan batch 11: 1, 2, 3, 4, 5, 6 kemudian C1. Jangan buat lebih 2 video dengan struktur hook sama dalam satu batch.
-
-## Sudut Threads (Content Creator, batch Ahad 27 Dis)
-- Jadual ikut arahan CEO (6 sehari: 3 trading + 3 IB Development 10:30 / 16:30 / 22:00). Minggu ini IB Development tidak keluar langsung; Nadia sambung semula atau laporkan kepada GM jika ada arahan baru.
-- 12:30: versi teks Reel hari itu dalam bentuk Formula P/S + soalan sepatah ("Kau pernah kena sapu kat breakout?").
-- Satu cheat sheet seminggu (cadangan: "3 lokasi jangan entry", sebut "Save").
-- Webinar 27 hingga 29 Dis: CTA maksimum 1 post sehari ikut kempen.md. 31 Dis: soalan refleksi tahun ("Satu kesilapan trading 2026 yang kau tak nak ulang?"). 1 Jan: azam bertulis (cheat sheet).
-- Gaya duit/kehidupan 21:00 / 22:30 (kisah USD150K dan lain-lain): masih tiada rekod arahan; kekal sehingga Asyraf sahkan, tiada janji pendapatan.
+## Sudut Threads (Content Creator)
+- Jadual ikut arahan CEO: 6 sehari (3 trading + 3 IB Development 10:30 / 16:30 / 22:00). Isi juga Ahad (27 Dis kosong).
+- 12:30: versi teks Reel A lawan B hari itu dalam bentuk undian: "2 trader, setup sama. A masuk terus, B tunggu. Kau A atau B?" (pertembungan = share juga di Threads, belum boleh diukur).
+- Satu cheat sheet seminggu dengan "Save" (cadangan: "3 tempat Maza takkan sell gold").
+- CTA webinar 20 hingga 22 Jan maksimum 1 post sehari, ayat standard arahan 31 Dis, tanpa "live", harga hanya pakej yang disahkan 30 Dis.
+- IB Development: teruskan guna hanya kisah yang Asyraf sendiri sebut. Tiada janji pendapatan/komisen.
 
 ## Hook yang terbukti
-- "Harga sampai nombor bulat terus buy? Ramai kena trap kat situ." (1,402 views, 21 save, 18 share)
-- "Nampak doji terus fikir harga nak pusing? Tak semestinya." (1,368 views, 21 save, 8 share)
-- "Entry sebelum candle tutup? Itu sebab signal kau hilang dalam lima minit." (1,325 views, 20 save, 8 share)
-- "Harga sentuh level kali keempat, kau masih yakin level tu kuat?" (1,300 views, 22 save)
-- "Dollar naik, gold mesti turun? Tak selalu." (1,012 views, 16 save)
-- "Buy sebab harga pecah high semalam? Ramai kena trap kat situ." (688 views, 13 save, terbaik minggu ini)
-- "Teka arah masa harga makin sempit? Itu sebab kau kena sapu dulu." (516 views, like/reach 3.4%)
-- TikTok: "Sell kat support pecah, terus kena SL?" (5,401 views, 194 save, 58 share)
-- Cerita: "Gaji masuk pukul 12. Pukul 12:05 dah depo semua. Pukul 6 pagi, margin call." (495 views, 10 share) dan "Pukul 9 pagi, trade pertama. Pukul 12, trade kelapan." (401 views)
+- "2 engulfing, nampak sama je. Satu kena SL, satu lagi jadi." (28,869 views, 604 save, 157 share)
+- "Sell kat top kedua, SL letak atas sikit, terus kena sapu. Pernah kena?" (27,078, 474 save, 97 share)
+- "Support pecah, semua orang sibuk sell. Dia pulak tunggu nak buy. Siapa betul?" (16,706, 322 save, 112 share)
+- "Trendline pecah, terus sell, terus kena SL. Kau pun pernah?" (8,922, 176 save)
+- "2 trader sell gold. Seorang kena SL, seorang lagi sampai TP." (5,858, share/reach 1.6%, tertinggi)
+- TikTok: "Nak tahu rahsia Maza dapat nombor 3 World Trading Tournament?" (58,543 views, 1,998 save). Kisah benar + angka; hanya untuk video yang memang tentang itu.
 
 ## Elakkan
-- Hook tanpa akibat sakit (macd-vs-rsi 64, risk-1-vs-5 132, 3-keadaan 179).
-- Formula dilema minggu ini (4 kali minggu lepas, letih).
-- Cerita tanpa cap masa (entry-ikut-rasa 48, margin-call 60, kedua-dua skip 92%).
-- Ulang struktur hook yang sama lebih 2 kali berturut. Topik "kenal bentuk" tanpa mitos.
-- Indicator niche lebih 2 seminggu bila ada pengganti.
-- CTA webinar selepas 29 Dis; harga/kuota/silibus yang belum disahkan.
-- Janji untung, signal, entry/SL/TP spesifik, galakan lot/deposit besar, em dash. SRR/RSS, Kotak Hitam, setup tandatangan untuk IG: perlu OK Asyraf. Visual 3D dilarang. Setiap video: "Pendidikan sahaja. Bukan nasihat kewangan." Fakta disemak WebSearch. Video ai_label true: tanda "AI info".
+- Baris pertama "Nak tahu ... Tonton sampai habis" (14 Reel, purata ~1,100, 0 hingga 11 share). Struktur hook sama lebih 2 kali sehari.
+- Chart kilang yang serupa antara video (jarak frame bawah 11).
+- Stok lama (cerita, indicator niche) selagi ada MT5.
+- Kad kosong "Save video ni" di awal; chart beku lebih 3 saat.
+- Janji untung, signal atau ramalan harga semasa, galakan lot/deposit besar, "accurate", em dash, "belajar live". Kotak Hitam, breakout-pullback SOP, teknik Fast Track: dilarang. Label "Chart contoh (simulasi), untuk pendidikan" dan "Pendidikan sahaja, bukan nasihat kewangan" wajib. Fakta disemak.
 
-## Perlu keputusan Asyraf
-1. **Ujian SRR/RSS di IG:** boleh post 2 video juara TikTok (RSS Engulfing, Haram entry zone) di IG minggu ini sebagai ujian format?
-2. **Cerita realiti:** kurangkan dari 7 kepada 3 seminggu? (3 minggu berturut paling lemah; minggu ini purata 162 views.)
-3. **Mp3 batch 10:** stok IG habis kira-kira 30 Dis. Perlu Asyraf download dan attach mp3 batch 10 (proxy masih sekat ElevenLabs).
-4. **Threads:** IB Development berhenti minggu ini dan gaya duit/kehidupan berjalan tanpa rekod. Arah mana yang betul?
-5. Pin komen pertama di setiap Reel (komen 0 empat minggu) dan sambung Threads di Windsor.ai.
+## Untuk Asyraf (SELEPAS 11 Jan, bukan semasa autopilot)
+1. Data minggu ini menunjukkan hook pertembungan (A lawan B, kontrarian, sakit SL) jauh lebih kuat daripada "Nak tahu ... Tonton sampai habis" dan hook rahsia tanpa pertembungan. Adakah bank hook-story.md patut diutamakan ikut angle (tiktok-angle.md) untuk IG juga?
+2. Sambung Threads di Windsor.ai supaya Threads boleh diukur (masih tiada metrik).
+3. rahsia-tournament-rss masih ditahan (fakta WTT perlu disahkan).
