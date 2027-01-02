@@ -362,3 +362,9 @@
 
 ## 1 Jan 2027, 23:34: format CHAT hype DIKUNCI
 - Asyraf lulus video "Kenapa SL dulu?!" dan minta semua video lain ikut: bahasa borak, intonasi dan energy ikut rentak Maza, hook chat atas skrin. Butiran: strategi/bahasa-skrip.md. Mengatasi arahan 26 Dis tentang suara perlahan.
+
+## 2027-01-02 (13:00): TikTok, variasikan ANGLE
+- Asyraf kepada Danish: "Kena variasikan banyak angle. Jangan fokus pada satu angle saja. Nanti orang bosan, orang dah tahu video ni macam mana." Supaya banyak jenis angle boleh FYP, save dan share.
+- Danish: ikut strategi/tiktok-angle.md (9 keluarga angle, 5 berbeza sehari, templat "pattern pecah, kau terus ..." maksimum 1 sehari, pelan giliran stok 2 hingga 12 Jan).
+- Farah (IG): digalakkan guna hook angle yang sama untuk video yang sama supaya IG juga tak berulang.
+- Rizal: batch selepas mt5-8, setiap 5 video mesti 5 angle berbeza di skrin (kisah, A lawan B, mitos, kuiz, cheat sheet). Kisah atau teknik baru tetap perlu OK Asyraf.

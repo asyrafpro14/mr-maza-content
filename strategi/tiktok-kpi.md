@@ -33,6 +33,9 @@ Yang menang: kredibiliti Maza + angka sebenar, dan format A lawan B. Chart ditul
 2. Hook rahsia/problem dalam caption lebih baik dari "Nak tahu..." (views 12 jam 6x).
 3. Share masih jauh (0.8%, KPI perlu 2%). Save hampir cukup nisbah.
 
+## ANGLE (arahan Asyraf 2 Jan 13:00)
+Semua run ikut strategi/tiktok-angle.md: 5 angle berbeza sehari, templat 'pattern pecah, kau terus ...' maksimum 1 sehari. Rekod tiktok_angle dalam queue. Laporan malam banding prestasi ikut angle.
+
 ## Pembetulan esok, 2 Jan
 1. Danish/Farah: teruskan 5 topik berbeza sehari, maksimum 1 engulfing. Cadangan 2 Jan: sideway-srr, bear-flag-punca, head-shoulders-satu-shoulder (mt5-7, chart baru), breakout-betul-srr, + 1 engulfing (engulfing-fresh). Jangan 2 trendline sehari.
 2. Rizal: ayat share atas skrin (contoh "Hantar kat member yang selalu buy kat neckline") untuk batch seterusnya. Share ialah KPI paling jauh.
